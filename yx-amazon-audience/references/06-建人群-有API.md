@@ -55,7 +55,7 @@ POST https://advertising-api.amazon.com/adsApi/v1/query/audiences
 
 请求体里用 `adProductsFilter` 分别查 `SPONSORED_PRODUCTS` 和 `SPONSORED_BRANDS`，在返回的人群里按名字找。找到并且 `targetable` 为真，才算能挂到广告上。
 
-从提交到能用，通常要一两天。告诉用户这个时间，不要反复轮询。
+从提交到能用，作者测下来快的二十分钟、慢的一个多小时。告诉用户这个时间，隔一阵查一次，不要密集轮询。
 
 ## 挂到活动上
 

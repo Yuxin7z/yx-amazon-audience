@@ -1,0 +1,8 @@
+type	category	name	description	daily_reach
+Life event	Moving	LS - Recent Movers (3 Months)	Shoppers whose address preferences indicate they have moved within the last three months	12000000
+Life event	Moving	LS - Recently Moved	People who have moved recently	12000000
+Life event	Moving	LS - Recent Movers (1 Month)	Shoppers whose address preferences indicate they have moved in the last month	9000000
+Life event	Moving	LS - New Home Buyers	Groups of shoppers who are likely to have recently purchased a home	8000000
+Life event	Moving	LS - Future Movers	People who are moving in the near future.	7000000
+Life event	Travel	LS - US International Travelers to MENA	The international travelers audience flags Amazon customers that traveled internationally in the past 6 months based on changes in IP country when connecting to an Amazon website. Audiences are locale specific, as data is session level and linked to a specific marketplace. There are two variants of the same audience: one flags international travelers regardless of travel destiny, the second identifies travelers to the MENA region. International Travelers (all) For e.g. US International Travelers includes all customers that traveled outside of their main country in the past 6 months. This is based on IPs collected in sessions to Amazon.com (US). Main country is based on each customer's total number of sessions.	1500000
+Life event	Travel	LS - Traveling Soon	People who will be traveling soon	1000000

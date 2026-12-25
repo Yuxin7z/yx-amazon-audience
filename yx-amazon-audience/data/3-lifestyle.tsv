@@ -1,0 +1,551 @@
+type	category	name	description	daily_reach
+Lifestyle	Automotive Ownership	LS - Car Owners	People who are Car owners	25000000
+Lifestyle	Automotive Ownership	LS - Amazon Garage users	People who are Amazon Garage users	20000000
+Lifestyle	Automotive Ownership	Life - Toyota, Honda, Nissan, Hyundai, VW, Chrysler, or Chevrolet owners	Customers who have a Toyota, Honda, Nissan, Hyundai, GM, Chrysler, or Chevrolet car registered in Amazon Garage	14000000
+Lifestyle	Automotive Ownership	LS - Toyota, Honda, Nissan, Hyundai, or VW owners	People who are Toyota, Honda, Nissan, Hyundai, or VW owners	10000000
+Lifestyle	Automotive Ownership	LS - SUV owners	People who are SUV owners	9000000
+Lifestyle	Automotive Ownership	LS - Recently Acquired A Vehicle	People who recently got a vehicle	8000000
+Lifestyle	Automotive Ownership	LS - Truck owners	People who are Truck owners	6000000
+Lifestyle	Automotive Ownership	LS - Sedan Owners	People who are Sedan owners	6000000
+Lifestyle	Automotive Ownership	LS - Interested in Coupe and Sedan Vehicle	People whose browsing interests indicate a lifestyle related to Coupe and Sedan Vehicles	6000000
+Lifestyle	Automotive Ownership	LS - Ford Owners	People who are Ford owners	5000000
+Lifestyle	Automotive Ownership	LS - Chevrolet Owners	People who are Chevrolet owners	5000000
+Lifestyle	Automotive Ownership	LS - Ford and Lincoln Owners	People who are Ford and Lincoln owners	5000000
+Lifestyle	Automotive Ownership	LS - Toyota Owners	People who are Toyota owners	4000000
+Lifestyle	Automotive Ownership	LS - Luxury Car Owners	People who are Luxury Car owners	4000000
+Lifestyle	Automotive Ownership	LS - Honda car owners	People who are Honda car owners	3500000
+Lifestyle	Automotive Ownership	LS - Midsize Sedan Owners	People who are Midsize Sedan owners	2500000
+Lifestyle	Automotive Ownership	LS - Model Year 2021 Vehicle Owner	Users who owns a vehicle with model year 2021	2500000
+Lifestyle	Automotive Ownership	LS - Jeep Garage	People who are Jeep owners	2000000
+Lifestyle	Automotive Ownership	LS - Nissan Owners	People who are Nissan owners	2000000
+Lifestyle	Automotive Ownership	LS - Model Year 2020 Vehicle Owner	Users who owns a vehicle of model year 2020	2000000
+Lifestyle	Automotive Ownership	LS - Model Year 2016 Vehicle Owner	Users who owns a vehicle of model year 2016	2000000
+Lifestyle	Automotive Ownership	LS - Hyundai Owners	People who are Hyundai owners	1500000
+Lifestyle	Automotive Ownership	LS - Dodge Owners	People who are Dodge owners	1500000
+Lifestyle	Automotive Ownership	LS - Silverado car owners	People who are Silverado car owners	1500000
+Lifestyle	Automotive Ownership	LS - GMC Owners	People who are GMC owners	1500000
+Lifestyle	Automotive Ownership	LS - Model Year 2018 Vehicle Owner	Users who owns a vehicle of model year 2018	1500000
+Lifestyle	Automotive Ownership	LS - Model Year 2019 Vehicle Owner	Users who owns a vehicle of model year 2019	1500000
+Lifestyle	Automotive Ownership	LS - Model Year 2015 Vehicle Owner	Users who owns a vehicle of model year 2015	1500000
+Lifestyle	Automotive Ownership	LS - Jeep Owners	People who are Jeep owners	1500000
+Lifestyle	Automotive Ownership	LS - Model Year 2017 Vehicle Owner	Users who owns a vehicle of model year 2017	1000000
+Lifestyle	Automotive Ownership	LS - Subaru owners	People who are Subaru owners	1000000
+Lifestyle	Automotive Ownership	LS - Minivan owners	People who are Minivan owners	1000000
+Lifestyle	Automotive Ownership	LS - Ram Owners	People who are Ram owners	1000000
+Lifestyle	Automotive Ownership	Garage - Compact Vehicles	Garage - Compact Vehicles	1000000
+Lifestyle	Automotive Ownership	LS - Kia Owners	People who are Kia owners	1000000
+Lifestyle	Automotive Ownership	LS - Subaru Owners	People who are Subaru owners	1000000
+Lifestyle	Automotive Ownership	LS - Volkswagen Owners	People who are Volkswagen owners	800000
+Lifestyle	Automotive Ownership	Garage - Honda Civic	Customers who have added a Honda Civic vehicle to their Amazon Garage	800000
+Lifestyle	Automotive Ownership	LS - Honda Civic Owners	People who are Honda Civic owners	800000
+Lifestyle	Automotive Ownership	LS - BMW owners	People who are BMW owners	700000
+Lifestyle	Automotive Ownership	LS - Honda Accord Owners	People who are Honda Accord owners	700000
+Lifestyle	Automotive Ownership	Garage - Honda Accord	Customers who have added a Honda Accord vehicle to their Amazon Garage	700000
+Lifestyle	Automotive Ownership	LS - Honda CR-V Owners	People who are Honda CR-V owners	700000
+Lifestyle	Automotive Ownership	Garage - Honda CR-V	Customers who have added a Honda CR-V vehicle to their Amazon Garage	700000
+Lifestyle	Automotive Ownership	LS - Mazda Owners	People who are Mazda owners	700000
+Lifestyle	Automotive Ownership	LS - Lexus Owners	People who are Lexus owners	600000
+Lifestyle	Automotive Ownership	Garage - Performance Vehicles	Garage - Performance Vehicles	600000
+Lifestyle	Automotive Ownership	LS - GMC Sierra Owners	People who are GMC Sierra owners	600000
+Lifestyle	Automotive Ownership	LS - Buick Owners	People who are Buick owners	600000
+Lifestyle	Automotive Ownership	LS - Mercedes - Benz Owners	People who are Mercedes - Benz owners	600000
+Lifestyle	Automotive Ownership	LS - Chrysler Owners	People who are Chrysler owners	600000
+Lifestyle	Automotive Ownership	LS - Cadillac Owners	People who are Cadillac owners	500000
+Lifestyle	Automotive Ownership	LS - Acura Owners	People who are Acura owners	500000
+Lifestyle	Automotive Ownership	LS - Electric Vehicle Owners	People who are Electric Vehicle owners	500000
+Lifestyle	Automotive Ownership	LS - Chevrolet Equinox Owners	People who are Chevrolet Equinox owners	500000
+Lifestyle	Automotive Ownership	LS - Chevrolet Tahoe Owners	People who are Chevrolet Tahoe owners	400000
+Lifestyle	Automotive Ownership	LS - Malibu car owners	People who are Malibu car owners	350000
+Lifestyle	Automotive Ownership	LS - Audi Owners	People who are Audi owners	350000
+Lifestyle	Automotive Ownership	LS - Honda Odyssey Owners	People who are Honda Odyssey owners	300000
+Lifestyle	Automotive Ownership	LS - Ford Mustang Owners	People who are Ford Mustang owners	300000
+Lifestyle	Automotive Ownership	LS - Chevrolet Traverse Owners	People who are Chevrolet Traverse owners	300000
+Lifestyle	Automotive Ownership	LS - Honda Pilot Owners	People who are Honda Pilot owners	300000
+Lifestyle	Automotive Ownership	LS - Lincoln owners	People who are Lincoln owners	250000
+Lifestyle	Automotive Ownership	LS - GMC Yukon Owners	People who are GMC Yukon owners	250000
+Lifestyle	Automotive Ownership	LS - Commercial Vehicle Owners	People who are Commercial Vehicle owners	250000
+Lifestyle	Automotive Ownership	LS - Chevrolet Impala car owners	People who are Chevrolet Impala car owners	250000
+Lifestyle	Automotive Ownership	LS - Kia Sportage owners	People who are Kia Sportage owners	250000
+Lifestyle	Automotive Ownership	LS - Volvo Owners	People who are Volvo owners	200000
+Lifestyle	Automotive Ownership	LS - Suburban truck owners	People who are Suburban truck owners	200000
+Lifestyle	Automotive Ownership	LS - Chevrolet Colorado Owners	People who are Chevrolet Colorado owners	200000
+Lifestyle	Automotive Ownership	LS - Chevrolet Camero Owners	People who are Chevrolet Camero owners	200000
+Lifestyle	Automotive Ownership	LS - Mazda CX-5 Owners	People who are Mazda CX-5 owners	200000
+Lifestyle	Automotive Ownership	LS - Cruze car owners	People who are Cruze car owners	200000
+Lifestyle	Automotive Ownership	LS - Kia Sorento owners	People who are Kia Sorento owners	200000
+Lifestyle	Automotive Ownership	LS - Kia Soul owners	People who are Kia Soul owners	200000
+Lifestyle	Automotive Ownership	LS - Suzuki Owners	People who are Suzuki owners	150000
+Lifestyle	Automotive Ownership	LS - Corvette car owners	People who are Corvette car owners	150000
+Lifestyle	Automotive Ownership	LS - Escalade truck owners	People who are Escalade truck owners	150000
+Lifestyle	Automotive Ownership	LS - Dodge Grand Caravan Owners	People who are Dodge Grand Caravan owners	150000
+Lifestyle	Automotive Ownership	LS - Acura MDX Owners	People who are Acura MDX owners	150000
+Lifestyle	Automotive Ownership	LS - Buick Encore Owners	People who are Buick Encore owners	150000
+Lifestyle	Automotive Ownership	LS - Buick Enclave Owners	People who are Buick Enclave owners	100000
+Lifestyle	Automotive Ownership	LS - Chevrolet Express Owners	People who are Chevrolet Express owners	100000
+Lifestyle	Automotive Ownership	LS - Acura TL Owners	People who are Acura TL owners	100000
+Lifestyle	Automotive Ownership	LS - Honda Ridgline Owners	People who are Honda Ridgline owners	100000
+Lifestyle	Automotive Ownership	LS - Cadillac CTS car owners	People who are Cadillac CTS car owners	80000
+Lifestyle	Business & Industry	LS - B2B - Seller Central Lookalikes	People who are Seller Central Lookalikes	100000000
+Lifestyle	Business & Industry	LS - Small Business/Entrepreneurs	People whose shopping interests indicate a lifestyle similar to Small Business/Entrepreneurs	40000000
+Lifestyle	Business & Industry	Small Business Owners Audience	Potential Small Business Owners	14000000
+Lifestyle	Business & Industry	LS - B2B - Business Lookalike - General Contractors	People whose shopping activities indicate they are likely General Contractors.	12000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business Members	Amazon Business users with registered accounts.	2500000
+Lifestyle	Business & Industry	LS - B2B - Business Lookalike - Plumbers	People whose shopping activities indicate they are likely Plumbers.	2000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Admin Role	Amazon Business users with administrator role permissions for account management.	2000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Requisitioner Role	Amazon Business users with requisitioner role permissions to request or purchase items.	2000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with 1-3 employees	Amazon Business users who belong to companies with 1-3 employees.	1500000
+Lifestyle	Business & Industry	LS - B2B - Business Lookalike - HVAC	People whose shopping activities indicate they likely work in HVAC.	1500000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Microbusiness (Revenue)	Amazon Business users who belong to companies with less than $5 million annual revenue.	1500000
+Lifestyle	Business & Industry	LS - B2B - Business Lookalike - Painters	People whose shopping activities indicate they are likely Painters.	1500000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Repeat Purchasers	Amazon Business top 30% of customers who have made repeat purchases on different dates in the last 12 months rolling	1500000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Very Young Accounts	Amazon Business users who belong to companies in the newest 25% of registered accounts by creation date.	1000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - High Spenders	Amazon Business top 30% customers with higher spending within last 12 months rolling (price x quantity)	1000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - High Ticket Items Purchasers	Amazon Business top 30% customers who have purchased products with high ASP (top 30% percentile) in the last 12 months rolling	1000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Very High Revenue	Amazon Business users who belong to companies with annual revenue in the top 25%.	1000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Services Business	Amazon Business users who belong to companies in the Services industry (SIC codes).	1000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with 1-10 employees	Amazon Business users who belong to companies with 1-10 employees.	1000000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Facility Management	Amazon Business users who belong to companies in Facility Management (SIC codes).	900000
+Lifestyle	Business & Industry	LS - B2B - Business Lookalike - Electricians	People whose shopping activities indicate they are likely Electricians.	800000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Old Accounts	Amazon Business users who belong to companies in the oldest 50% of registered accounts by creation date.	700000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Top 100 Selling ASINs	Customers who purchased at least one of the 100 Top Selling ASINs on Amazon Business	700000
+Lifestyle	Business & Industry	LS - B2B - Business Lookalikes	People who are Amazon Business Customer Lookalikes	600000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Young Accounts	Amazon Business users who belong to companies in the oldest 75% of registered accounts (excludes newest 25%).	600000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - High Revenue	Amazon Business users who belong to companies with annual revenue in the 25th-50th percentile.	600000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with 1 employee	Amazon Business users who belong to companies with 1 employee (sole proprietors).	500000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Low Revenue	Amazon Business users who belong to companies with annual revenue in the 50th-75th percentile.	500000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business & Functional Leaders	Amazon Business users in business or functional leadership roles (C-suite, executives, functional directors/VPs).	500000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Very Low Revenue	Amazon Business users who belong to companies with annual revenue in the 75th-100th percentile.	450000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Very Old Accounts	LS - B2B - Amazon Business - Very Old Accounts	450000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with 11-50 employees	Amazon Business users who belong to companies with 11-50 employees.	400000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Education Business	Amazon Business users who belong to companies in the Education industry (SIC codes).	350000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Retail Trade Business	Amazon Business users who belong to companies in the Retail Trade industry (SIC codes).	350000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Small to Medium Business (Revenue)	Amazon Business users who belong to companies with $5 million to $250 million annual revenue.	350000
+Lifestyle	Business & Industry	LS - Spectrum Business From	If a customer visits the Amazon.com website with Spectrum Business in the Observation (past 90 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	300000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business Products and Services Business	Amazon Business users who belong to companies in the Business Products and Services Business.	300000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Real Estate Business	Amazon Business users who belong to companies in the Real Estate sector.	250000
+Lifestyle	Business & Industry	LS - B2B - Business Owners	Customers who are likely to be business owners or operators based on their interactions with Amazon programs such as Amazon Seller. 3P Trackers are not allowed on this audience.	250000
+Lifestyle	Business & Industry	LS - B2B - Professional Beauty	Customers who are likely a B2B beauty professionals.	200000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with 51-250 employees	Amazon Business users who belong to companies with 51-250 employees.	200000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - K12 Education Business	Amazon Business users who belong to companies in K-12 Education (primary and secondary schools).	200000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Finance, Insurance and Real Estate Business	Amazon Business users who belong to companies in Finance, Insurance and Real Estate (SIC codes).	150000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Construction Business	Amazon Business users who belong to companies in the Construction industry (SIC codes).	150000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Healthcare Business	Amazon Business users who belong to companies in the Healthcare industry.	150000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Enterprise Business (Revenue)	Amazon Business users who belong to companies with more than $250 million annual revenue.	150000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Manufacturing Business	Amazon Business users who belong to companies in the Manufacturing industry (SIC codes).	150000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Wholesale Trade Business	Amazon Business users who belong to companies in the Wholesale Trade industry (SIC codes).	100000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Food Services and Hospitality Business	Amazon Business users who belong to companies in Food Services and Hospitality.	100000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Industrial business	Amazon Business users who belong to companies in Industrial manufacturing and operations.	100000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Automotive Business	Amazon Business users who belong to companies in the Automotive industry.	100000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Transportation, Communications, Electric, Gas and Sanitary Service	Amazon Business users who belong to companies in Transportation, Communications, Utilities (SIC codes).	100000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Higher Education Business	Amazon Business users who belong to companies in Higher Education (colleges, universities). Note: 3P trackers not allowed.	90000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Foundation & Structure	Amazon Business users who belong to companies in Foundation & Structure construction (SIC codes).	80000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Agriculture, Forestry and Fishing Business	Amazon Business users who belong to companies in Agriculture, Forestry and Fishing (SIC codes).	80000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Public Administration	Amazon Business users who belong to companies in Public Administration (SIC codes).	80000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Transportation Business	Amazon Business users who belong to companies in the Transportation industry.	80000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Media Business	Amazon Business users who belong to companies in the Media industry.	50000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - IT Business	Amazon Business users who belong to companies in the Information Technology sector.	50000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Plumber & HVAC	Amazon Business users who belong to companies in Plumber & HVAC trades (SIC codes).	50000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Telecom business	Amazon Business users who belong to companies in the Telecommunications industry.	50000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with more than 500 employees	Amazon Business users who belong to companies with more than 500 employees.	40000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Non-profit Business	Amazon Business users who belong to companies registered as non-profit organizations.	40000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Early Childhood Education Business	Amazon Business users who belong to companies in Early Childhood Education (preschools, daycare).	40000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Business with 251-500 employees	Amazon Business users who belong to companies with 251-500 employees.	30000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Electrician	Amazon Business users who belong to companies in Electrician trades and services (SIC codes).	30000
+Lifestyle	Business & Industry	LS - B2B - Businesses Eligible for Credit	Business customers who are eligible for credit	30000
+Lifestyle	Business & Industry	LS - B2B - Amazon Business - Materials Business	Amazon Business users who belong to companies in the Materials industry.	30000
+Lifestyle	Business & Industry	LS - B2B - P-Card Users	Customers who are likely to be business owners based on P-card registration in their Consumer or Business accounts (payment method)	0
+Lifestyle	Characteristics	LS - Millennials	People whose shopping interests indicate a lifestyle similar to Millennials	70000000
+Lifestyle	Characteristics	LS - Similar to Young Trend Setters	People whose shopping interests indicate a lifestyle similar to Young Trend Setters	70000000
+Lifestyle	Characteristics	LS - Cord Cutters & Cord Nevers	Consumers whose streaming behaviour indicate they are likely to be Cord Cutters or Cord Nevers and more likely to spend time watching content on Amazon (part of the Amazon Canvas Program).	60000000
+Lifestyle	Characteristics	LS - Privacy and Security Guardians	Customers whose activities across Amazon businesses (e.g. shopping, streaming, browsing) indicate they are likely interested in products and services that help them protect and enhance their digital privacy and security (e.g. anti-virus, anti-malware software and VPN services)	45000000
+Lifestyle	Characteristics	LS - Predictive Gifters, Gift card redeemers for Children 6+	Customers who have a gift card balance and have recently made multiple purchases of children's products and gifts specifically for young kids aged 6+.	20000000
+Lifestyle	Characteristics	LS - Predictive Gifters, Gift card redeemers for Children 0-5	Customers who have a gift card balance and have recently made multiple purchases of children's products and gifts specifically for young kids aged 0-5 years.	14000000
+Lifestyle	Characteristics	LS - Predicted Gifters, Grandparents of Children aged 6+	Customers who are grandparents and have recently made multiple purchases of children's products and gifts specifically for their grandkids aged 6 years and above	14000000
+Lifestyle	Characteristics	LS - Predicted Gifters, Grandparents of Children aged 0-5	Customers who are grandparents and have recently made multiple purchases of children's products and gifts specifically for their young grandkids aged 0-5 years	14000000
+Lifestyle	Characteristics	LS - Predicted Gifters, Parents of Children aged 6+	Customers who are parents and have recently made multiple purchases of children's products and gifts specifically for kids aged 6 years and above	10000000
+Lifestyle	Characteristics	LS - Predicted Gifters, Parents of Children aged 0-5	Customers who are parents and have recently made multiple purchases of children's products and gifts specifically for young kids aged 0-5 years	7000000
+Lifestyle	Characteristics	LS - Predicted Gifters, Aunts/Uncles of Children aged 0-5	Customers who are aunts/uncles and have recently made multiple purchases of children's products and gifts specifically for their young nieces/nephews aged 0-5 years	6000000
+Lifestyle	Characteristics	LS - Predicted Gifters, Aunts/Uncles of Children aged 6+	Customers who are aunts/uncles and have recently made multiple purchases of children's products and gifts specifically for their nieces/nephews aged 6 years and above	6000000
+Lifestyle	Characteristics	LS - Restaurant Gift Cards Buyers	People whose shopping activities indicate they are interested in buying Restaurant Gift Cards	6000000
+Lifestyle	Characteristics	LS - Fast Food Gift Cards Buyers	People whose shopping activities indicate they are interested in Fast Food Gift Cards	250000
+Lifestyle	Conscious Consumption	LS - Green/Environmentally Conscious	People whose shopping interests indicate a lifestyle similar to Green & Environmentally Conscious. This audience is aligned with the Amazon Canvas Program	100000000
+Lifestyle	Conscious Consumption	LS - Healthy Lifestyle High Frequency	High Frequency shoppers of Healthy Products (like keto, paleo, gluten free). This audience is aligned with the Amazon Canvas Program	100000000
+Lifestyle	Conscious Consumption	LS - Green/Environmentally Conscious High Frequency	High Frequency Shoppers of products that align with lifestyle similar to Green or Environmentally conscious. This audience is aligned with the Amazon Canvas program.	100000000
+Lifestyle	Conscious Consumption	LS - Healthy Lifestyle	People whose shopping interests indicate a lifestyle related to Healthy Lifestyle. This audience is aligned with the Amazon Canvas Program.	100000000
+Lifestyle	Conscious Consumption	LS - Health Strivers	People whose shopping interests indicate a lifestyle similar to Health Strivers	80000000
+Lifestyle	Entertainment	LS - Video Streamers	People who are Video Streamers	100000000
+Lifestyle	Entertainment	LS - Streaming Movie and TV - Drama	Predictive Audience Streaming Movie and TV - Drama Audience	100000000
+Lifestyle	Entertainment	LS -Frequent Streamers of Sports	Streamers who watch Sports at a frequency higher than the median streaming frequency on Amazon. This audience is part of the Amazon Canvas Program.	70000000
+Lifestyle	Entertainment	LS - Streaming Movie and TV - Fantasy	Predictive Audience Streaming Movie and TV - Fantasy Audience	60000000
+Lifestyle	Entertainment	LS - Streaming Movie and TV - SciFi	Predictive Audience Streaming Movie and TV - SciFi Audience	50000000
+Lifestyle	Entertainment	LS - Broadcast TV Shows	People whose browsing on IMDb indicate an interest in TV broadcast network shows (NBC, ABC, CBS, Fox)	45000000
+Lifestyle	Entertainment	LS - Streaming Movie and TV - Sport	Predictive Audience Streaming Movie and TV - Sport Audience	35000000
+Lifestyle	Entertainment	LS - Predicted NHL Sports Enthusiast	Customers who have recently purchased hockey related products, watched hockey themed Prime Video content or are likely to purchase NHL related products.	20000000
+Lifestyle	Entertainment	LS - Streaming Movie and TV - Animation	Predictive Audience Streaming Movie and TV - Animation Audience	20000000
+Lifestyle	Entertainment	LS - Predicted NASCAR Racing Enthusiast	Customers who have recently purchased stock car racing related products, watched stock car racing themed Prime Video content or are likely to purchase NASCAR related products.	18000000
+Lifestyle	Entertainment	Twitch - Game Viewers	Twitch viewers who have watched game genre content	18000000
+Lifestyle	Entertainment	Twitch - Console Game Viewers	Twitch viewers who have watched content released for gaming consoles	18000000
+Lifestyle	Entertainment	LS - Predicted MLB Sports Enthusiast	Customers who have recently purchased baseball related products, watched baseball themed Prime Video content or are likely to purchase MLB related products.	16000000
+Lifestyle	Entertainment	LS - Video Games - Shooter	Customer who is likely to purchase shooter games	16000000
+Lifestyle	Entertainment	LS - Video Games - RPG Role Playing Game	Customer who is likely to purchase RPG games	16000000
+Lifestyle	Entertainment	LS - Video Games - Arcade	Customer who is likely to purchase arcade games	16000000
+Lifestyle	Entertainment	Twitch - Top Game Viewers	Twitch viewers who have watched content from top 10 games	16000000
+Lifestyle	Entertainment	LS - Predicted UFC Sports Enthusiast	Customers who have recently purchased ultimate fighting related products, watched ultimate fighting themed Prime Video content or are likely to purchase UFC related products.	14000000
+Lifestyle	Entertainment	LS - Predicted NBA Sports Enthusiast	Customers who have recently purchased basketball related products, watched basketball themed Prime Video content or are likely to purchase NBA related products.	14000000
+Lifestyle	Entertainment	LS - Predicted NFL Sports Enthusiast	Customers who have recently purchased football related products, watched football themed Prime Video content or are likely to purchase NFL related products.	12000000
+Lifestyle	Entertainment	Twitch - Mobile Game Viewers	Twitch viewers who have watched mobile game content or viewed game content	12000000
+Lifestyle	Entertainment	Twitch - New Game Viewers	Twitch viewers who have watched games that have been released in the last 12 months	12000000
+Lifestyle	Entertainment	Twitch - Non Gaming Viewers	Twitch viewers who have watched non gaming content	12000000
+Lifestyle	Entertainment	Twitch - Just Chatting Viewers	Twitch viewers who have watched content from Just Chatting channels	10000000
+Lifestyle	Entertainment	LS - Video Games - Puzzle	Customer who is likely to purchase puzzle games	9000000
+Lifestyle	Entertainment	LS – Twitch Streaming Binge Watchers	Any consented unique Twitch users who has watched at least 1 stream in the past 30 days	7000000
+Lifestyle	Entertainment	LS – Twitch Gamers	Any consented unique Twitch users who have watched at least 1 PC gaming related stream in the past 30 days	7000000
+Lifestyle	Entertainment	LS – Twitch Games: Adventure	Any consented unique Twitch users who have watched at least 1 stream related to adventure games in the past 30 days	6000000
+Lifestyle	Entertainment	Twitch - PC Game Viewers	Twitch viewers who have watched PC game content	5000000
+Lifestyle	Entertainment	Twitch - Sports Viewers	Twitch viewers who have watched sports genre content	3500000
+Lifestyle	Entertainment	LS - Legend of Zelda Fans	People whose shopping interests indicate a lifestyle similar to Legend of Zelda Fans	2500000
+Lifestyle	Entertainment	Twitch - Esports Viewers	Twitch viewers who have watched esports content	2500000
+Lifestyle	Entertainment	LS – Twitch Sport Watchers	Any consented unique Twitch users who have watched Live Sports content in the past 30 days	2000000
+Lifestyle	Entertainment	LS – Twitch Games: Sports	Any unique Twitch users who have watched at least 1 sports mobile gaming related stream in the past 30 days	1500000
+Lifestyle	Entertainment	Twitch - Music Viewers	Twitch viewers who have watched content from Music channels	1000000
+Lifestyle	Entertainment	Twitch - Spanish Viewers	Twitch viewers who have watched content from Spanish channels	1000000
+Lifestyle	Entertainment	Twitch - Art Viewers	Twitch viewers who have watched content from Art channels	900000
+Lifestyle	Entertainment	LS – Twitch Soccer	Played at least one live stream related to soccer and kings league in the past 30 days	20000
+Lifestyle	Family	LS - Similar to Parents with Children in Household	People whose shopping interests indicate a lifestyle similar to Parents with Children in Household	100000000
+Lifestyle	Family	LS - Amazon Baby Registry Lookalikes	People who are Amazon Baby Registry Lookalikes	35000000
+Lifestyle	Family	LS - Similar to New Parents	People whose shopping interests indicate a lifestyle similar to New Parents	25000000
+Lifestyle	Family	LS - New Parent	Customers who have recently shopped for baby products on Amazon	12000000
+Lifestyle	Family	LS - Getting Married	People who are getting married	6000000
+Lifestyle	New to Category	LS - Beauty Products Purchasers - New to category	Users who have made their purchase in Beauty Products in the past 90 days	100000000
+Lifestyle	New to Category	LS - Household Supplies - New to Category	Users who have made their purchase in Household Supplies in the past 90 days	90000000
+Lifestyle	New to Category	LS - Vitamins & Dietary Supplements - New to Category	Users who have made their purchase in Vitamins & Supplements in the past 90 days	70000000
+Lifestyle	New to Category	LS - Women's Athletic Apparel - New to category	Users who have made their purchase in Women's Athletic Apparel in the past 90 days	50000000
+Lifestyle	New to Category	LS - Beverages  - New to category	Users who have made their purchase in the Beverages category in the past 90 days	45000000
+Lifestyle	New to Category	LS - Candy & Chocolate - New to category	Users who have made their purchase in Candy & Chocolate in the past 90 days	40000000
+Lifestyle	New to Category	LS - Watches - New to Category	Customers who have recently started browsing for watches in the last 90 days	20000000
+Lifestyle	New to Category	LS - Salty Snacks - New to category	Users who have made their Salty Snacks purchase in the past 90 days	12000000
+Lifestyle	New to Category	LS - Televisions - New to category browsers	Browsers of Televisions in the last 30 days who have never purchased in this category	12000000
+Lifestyle	New to Category	LS - Appliances - New to category browsers	Browsers of Appliances in the last 30 days who have never purchased in this category	12000000
+Lifestyle	New to Category	LS - Exercise & Fitness - New to category browsers	Browsers of Exercise & Fitness in the last 30 days who have never purchased in this category	12000000
+Lifestyle	New to Category	LS - Laptops - New to category browsers	Browsers of Laptops in the last 30 days	9000000
+Lifestyle	New to Category	LS - Speakers - New to category browsers	Users who have made their first purchase in Speakers in the past 90 days	9000000
+Lifestyle	New to Category	LS - Cat Litter & Housebreaking - New to Category	Users who have made their purchase in Cat Litter and Housebreaking category in the past 90 days	8000000
+Lifestyle	New to Category	LS - Shoes purchasers - New to category	Users who have made their first purchase in Shoes in the past 90 days	7000000
+Lifestyle	New to Category	LS - Pantry Staples - New to category	Users who have made their first purchase in Pantry Staples in the past 90 days	7000000
+Lifestyle	New to Category	LS - Make Up Products Purchasers - New to category	Users who have made their first purchase in Make Up Products in the past 90 days	7000000
+Lifestyle	New to Category	LS - Computer Accessories - New to category browsers	Browsers of Computer Accessories in the last 30 days but have not purchased in the last 5 years	7000000
+Lifestyle	New to Category	LS - Haircare Products Purchasers - New to category	Users who have made their first purchase in Haircare Products in the past 90 days	7000000
+Lifestyle	New to Category	LS - Foot Hand and Nail Care Products Purchasers - New to Category	Users who have made their first purchase in Foot Hand and Nail Care Products in the past 90 days	7000000
+Lifestyle	New to Category	LS - Baby Products Purchasers - New to category	Users who have made their first purchase in Baby Products in the past 90 days	7000000
+Lifestyle	New to Category	LS - Skincare Products Purchasers - New to category	Users who have made their first purchase in Skincare Products in the past 90 days	7000000
+Lifestyle	New to Category	LS - Luggage & Travel Gear Purchasers - New to category	Users who have made their first purchase in Luggage & Travel Gear in the past 90 days	6000000
+Lifestyle	New to Category	LS - Grocery Products Purchasers - New to category	Users who have made their first purchase in Groceries in the past 90 days	6000000
+Lifestyle	New to Category	LS - Laptop Accessories - New to category browsers	Browsers of Laptop Accessories in the last 30 days but have not purchased in the last 5 years	6000000
+Lifestyle	New to Category	LS - Video Game Consoles & Accessories - New to category browsers	Browsers of Video Game Consoles & Accessories in the last 30 days but have not purchased in the last year	5000000
+Lifestyle	New to Category	LS - Snack Foods - New to category	Users who have made their first purchase in Snack Foods in the past 90 days	5000000
+Lifestyle	New to Category	LS - Drink Mixes - New to category	Users who have made their Drink Mixes purchase in the past 90 days	5000000
+Lifestyle	New to Category	LS - Denim - New to category	Users who have made their first purchase in Denim in the past 90 days	5000000
+Lifestyle	New to Category	LS - Cat Supplies - New to category	Users who have made their first purchase in the Cat Supplies category in the past 90 days.	5000000
+Lifestyle	New to Category	LS - Drugstore Products Purchasers - New to category	Users who have made their first purchase in Drugstore Products in the past 90 days	5000000
+Lifestyle	New to Category	LS - PC Video Games - New to category	Users who have made their first purchase in PC Video Games in the past 90 days	5000000
+Lifestyle	New to Category	LS - Grills & Outdoor Cooking - New to category browsers	Browsers of Grilling & Outdoor Cooking in the last 30 days who have never purchased in this category	4500000
+Lifestyle	New to Category	LS - Dog Supplies Purchasers - New to category	Users who have made their first purchase in the Dog Supplies category in the past 90 days	4500000
+Lifestyle	New to Category	LS - Cell Phones - New to category browsers	Browsers of Cell Phones in the last 30 days but have not purchased in the last 5 years	4500000
+Lifestyle	New to Category	LS - Fragrance Products Purchasers - New to Category	Users who have made their first purchase in Fragrance Products in the past 90 days	4500000
+Lifestyle	New to Category	LS - Laundry Products Purchasers - New to category	Users who have made their first purchase in Laundry Products in the past 90 days	4500000
+Lifestyle	New to Category	LS - Mens Contemporary Apparel - New to category	Users who have made their first purchase in Mens Contemporary Apparel in the past 90 days	4000000
+Lifestyle	New to Category	LS - Point & Shoot Digital Cameras - New to category browsers	Browsers of Point & Shoot Cameras in the last 30 days but have not purchased in the last 5 years	3000000
+Lifestyle	New to Category	LS - Breads & Bakery - New to category	Users who have made their first purchase in Breads & Bakery in the past 90 days	3000000
+Lifestyle	New to Category	LS - Dog Health Supplies Purchasers - New to Category	Users who have made their first Dog Health Supplies purchase in the past 90 days	2500000
+Lifestyle	New to Category	LS - Desktops - New to category browsers	Browsers of Desktops in the last 30 days but have not purchased in the last 5 years	2500000
+Lifestyle	New to Category	LS - Premium Beauty Products Purchasers - New to Category	Users who have made their first purchase in Premium Beauty Products in the past 90 days	2500000
+Lifestyle	New to Category	LS - Food & Beverage Gifts - New to category	Users who have made their first purchase in Food & Beverage Gifts in the past 90 days	2000000
+Lifestyle	New to Category	LS - Fresh Produce - New to category	Users who have made their first purchase in Fresh Produce in the past 90 days	2000000
+Lifestyle	New to Category	LS - Dairy, Cheese and Eggs - New to category	Users who have made their first purchase in Dairy, Cheese and Eggs in the past 90 days	2000000
+Lifestyle	New to Category	LS - Personal Care Appliances Purchasers - New to category	Users who have made their first purchase in Personal Care Appliances in the past 90 days	2000000
+Lifestyle	New to Category	LS - Outdoor Shoes - New to category	Users who have made their first purchase in Outdoor Shoes in the past 90 days	1500000
+Lifestyle	New to Category	LS - Meat & Seafood - New to category	Users who have made their first purchase in Meat & Seafood in the past 90 days	1500000
+Lifestyle	New to Category	LS - Breakfast Foods - New to category	Users who have made their first purchase in Breakfast Foods in the past 90 days	1500000
+Lifestyle	New to Category	LS - Frozen Food - New to category	Users who have made their first purchase in Frozen Food in the past 90 days	1000000
+Lifestyle	New to Category	LS - Deli & Prepared Foods - New to category	Users who have made their first purchase in Deli & Prepared Foods in the past 90 days	1000000
+Lifestyle	New to Category	LS - Cat Food Purchasers - New to Category	Users who have made their first Cat food purchase in the past 90 days	1000000
+Lifestyle	New to Category	LS - Nuts - New to category	Users who have made their first Nuts purchase in the past 90 days	1000000
+Lifestyle	New to Category	LS - Fresh Meal Kits - New to category	Users who have made their first purchase in Fresh Meal Kits in the past 90 days	1000000
+Lifestyle	New to Category	LS - Energy Drinks - New to category	Users who have made their first purchase in the Energy Drinks category in the past 90 days	1000000
+Lifestyle	New to Category	LS - Dog Food Purchasers - New To Category	Users who have made their first Dog food purchase in the past 90 days	1000000
+Lifestyle	New to Category	LS - Chicken Wings - New to category	Users who have made their first purchase in Chicken Wings in the past 90 days	900000
+Lifestyle	New to Category	LS - Memory Cards - New to category browsers	Browsers of Memory Cards in the last 30 days but have not purchased in the last 5 years	800000
+Lifestyle	New to Category	LS - Workwear - New to category	Users who have made their first purchase in Workwear in the past 90 days	600000
+Lifestyle	New to Category	LS - Baby Foods Purchasers - New to category	Users who have made their first purchase in Baby Foods in the past 90 days	500000
+Lifestyle	New to Category	LS - Digital SLR - New to category browsers	Browsers of Digital SLR in the last 30 days but have not purchased in the last 5 years	400000
+Lifestyle	New to Category	LS - Frozen Pizza - New to category	Users who have made their first purchase in Frozen Pizza in the past 90 days	250000
+Lifestyle	New to Category	LS - Fresh Flowers & Live Indoor Plants - New to category	Users who have made their first purchase in Fresh Flowers & Live Indoor Plants in the past 90 days	200000
+Lifestyle	New to Category	LS - Burgers - New to category	Users who have made their first purchase in Burgers in the past 90 days	150000
+Lifestyle	New to Category	LS - Meat Substitutes - New to category	Users who have made their first purchase in Meat Substitutes in the past 90 days	150000
+Lifestyle	New to Category	LS - Golf purchasers - New to category browsers	Browsers of Golf products in the last 30 days but have not purchased in the last 5 years	100000
+Lifestyle	New to Category	LS - Home Brewing & Winemaking - New to category	Users who have made their first purchase in Home Brewing & Winemaking in the past 90 days	100000
+Lifestyle	New to Category	LS - Burritos & Wraps - New to category	Users who have made their first purchase in Burritos & Wraps in the past 90 days	100000
+Lifestyle	New to Category	LS - Meat Substitute Burgers - New to category	Users who have made their first purchase in Meat Substitute Burgers in the past 90 days	80000
+Lifestyle	Pet Ownership	LS - Dog Owners (Pets Profile Users)	LS - Dog Owners (Pets Profile Users)	10000000
+Lifestyle	Pet Ownership	LS - Pet Owners (Pets Profile Users)	Pet Owners - users who have created a Pet Profile on amazon.com	8000000
+Lifestyle	Pet Ownership	LS - Cat Owners (Pets Profile Users)	LS - Cat Owners (Pets Profile Users)	3000000
+Lifestyle	Pet Ownership	LS - Dog Large (Pets Profile Users)	LS - Dog Large (Pets Profile Users)	3000000
+Lifestyle	Pet Ownership	LS - New Pet Owner	People who started owning a pet recently	2500000
+Lifestyle	Pet Ownership	LS - Dog X-small (Pets Profile Users)	LS - Dog X-small (Pets Profile Users)	2000000
+Lifestyle	Pet Ownership	LS - Dog Medium (Pets Profile Users)	LS - Dog Medium (Pets Profile Users)	2000000
+Lifestyle	Pet Ownership	LS - Dog Small (Pets Profile Users)	LS - Dog Small (Pets Profile Users)	2000000
+Lifestyle	Pet Ownership	LS - Dog Young Adult (Pets Profile Users)	LS - Dog Young Adult (Pets Profile Users)	1500000
+Lifestyle	Pet Ownership	LS - Dog Mature Adult (Pets Profile Users)	LS - Dog Mature Adult (Pets Profile Users)	1500000
+Lifestyle	Pet Ownership	LS - Cat Mature Adult (Pets Profile Users)	LS - Cat Mature Adult (Pets Profile Users)	1000000
+Lifestyle	Pet Ownership	LS - Dog Labrador Retriever (Pets Profile Users)	LS - Dog Labrador Retriever (Pets Profile Users)	800000
+Lifestyle	Pet Ownership	LS - Cat Young Adult (Pets Profile Users)	LS - Cat Young Adult (Pets Profile Users)	600000
+Lifestyle	Pet Ownership	LS - Dog German Shepherd (Pets Profile Users)	LS - Dog German Shepherd (Pets Profile Users)	500000
+Lifestyle	Pet Ownership	LS - Dog Chihuahua (Pets Profile Users)	LS - Dog Chihuahua (Pets Profile Users)	500000
+Lifestyle	Pet Ownership	LS - Dog Golden Retriever (Pets Profile Users)	LS - Dog Golden Retriever (Pets Profile Users)	450000
+Lifestyle	Pet Ownership	LS - Dog American pit bull terrier (Pets Profile Users)	LS - Dog American pit bull terrier (Pets Profile Users)	450000
+Lifestyle	Pet Ownership	LS - Dog & Cat Owners (Pets Profile Users)	LS - Dog & Cat Owners (Pets Profile Users)	400000
+Lifestyle	Pet Ownership	LS - Dog Giant (Pets Profile Users)	LS - Dog Giant (Pets Profile Users)	350000
+Lifestyle	Pet Ownership	LS - Dog Puppy (Pets Profile Users)	LS - Dog Puppy (Pets Profile Users)	200000
+Lifestyle	Real Estate	LS - Predicted Renters	Renters are typically households consisting of a single person, They tend to purchase small or portable furniture pieces and moving boxes, suggesting a transient lifestyle. They are likely to have changed their shipping address within the past two years, indicating a recent move.	35000000
+Lifestyle	Real Estate	IM - Predicted Homeowners	Homeowners have households consisting of three or more people. They have purchased large furniture, large appliances, outdoor power equipment, and utilized Amazon Home Services. They have not changed their address in the past five years.	16000000
+Lifestyle	Shoppers	LS - Climate Pledge Friendly	People whose shopping activities indicate they are likely to purchase Climate Pledge Friendly products	100000000
+Lifestyle	Shoppers	LS - Bargain Hunters and Deal Seekers	People whose shopping interests indicate a lifestyle similar to Bargain Hunters and Deal Seekers	100000000
+Lifestyle	Shoppers	LS - Recent Shoppers	People who are Recent Shoppers	100000000
+Lifestyle	Shoppers	LS - Early Adopters	People whose shopping interests indicate a lifestyle similar to Early Adopters	100000000
+Lifestyle	Shoppers	LS - Online Grocery Shoppers	People whose shopping interests indicate a lifestyle similar to Online Grocery Shoppers	100000000
+Lifestyle	Shoppers	LS - Amazon Fashion shoppers	People who are Amazon Fashion shoppers	100000000
+Lifestyle	Shoppers	LS - Luxury Beauty Stores Shoppers	People who shop from Luxury Beauty Stores	100000000
+Lifestyle	Shoppers	LS - Whole Foods Market Active Online Pickup or Delivery Eligible Customers	Customers whose delivery zip code location is eligible for Whole Foods Market online delivery or pickup, and who have purchased on Amazon.com within the past month	100000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Wellness Supplements (US)	Premium shoppers in Wellness Supplements category who tend to buy products that are over category median price	90000000
+Lifestyle	Shoppers	LS – Amazon Fresh Active Online eligible customers	Customers whose delivery zip code location is eligible for Amazon Fresh online, and who have purchased on Amazon.com within the past month	70000000
+Lifestyle	Shoppers	LS - Bulk Shoppers	People whose shopping interests indicate a lifestyle similar to Bulk Shoppers	70000000
+Lifestyle	Shoppers	LS - Holiday Gift Book	2024 Holiday Toy Book recipients	50000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Oral Care (US)	Premium shoppers in Oral Care category who tend to buy products that are over category median price	45000000
+Lifestyle	Shoppers	LS - High Spenders	People whose shopping activities indicate that they are high spenders in Amazon	40000000
+Lifestyle	Shoppers	LS - Amazon Fresh Lookalikes	People who are Amazon Fresh Lookalikes	40000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Toys and Games (US)	Premium shoppers in Toys and Games category who tend to buy products that are over category median price	40000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Fashion (US)	Customers who purchase discounted items in Fashion category	40000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Computer and Accessories (US)	Premium shoppers in Computer and Accessories category who tend to buy Computer and Accessories products that are over category median price	40000000
+Lifestyle	Shoppers	LS - Christmas Shoppers	People whose shopping interests indicate a lifestyle similar to Christmas Shoppers (seasonal)	40000000
+Lifestyle	Shoppers	LS - Lookalikes of purchasers on all Creator/Influencer household storefront	This is a list of customers who have similar behavior to customers who purchased on all Amazon household storefronts owned by Creators/Influencers.	35000000
+Lifestyle	Shoppers	LS - Lookalikes of purchasers on all Creator/Influencer storefront	This is a list of customers who have similar behavior to customers who purchased on all Amazon storefronts owned by Creators/Influencers.	35000000
+Lifestyle	Shoppers	LS - Prime Pantry Lookalikes	People who are Prime Pantry Lookalikes	35000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Fashion (US)	Premium shoppers in Fashion category who tend to buy products that are over category median price	30000000
+Lifestyle	Shoppers	LS - Amazon Shoppers that provide Reviews	People whose behavior would suggest they are more likely to leave a review. Shoppers that have provided at least 5 reviews.	30000000
+Lifestyle	Shoppers	LS - Lookalikes of purchasers on all Creator/Influencer beauty storefront	This is a list of customers who have similar behavior to customers who purchased on all Amazon beauty storefronts owned by Creators/Influencers.	30000000
+Lifestyle	Shoppers	LS - Lookalikes of purchasers on all Creator/Influencer baby storefront	This is a list of customers who have similar behavior to customers who purchased on all Amazon baby storefronts owned by Creators/Influencers.	30000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Skin Care (US)	Customers who purchase discounted items in Skin Care category	30000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Skin Care (US)	Premium shoppers in Skin Care category who tend to buy products that are over category median price	30000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Hair Care (US)	Premium shoppers in Hair Care category who tend to buy products that are over category median price	30000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Home Furnishings (US)	Premium shoppers in Home Furnishings who tend to buy products that are over category median price	25000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Baby Products (US)	Premium shoppers in Baby Products who tend to buy products that are over category median price	25000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Toys and Games (US)	Customers who purchase discounted items in Toys and Games category	25000000
+Lifestyle	Shoppers	LS - SMART_Social_All_Storefront_Persona, Marketplace	This audience has all customers who viewed products on social media posts (posted by Creators working with Amazon) and then buy from those Creator store fronts on Amazon.	20000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Hair Care (US)	Customers who purchase discounted items in Hair Care category	20000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Cosmetics and Beauty Accessories (US)	Customers who purchase discounted items in Cosmetics and Beauty Accessories category	20000000
+Lifestyle	Shoppers	LS - Premium Shoppers of Cosmetics and Beauty Accessories (US)	Premium shoppers in Cosmetics and Beauty Accessories category who tend to buy products that are over category median price	20000000
+Lifestyle	Shoppers	LS - High Priced Tech Shoppers	People whose shopping interests indicate a lifestyle similar to High Priced Tech Shoppers	20000000
+Lifestyle	Shoppers	LS - Predicted Luxury Fashion Enthusiast	Shoppers who show interest in fashion with a strong affinity for high-end fashion brands and luxury shopping experiences.	20000000
+Lifestyle	Shoppers	LS - Predicted Luxury Watch Enthusiast	Shoppers predicted to have a strong interest in luxury watches and craftsmanship.	20000000
+Lifestyle	Shoppers	LS - Predicted Luxury Handbag Enthusiast	Shoppers predicted to have an affinity for luxury handbags and accessories.	20000000
+Lifestyle	Shoppers	LS - High Spenders (Top 10%)	People whose shopping activities indicate that they are high spenders (top decile) in Amazon (part of the Amazon Canvas Program)	18000000
+Lifestyle	Shoppers	LS - Predicted Luxury Brands Gifter	Persons predicted to have a strong interest in purchasing luxury items as gifts, demonstrating behaviors associated with high-end brand shopping during key gifting seasons	18000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Baby Products (US)	Customers who purchase discounted items in Baby Products category	16000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Oral Care (US)	Customers who purchase discounted items in Oral Care category	12000000
+Lifestyle	Shoppers	LS - Interested in Household Floor Cleaners	People whose shopping activities indicates that they are interested in Household Floor Cleaners	12000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Home Furnishings (US)	Customers who purchase discounted items in Home Furnishings category	10000000
+Lifestyle	Shoppers	LS - International Market Grocery Shopper	People whose shopping interests indicate a lifestyle related to International Market shopping	10000000
+Lifestyle	Shoppers	LS - High Spenders on TV and Movies	People whose shopping behaviors indicate a lifestyle similar/related to high spenders and frequent engagers with DVD or Prime Video.	9000000
+Lifestyle	Shoppers	LS - Whole Foods Market Active In-Store Eligible Customers	Customers whose delivery zip code location is close to a Whole Foods Market physical store and who have made a purchase at a Whole Foods Market physical store in the past month	9000000
+Lifestyle	Shoppers	Amazon Fresh Offline Produce Lookalikes	Customers who are Amazon Fresh Offline Produce Lookalikes	8000000
+Lifestyle	Shoppers	Amazon Fresh Offline Prepared Meals Lookalikes	Customers who are Amazon Fresh Offline Prepared Meals Lookalikes	8000000
+Lifestyle	Shoppers	LS - Discount Shoppers of Computers and Accessories (US)	Customers who purchase discounted items in Computers and Accessories category	8000000
+Lifestyle	Shoppers	LS - SMART_Social_Household_Storefront_Persona	This audience has customer who have seen social media posts from Creators working with Amazon and then bought from household only storefront owned by Creators.	7000000
+Lifestyle	Shoppers	LS - Whole Foods Market Household Cleaning Online Customers	Customers who are Whole Foods Market Household Cleaning Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Household Cleaning Online Customer Lookalikes	Customers who are Amazon Fresh Online Household Cleaning Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Prepared Meals Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Prepared Meals Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Non Diary Substitute Online Customer Lookalikes	Customers who are Amazon Fresh Online Non-Dairy Substitutes Lookalikes	7000000
+Lifestyle	Shoppers	LS - Whole Foods Market Functional Snacks Online Customers	Customers who are Whole Foods Market Functional Snacks Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Refrigerated Dairy Food Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Refrigerated Dairy Foods Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Prepared Meals Online Customer Lookalikes	Customers who are Amazon Fresh Online Prepared Meals Lookalikes	7000000
+Lifestyle	Shoppers	LS - Whole Foods Market Frozen Grocery Online Customers	Customers who are Whole Foods Market Frozen Grocery Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Frozen Grocery Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Bakery Item Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Bakery Online Customer Lookalikes	Customers who are Amazon Fresh Bakery Items Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Salty Snacks Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Salty Snacks Lookalikes	7000000
+Lifestyle	Shoppers	LS - Whole Foods Market Bakery Online Customers	Customers who are Whole Foods Market Bakery Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Whole Foods Market Online Customers (all categories)	Customers who are Whole Foods Market Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Produce Online Customer Lookalikes	Customers who are Amazon Fresh Online Produce Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Functional Snacks Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Functional Snacks Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Sweets Online Customer Lookalikes	Customers who are Amazon Fresh Online Sweets Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Ready to Drink Beverage Online Customer Lookalikes	Customers who are Amazon Fresh Online Ready To Drink Beverages Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Frozen Grocery Online Customer Lookalikes	Customers who are Amazon Fresh Frozen Grocery Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Milk Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Milk Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Coffee & Tea Online Customer Lookalikes	Customers who are Amazon Fresh Coffee & Tea Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Ready to Drink Beverage Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Ready To Drink Beverages Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Body Care Online Customer Lookalikes	Customers who are Amazon Fresh Body Care Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Pet Supplies Online Customer Lookalikes	Customers who are Amazon Fresh Online Pets Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Produce Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Produce Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Refrigerated Dairy Food Online Customer Lookalikes	Customers who are Amazon Fresh Online Refrigerated Dairy Foods Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Sweets Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Sweets Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Meat & Seafood Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Meat & Seafood Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Packaged & Canned Foods Online Customer Lookalikes	Customers who are Amazon Fresh Online Packaged & Canned Foods Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Functional Snacks Online Customer Lookalikes	Customers who are Amazon Fresh Online Functional Snacks Lookalikes	7000000
+Lifestyle	Shoppers	LS - Whole Foods Market Prepared Meals Online Customers	Customers who are Whole Foods Market Prepared Meals Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Meat & Seafood Online Customer Lookalikes	Customers who are Amazon Fresh Online Meat & Seafood Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Paper & Household Products Online Customer Lookalikes	Customers who are Amazon Fresh Online Paper & Household Products Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Health & Beauty Online Customer Lookalikes	Customers who are Amazon Fresh Online Health & Beauty Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Condiments Online Customer Lookalikes	Customers who are Amazon Fresh Condiments Online Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Salty Snacks Online Customer Lookalikes	Customers who are Amazon Fresh Online Salty Snacks Lookalikes	7000000
+Lifestyle	Shoppers	LS - Amazon Fresh Milk Online Customer Lookalikes	Customers who are Amazon Fresh Online Milk Lookalikes	7000000
+Lifestyle	Shoppers	LS - SMART_Social_Beauty_Storefront_Persona	This audience has all customers who saw social media posts by Creators working with Amazon and selling via Amazon mass beauty only storefronts.	6000000
+Lifestyle	Shoppers	LS - Whole Foods Market Milk Offline Customers	Customers who are Whole Foods Market Milk Offline Lookalikes	6000000
+Lifestyle	Shoppers	LS - Amazon Fresh Bakery Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Bakery Item Lookalikes	6000000
+Lifestyle	Shoppers	LS - Protective Undergarments	People whose shopping activities indicate they are likely to purchase protective undergarments and or related items.	6000000
+Lifestyle	Shoppers	LS - Amazon Fresh Packaged & Canned Foods Offline Customer Lookalikes	Customers who are Amazon Fresh Offline Packaged & Canned Foods Lookalikes	6000000
+Lifestyle	Shoppers	LS - Affluent Shoppers	People whose shopping interests indicate a lifestyle similar to Affluent Shoppers	5000000
+Lifestyle	Shoppers	LS - Health Savings Accounts (HSA)/Flexible Spending Accounts (FSA) Holders	Customers who have HSA/FSA card in their wallets	5000000
+Lifestyle	Shoppers	LS - Amazon Fresh Online Customer (all categories) Lookalikes	Customers who are Amazon Fresh Online lookalikes	4500000
+Lifestyle	Shoppers	IM - Indian Groceries - Amazon US	Shoppers that ordered Indian groceries during the past 12 months on Amazon US	3000000
+Lifestyle	Shoppers	LS - Frequent Shoppers	People who are Frequent Shoppers	3000000
+Lifestyle	Shoppers	LS - Allies of Diversity , Equity & Inclusion	This audience segments contains consumers who are likely supporters of Diversity, Equity & Inclusion based on their purchase habits and streaming behaviour. This is a lifestyle audience that's developed as a part of Amazon Canvas (Agency Lifestyle Audience)	2000000
+Lifestyle	Shoppers	LS - Interested in Internet Famous Viral Products	People whose shopping activities indicate that they are interested in viral and trending products .	1500000
+Lifestyle	Shoppers	LS - SMART_Social_Baby_Storefront_Persona	This audience is for customers who viewed Creator posts on social media and then bought products from Creator storefronts in the baby segment.	1000000
+Lifestyle	Shoppers	LS - New Shoppers	People who are New Shoppers	1000000
+Lifestyle	Shoppers	LS - Rewards Seekers	People whose shopping interests indicate a lifestyle similar to Rewards Seekers	800000
+Lifestyle	Shoppers	LS - Interested in App - Shopping	Customers interested in shopping apps	600000
+Lifestyle	Shoppers	LS - Whole Foods Market Body Care Offline Customers	Customers who are Whole Foods Market Body Care Offline Lookalikes	250000
+Lifestyle	Shoppers	LS - Whole Foods Market Health & Beauty Online Customers	Customers who are Whole Foods Market Health & Beauty Online Lookalikes	200000
+Lifestyle	Shoppers	LS - Frustration Free Packaging (FFP) Shoppers	People who use frustration free packaging items. This audience is aligned with the Amazon Canvas Program	150000
+Lifestyle	Shoppers	LS - Luxury Stores Customers	Customers who purchased loose gemstones or luxury beauty products in the past 12 months	150000
+Lifestyle	Shoppers	LS - Whole Foods Market Prepared Meals Offline Customers	Customers who are Whole Foods Market Prepared Meals Offline Lookalikes	100000
+Lifestyle	Shoppers	LS - Whole Foods Market Refrigerated Dairy Foods Online Customers	Customers who are Whole Foods Market Refrigerated Dairy Foods Online Lookalikes	70000
+Lifestyle	Shoppers	LS - Whole Foods Market Non Dairy Substitutes Online Customers	Customers who are Whole Foods Market Non Dairy Substitutes Online Lookalikes	60000
+Lifestyle	Shoppers	LS - Whole Foods Market Household Cleaning Offline Customers	Customers who are Whole Foods Market Household Cleaning Offline Lookalikes	50000
+Lifestyle	Shoppers	LS - Whole Foods Market Meat & Seafood Offline Customers	Customers who are Whole Foods Market Meat & Seafood Offline Lookalikes	40000
+Lifestyle	Shoppers	LS - Whole Foods Market Refrigerated Dairy Food Offline Customers	Customers who are Whole Foods Market Refrigerated Dairy Food Offline Lookalikes	40000
+Lifestyle	Shoppers	LS - Whole Foods Market Produce Offline Customers	Customers who are Whole Foods Market Produce Offline Lookalikes	40000
+Lifestyle	Shoppers	LS - Whole Foods Market Offline Customers (all categories)	Customers who are Whole Foods Market Offline Lookalikes	30000
+Lifestyle	Shoppers	LS - Whole Foods Market Bakery Offline Customers	Customers who are Whole Foods Market Bakery Offline Lookalikes	30000
+Lifestyle	Shoppers	LS - Whole Foods Market Packaged & Canned Foods Online Customers	Customers who are Whole Foods Market Packaged & Canned Foods Online Lookalikes	30000
+Lifestyle	Shoppers	LS - Whole Foods Market Milk Online Customers	Customers who are Whole Foods Market Milk Online Lookalikes	20000
+Lifestyle	Shoppers	LS - Whole Foods Market Paper & Household Products Online Customers	Customers who are Whole Foods Market Paper & Household Products Online Lookalikes	20000
+Lifestyle	Shoppers	LS - Whole Foods Market Functional Snacks Offline Customers	Customers who are Whole Foods Market Functional Snacks Offline Lookalikes	20000
+Lifestyle	Shoppers	LS - Whole Foods Market Frozen Grocery Offline Customers	Customers who are Whole Foods Market Frozen Grocery Offline Lookalikes	20000
+Lifestyle	Shoppers	LS - Whole Foods Market Non Dairy Substitutes Offline Customers	Customers who are Whole Foods Market Non Dairy Substitutes Offline Lookalikes	20000
+Lifestyle	Shoppers	LS - Whole Foods Market Sweets Online Customers	Customers who are Whole Foods Market Sweets Online Lookalikes	20000
+Lifestyle	Shoppers	LS - Whole Foods Market Ready to Drink Beverages Online Customers	Customers who are Whole Foods Market Ready to Drink Beverages Online Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Meat & Seafood Online Customers	Customers who are Whole Foods Market Meat & Seafood Online Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Packaged & Canned Foods Offline Customers	Customers who are Whole Foods Market Packaged & Canned Foods Offline Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Sweets Offline Customers	Customers who are Whole Foods Market Sweets Offline Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Condiments Online Customers	Customers who are Whole Foods Market Condiments Online Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Salty Snacks Online Customers	Customers who are Whole Foods Market Salty Snacks Online Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Ready to Drink Beverage Offline Customers	Customers who are Whole Foods Market Ready to Drink Beverage Offline Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Bakery Online Customers Lookalikes	Customers who are Whole Foods Market Prepared Meals Online Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Coffee & Tea Online Customers	Customers who are Whole Foods Market Coffee & Tea Online Lookalikes	10000
+Lifestyle	Shoppers	LS - Whole Foods Market Produce Online Customers	Customers who are Whole Foods Market Produce Online Lookalikes	5000
+Lifestyle	Shoppers	LS - Whole Foods Market Pet Supplies Online Customers	Customers who are Whole Foods Market Pet Supplies Online Lookalikes	5000
+Lifestyle	Shoppers	LS - Whole Foods Market Salty Snacks Offline Customers	Customers who are Whole Foods Market Salty Snacks Offline Lookalikes	5000
+Lifestyle	Shoppers	LS - Whole Foods Market Body Care Online Customers	Customers who are Whole Foods Market Body Care Online Lookalikes	5000
+Lifestyle	Shoppers	Amazon Fresh Online Lookalikes	Customers who are Amazon Fresh Online Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Ready To Drink Beverages Lookalikes	Customers who are Amazon Fresh Offline Ready To Drink Beverages Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Salty Snacks Lookalikes	Customers who are Amazon Fresh Offline Salty Snacks Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Functional Snacks Lookalikes	Customers who are Amazon Fresh Online Functional Snacks Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Paper & Household Products Lookalikes	Customers who are Amazon Fresh Online Paper & Household Products Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Frozen Grocery Lookalikes	Customers who are Amazon Fresh Online Frozen Grocery Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Milk Lookalikes	Customers who are Amazon Fresh Online Milk Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Refrigerated Dairy Foods Lookalikes	Customers who are Amazon Fresh Offline Refrigerated Dairy Foods Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Sweets Lookalikes	Customers who are Amazon Fresh Offline Sweets Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Lookalikes	Customers who are Amazon Fresh Offline Lookalikes	1
+Lifestyle	Shoppers	LS - Whole Foods Market Health & Beauty Offline Customers	Customers who are Whole Foods Market Health & Beauty Offline Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Bakery Item Lookalikes	Customers who are Amazon Fresh Offline Bakery Item Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Coffee & Tea Lookalikes	Customers who are Amazon Fresh Online Coffee & Tea Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Non-Dairy Substitutes Lookalikes	Customers who are Amazon Fresh Online Non-Dairy Substitutes Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Packaged & Canned Foods Lookalikes	Customers who are Amazon Fresh Offline Packaged & Canned Foods Lookalikes	1
+Lifestyle	Shoppers	LS - Whole Foods Market Condiments Offline Customers	Customers who are Whole Foods Market Condiments Offline Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Household Cleaning Lookalikes	Customers who are Amazon Fresh Online Household Cleaning Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Meat & Seafood Lookalikes	Customers who are Amazon Fresh Online Meat & Seafood Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Sweets Lookalikes	Customers who are Amazon Fresh Online Sweets Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Frozen Grocery Lookalikes	Customers who are Amazon Fresh Offline Frozen Grocery Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Condiments Lookalikes	Customers who are Amazon Fresh Online Condiments Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Milk Lookalikes	Customers who are Amazon Fresh Offline Milk Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Functional Snacks Lookalikes	Customers who are Amazon Fresh Offline Functional Snacks Lookalikes	1
+Lifestyle	Shoppers	LS - Whole Foods Market Coffee & Tea Offline Customers	Customers who are Whole Foods Market Coffee & Tea Offline Lookalikes	1
+Lifestyle	Shoppers	LS - Whole Foods Market Pet Supplies Offline Customers	Customers who are Whole Foods Market Pet Supplies Offline Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Ready To Drink Beverages Lookalikes	Customers who are Amazon Fresh Online Ready To Drink Beverages Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Pets Lookalikes	Customers who are Amazon Fresh Online Pets Lookalikes	1
+Lifestyle	Shoppers	LS - Whole Foods Market Paper & Household Products Offline Customers	Customers who are Whole Foods Market Paper & Household Products Offline Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Produce Lookalikes	Customers who are Amazon Fresh Online Produce Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Prepared Meals Lookalikes	Customers who are Amazon Fresh Online Prepared Meals Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Offline Meat & Seafood Lookalikes	Customers who are Amazon Fresh Offline Meat & Seafood Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Bakery Item Lookalikes	Customers who are Amazon Fresh Online Bakery Item Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Salty Snacks Lookalikes	Customers who are Amazon Fresh Online Salty Snacks Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Body Care Lookalikes	Customers who are Amazon Fresh Online Body Care Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Refrigerated Dairy Foods Lookalikes	Customers who are Amazon Fresh Online Refrigerated Dairy Foods Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Health & Beauty Lookalikes	Customers who are Amazon Fresh Online Health & Beauty Lookalikes	1
+Lifestyle	Shoppers	Amazon Fresh Online Packaged & Canned Foods Lookalikes	Customers who are Amazon Fresh Online Packaged & Canned Foods Lookalikes	1
+Lifestyle	Students & Professionals	LS - Collegiate-Age Students and Academia	People whose shopping interests indicate a lifestyle similar to Collegiate-Age Students and Academia	20000000
+Lifestyle	Students & Professionals	LS - Becoming Musicians	People whose shopping interests indicate a lifestyle similar to people Becoming Musicians	150000
+Lifestyle	Students & Professionals	LS - B2B - Amazon Business - Technical & Engineering Leaders	Amazon Business users in technical or engineering leadership roles (engineering/technology/IT leaders).	40000
+Lifestyle	Students & Professionals	LS - B2B - Amazon Business - Technical & Engineering Professionals	Amazon Business users in software, data, AI, IT operations, or tech security roles (developers, architects, DevOps/MLOps, AI and data professionals, sysadmins, IT support, security/InfoSec engineers).	40000
+Lifestyle	Students & Professionals	LS - B2B - Amazon Business - Procurement & Purchasing	Amazon Business users in procurement, purchasing, buying, sourcing, or supply-chain roles.	30000
+Lifestyle	Subscriptions	LS - Amazon Services Lookalikes	People who are Amazon Services Lookalikes	40000000
+Lifestyle	Subscriptions	LS - Amazon Student Lookalikes	People who are Amazon Student Lookalikes	40000000
+Lifestyle	Subscriptions	LS - Active Subscribe and Save Subscription Shoppers	People whose shopping activities indicate they are likely to use Subscribe and Save, and have an active SnS Subscription.	40000000
+Lifestyle	Subscriptions	LS - Amazon Subscribe and Save Lookalikes	People who are Amazon Subscribe and Save Lookalikes	35000000
+Lifestyle	Technology	LS - Android Users	Customers who are likely Android users	60000000
+Lifestyle	Technology	IM - Alexa Skills Purchasers	Customers who have purchased a skill on Alexa in the past 12 weeks	500000
+Lifestyle	Technology	Alexa - Pet Enthusiasts	Customers who ask Alexa questions about pet or watch/listen to pet related video/audio content or interested in pets	90000
+Lifestyle	Technology	LS - iPhone Users	Customers who are likely iPhone users	1
+Lifestyle	Technology	LS - Non-Samsung Android Users	Customers who are likely Non-Samsung Android users over the last 60 days	0
+Lifestyle	Telecommunications	LS - Switchers to Suddenlink ISP Lookalikes	ISP customers (31-90 days ago) who switched to Suddenlink in the last 30 days	100000000
+Lifestyle	Telecommunications	LS - Verizon Wireless ISP Subscribers	Customers who are likely Verizon Wireless ISP subscribers based on their recent IP address	70000000
+Lifestyle	Telecommunications	LS - T-Mobile ISP Subscribers	Customers who are likely T-Mobile ISP subscribers based on their recent IP address	60000000
+Lifestyle	Telecommunications	LS - Switchers from Verizon Fios Lookalikes	Look-a-like of Verizon Fios customers (31-90 days ago) who switched to another ISP in last 30 days.	50000000
+Lifestyle	Telecommunications	LS - AT&T Wireless ISP Subscribers	Customers who are likely AT&T Wireless ISP subscribers based on their recent IP address	50000000
+Lifestyle	Telecommunications	LS - Switchers from AT&T Wireless ISP Lookalikes	Lookalikes based on people who switched from AT&T Wireless in the last 30 days	40000000
+Lifestyle	Telecommunications	LS - Switchers to AT&T TVBB (last 30 days) Lookalikes	Look-a-like of ISP customers (31-90 days ago) who switched to AT&T TVBB in the last 30 days.	40000000
+Lifestyle	Telecommunications	LS - Switchers from Verizon Wireless ISP Lookalikes	Lookalikes based on people who switched from Verizon Wireless in the last 30 days	40000000
+Lifestyle	Telecommunications	LS - Switchers from Suddenlink ISP Lookalikes	Suddenlink customers (31-90 days ago) who switched to another ISP in the last 30 days	40000000
+Lifestyle	Telecommunications	LS - Switchers from AT&T TVBB (last 30 days) Lookalikes	Look-a-like of AT&T TVBB customers (31-90 days ago) who switched to another ISP in last 30 days.	40000000
+Lifestyle	Telecommunications	LS - Switchers from T-Mobile ISP Lookalikes	Lookalikes based on people who switched from T-Mobile in the last 30 days	40000000
+Lifestyle	Telecommunications	LS - Cable Switchers US	If a customer visits the Amazon.com website with the same service provider 4 times in the Observation (past 365 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	40000000
+Lifestyle	Telecommunications	LS - Switchers from Optimum ISP Lookalikes	Optimum customers (31-90 days ago) who switched to another ISP in the last 30 days	35000000
+Lifestyle	Telecommunications	LS - Switchers to Verizon Fios Lookalikes	Look-a-like of ISP customers (31-90 days ago) who switched to Verizon Fios in the last 30 days.	35000000
+Lifestyle	Telecommunications	LS - Switchers to Optimum ISP Lookalikes	ISP customers (31-90 days ago) who switched to Optimum in the last 30 days	35000000
+Lifestyle	Telecommunications	LS - Comcast ISP Subscribers	Customers who are likely Comcast ISP subscribers based on their recent IP address	30000000
+Lifestyle	Telecommunications	LS - Spectrum ISP Subscribers	Customers who are likely Spectrum ISP subscribers based on their recent IP address	25000000
+Lifestyle	Telecommunications	LS - Switchers from Sprint ISP Lookalikes	Lookalikes based on people who switched from Sprint in the last 30 days	20000000
+Lifestyle	Telecommunications	LS - Potential Broadband Switchers	Customers whose activities across Amazon businesses (e.g. shopping, streaming, browsing) indicate they are likely interested in switching their broadband internet provider.	20000000
+Lifestyle	Telecommunications	LS - AT&T U-verse ISP Subscribers	Customers who are likely AT&T U-verse ISP subscribers based on their recent IP address	16000000
+Lifestyle	Telecommunications	IM - Potential Wireless Switchers US	Customers whose activities across Amazon businesses (e.g. shopping, streaming, browsing) indicate they are likely interested in switching wireless providers.	10000000
+Lifestyle	Telecommunications	LS - Wireless Switchers US	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and the Validation window (past 30 days), they are considered a switcher.	8000000
+Lifestyle	Telecommunications	LS - Verizon Fios ISP Subscribers	Customers who are likely Verizon Fios ISP subscribers based on their recent IP address	8000000
+Lifestyle	Telecommunications	LS - Cox Communications ISP Subscribers	Customers who are likely Cox Communications ISP subscribers based on their recent IP address	7000000
+Lifestyle	Telecommunications	LS - AT&T Wireless Switchers (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and AT&T Wireless in the Validation window (past 30 days), they are considered a switcher.	6000000
+Lifestyle	Telecommunications	LS - AT&T Wireless Switchers (From)	If a customer visits the Amazon.com website with AT&T Wireless in the Observation (past 90 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	6000000
+Lifestyle	Telecommunications	LS - Spectrum Business ISP Subscribers	Customers who are likely Spectrum Business ISP subscribers based on their recent IP address	6000000
+Lifestyle	Telecommunications	LS - Comcast Business ISP Subscribers	Customers who are likely Comcast Business ISP subscribers based on their recent IP address	6000000
+Lifestyle	Telecommunications	LS - AT&T Fiber (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and AT&T Fiber in the Validation window (past 30 days), they are considered a switcher.	5000000
+Lifestyle	Telecommunications	LS - Comcast To	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Comcast in the Validation window (past 30 days), they are considered a switcher.	5000000
+Lifestyle	Telecommunications	LS - Comcast From	If a customer visits the Amazon.com website with Comcast in the Observation (past 90 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	5000000
+Lifestyle	Telecommunications	LS - Verizon Wireless - Switchers (From)	If a customer visits the Amazon.com website with Verizon Wireless in the Observation (past 90 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	4500000
+Lifestyle	Telecommunications	LS - T-Mobile - Switchers (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and T-Mobile in the Validation window (past 30 days), they are considered a switcher.	4500000
+Lifestyle	Telecommunications	LS - Frontier Customers	Frontier Customers	4000000
+Lifestyle	Telecommunications	LS - Verizon Wireless - Switchers (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Verizon Wireless in the Validation window (past 30 days), they are considered a switcher.	3500000
+Lifestyle	Telecommunications	LS - Charter (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Charter in the Validation window (past 30 days), they are considered a switcher.	3500000
+Lifestyle	Telecommunications	LS - Charter (From)	If a customer visits the Amazon.com website with Charter in the Observation (past 90 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	3000000
+Lifestyle	Telecommunications	LS - Verizon FiOS To	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Verizon Fios in the Validation window (past 30 days), they are considered a switcher.	2500000
+Lifestyle	Telecommunications	LS - CenturyLink ISP Subscribers	Customers who are likely CenturyLink ISP subscribers based on their recent IP address	2000000
+Lifestyle	Telecommunications	LS - Optimum ISP Subscribers	Customers who are likely Optimum ISP subscribers based on their recent IP address	1500000
+Lifestyle	Telecommunications	LS - Frontier (From)	If a customer visits the Amazon.com website with Frontier in the Observation (past 90 days) and a different service provider in the Validation window (past 30 days), they are considered a switcher.	1500000
+Lifestyle	Telecommunications	LS - Frontier Communications To	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Frontier in the Validation window (past 30 days), they are considered a switcher.	1000000
+Lifestyle	Telecommunications	LS - Cox Business ISP Subscribers	Customers who are likely Cox Business ISP subscribers based on their recent IP address	800000
+Lifestyle	Telecommunications	LS - Optimum (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Optimum in the Validation window (past 30 days), they are considered a switcher.	600000
+Lifestyle	Telecommunications	LS - Lumen (To)	If a customer visits the Amazon.com website with a different service provider in the Observation (past 90 days) and Century Link in the Validation window (past 30 days), they are considered a switcher.	450000
+Lifestyle	Telecommunications	LS - Verizon Business ISP Subscribers	Customers who are likely Verizon Business ISP subscribers based on their recent IP address	350000
+Lifestyle	Travel & Commute	LS - Upcoming Leisure Travelers	People whose shopping interests indicate a lifestyle similar to Upcoming Leisure Travelers	35000000
+Lifestyle	Travel & Commute	LS - International Travelers	US-based Amazon customers who have likely traveled internationally within the past 90 days	20000000
+Lifestyle	Travel & Commute	LS - Leisure Travelers	People whose shopping interests indicate a lifestyle similar to Leisure Travelers	10000000
+Lifestyle	Travel & Commute	LS - US International Travelers (Far East Asia)	US International Travelers (Far East Asia)	2000000
+Lifestyle	Travel & Commute	LS - US International Travelers (Africa & Indian Ocean)	US International Travelers (Africa & Indian Ocean)	700000
+Lifestyle	Travel & Commute	LS - Southeast Asia International Travelers (all)	Southeast Asia International Travelers (all)	10000

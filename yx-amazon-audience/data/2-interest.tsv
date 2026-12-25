@@ -1,0 +1,1128 @@
+type	category	name	description	daily_reach
+Interest	Art & Design	LS - Interested in Arts & Crafts	People who are interested in Arts & Crafts	100000000
+Interest	Art & Design	LS - Interested in Pop Art	People who are interested in Pop Art	6000000
+Interest	Art & Design	LS - Interested in Graphic Design	People who are interested in Graphic Design	4500000
+Interest	Art & Design	LS - Interested in Performing Arts	People who are interested in Performing Arts	300000
+Interest	Art & Design	LS - Interested in Books on Applied Arts & Design - Typography	People who are interested in Books on Applied Arts & Design - Typography	200000
+Interest	Automotive & Vehicles	LS - Interested in Automotive & Vehicles	People who are interested in Automotive & Vehicles	100000000
+Interest	Automotive & Vehicles	LS - Auto Enthusiasts	People whose shopping interests indicate a lifestyle similar to Auto Enthusiasts	100000000
+Interest	Automotive & Vehicles	LS - Car Racing Fans	People whose shopping interests indicate a lifestyle similar to Car Racing Fans	100000000
+Interest	Automotive & Vehicles	LS - Interested in Car and Crossover Vehicle	People whose browsing interests indicate a lifestyle related to Car and Crossover Vehicles	30000000
+Interest	Automotive & Vehicles	IM - Predicted Auto Intenders - Minivans	This audience reaches US users who are in-market to purchase or researching minivans.	30000000
+Interest	Automotive & Vehicles	IM - Predicted Auto Intenders - Luxury Vehicles	This audience reaches users who are in-market to purchase or researching luxury vehicles.	30000000
+Interest	Automotive & Vehicles	LS - Predicted Vehicle Owner - Electric Vehicles - Amazon Your Garage	This audience reaches US users who are predicted to potentially own EVs, based on vehicle registration signals in Amazon Your Garage.	25000000
+Interest	Automotive & Vehicles	LS - Predicted Vehicle Owner - Sedans - Amazon Your Garage	This audience reaches US users who are predicted to potentially own sedans, based on vehicle registration signals in Amazon Your Garage.	25000000
+Interest	Automotive & Vehicles	LS - Predicted Vehicle Owner - SUVs - Amazon Your Garage	This audience reaches US users who are predicted to potentially own SUVs, based on vehicle registration signals in Amazon Your Garage	25000000
+Interest	Automotive & Vehicles	IM - Predicted Auto Intenders - Hybrid Vehicles	This audience reaches US users who are in-market to purchase or researching hybrid vehicles.	25000000
+Interest	Automotive & Vehicles	IM - Predicted Auto Intenders - Pickup Trucks	This audience reaches US users who are in-market to purchase or researching pickup trucks.	25000000
+Interest	Automotive & Vehicles	IM - Predicted Auto Intenders - New Vehicles	This audience reaches US users who are in-market to purchase or researching new vehicles	10000000
+Interest	Beauty & Grooming	LS - Interested in Hair Products	People who are interested in Hair Products	100000000
+Interest	Beauty & Grooming	LS - Interested in Skin Care Products	People who are interested in Skin Care Products	100000000
+Interest	Beauty & Grooming	LS - Face Skincare Product Shoppers	People whose shopping interests indicate a lifestyle similar to Face Skincare Product Shoppers	90000000
+Interest	Beauty & Grooming	LS - Interested in Premium Beauty products	People who are interested in Premium Beauty Products	80000000
+Interest	Beauty & Grooming	LS - Interested in Body Skin Care Products	People whose shopping activities indicates that they are interested in body skincare products	80000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Activities - Hair Styling	People who are interested in Beauty Activities - Hair Styling	80000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Activities - Shaving & Hair Removal	People who are interested in Beauty Activities - Shaving & Hair Removal	70000000
+Interest	Beauty & Grooming	LS - Interested in Shampoo & Conditioner	People whose shopping activities indicate that they have an interest in Shampoo & Conditioner	60000000
+Interest	Beauty & Grooming	LS - Interested in Facial Creams & Moisturizers	People whose shopping activities indicates that they are interested in Facial Creams & Moisturizers	50000000
+Interest	Beauty & Grooming	LS - Interested in Cleansers or Toners & Astringents	People whose shopping activities indicates that they are interested in Cleansers or Toners & Astringents	50000000
+Interest	Beauty & Grooming	LS - Interested in Facial Treatments & Masks	People whose shopping activities indicates that they are interested in Facial Treatments & Masks	50000000
+Interest	Beauty & Grooming	LS - Interested in Hair Styling Accessories	People whose shopping activities indicate that they have an interest in hair styling accessories	50000000
+Interest	Beauty & Grooming	LS - Interested in Men's Shave & Hair Removal	People whose shopping activities indicates that they are interested in Men's Shave & Hair Removal	45000000
+Interest	Beauty & Grooming	LS - Interested in Skin Care Products - Facial Cleanser	People who are interested in Skin Care Products - Facial Cleanser	40000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Products - Eye Makeup	People who are interested in Beauty Products - Eye Makeup	40000000
+Interest	Beauty & Grooming	LS - Interested in Face Moisturizers	People whose shopping activities indicates that they are interested in Face Moisturizers	40000000
+Interest	Beauty & Grooming	LS - Interested in Sunscreen & Tanning Products	People whose shopping activities indicates that they are interested in Sunscreen & Tanning Products	35000000
+Interest	Beauty & Grooming	LS - Interested in Women's Shave & Hair Removal	People whose shopping activities indicates that they are interested in Women's Shave & Hair Removal	35000000
+Interest	Beauty & Grooming	LS - Interested in Body Lotions	People whose shopping activities indicates that they are interested in Body Lotions	35000000
+Interest	Beauty & Grooming	LS - Interested in Premium Beauty Skincare	People who are interested in Premium Beauty Skincare Products	35000000
+Interest	Beauty & Grooming	LS - Skin Protection Product Shoppers	People whose shopping interests indicate a lifestyle similar to Skin Protection Product Shoppers	30000000
+Interest	Beauty & Grooming	LS - Interested in Facial Serums	People whose shopping activities indicates that they are interested in Facial Serums	30000000
+Interest	Beauty & Grooming	LS - Interested in Lip Care Products	People whose shopping activities indicates that they are interested in Lip Care Products	30000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Products - Women's Fragrance	People who are interested in Beauty Products - Women's Fragrance	25000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Products - Professional Salon & Spa	People who are interested in Beauty Products - Professional Salon & Spa	25000000
+Interest	Beauty & Grooming	LS - Interested in Hair Coloring Products	People whose shopping activities indicate that they have an interest in Hair Coloring Products	20000000
+Interest	Beauty & Grooming	LS - Interested in Hair Extensions, Wigs & Accessories	People whose shopping activities indicate that they have an interest in Hair Extensions, Wigs & Accessories	20000000
+Interest	Beauty & Grooming	LS - Interested in Facial Masks	People whose shopping activities indicates that they are interested in Facial Masks	18000000
+Interest	Beauty & Grooming	LS - Interested in Body Creams	People whose shopping activities indicates that they are interested inBody Creams	18000000
+Interest	Beauty & Grooming	LS - Interested in Men's Shaving Razors & Blades	People whose shopping activities indicates that they are interested in Men's Shaving Razors & Blades	16000000
+Interest	Beauty & Grooming	LS - Interested in Hair Treatment Oils	People whose shopping activities indicate that they have an interest in Hair Treatment Oils	14000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Products - Men's Fragrance	People who are interested in Beauty Products - Men's Fragrance	14000000
+Interest	Beauty & Grooming	LS - Interested in Women's Shaving Razors & Blades	People whose shopping activities indicates that they are interested in Women's Shaving Razors & Blades	14000000
+Interest	Beauty & Grooming	LS - Baby Skin Care Shoppers	People whose shopping interests indicate a lifestyle similar to Baby Skin Care Shoppers	12000000
+Interest	Beauty & Grooming	LS - Interested in Hair Cutting Tools	People whose shopping activities indicate that they have an interest in hair cutting tools.	12000000
+Interest	Beauty & Grooming	LS - Interested in Pore Cleansing Strips	People whose shopping activities indicates that they are interested in Pore Cleansing Strips	10000000
+Interest	Beauty & Grooming	LS - Interested in Hair Treatment Masks	People whose shopping activities indicate that they have an interest in Hair Treatment Masks	10000000
+Interest	Beauty & Grooming	LS - Interested in Beauty Products - Professional Skincare	People who are interested in Beauty Products - Professional Skincare	10000000
+Interest	Beauty & Grooming	LS- Interested in Beard & Mustache Care	People whose shopping activities indicates that they are interested in Beard & Mustache Care	9000000
+Interest	Beauty & Grooming	LS - Interested in Facial Polishes & Scrubs	People whose shopping activities indicates that they are interested in Facial Polishes & Scrubs	7000000
+Interest	Beauty & Grooming	LS - Interested in Facial Night Creams	People whose shopping activities indicates that they are interested in in Facial Night Creams	6000000
+Interest	Beauty & Grooming	LS - Interested in Women's Hair Epilators, Groomers & Trimmers	People whose shopping activities indicates that they are interested in Women's Hair Epilators, Groomers & Trimmers	6000000
+Interest	Beauty & Grooming	LS - Interested in Scalp Treatments	People whose shopping activities indicate that they have an interest in Scalp Treatments	6000000
+Interest	Beauty & Grooming	LS - Interested in Facial Skin Care Sets & Kits	People whose shopping activities indicates that they are interested in Facial Skin Care Sets & Kits	6000000
+Interest	Beauty & Grooming	LS - Interested in Skin Care Sets & Kits	People whose shopping activities indicates that they are interested in Skin Care Sets & Kits	6000000
+Interest	Beauty & Grooming	LS - Interested in Skin Care Products - Scrubs & Body Treatments	People who are interested in Skin Care Products - Scrubs & Body Treatments	6000000
+Interest	Beauty & Grooming	LS - Interested in Men's Shaving Creams, Lotions & Gels	People whose shopping activities indicates that they are interested in Men's Shaving Creams, Lotions & Gels	6000000
+Interest	Beauty & Grooming	LS - Interested in Facial Peels	People whose shopping activities indicates that they are interested in Facial Peels	5000000
+Interest	Beauty & Grooming	LS - Interested in Women's Shaving Creams, Lotions & Gels	People whose shopping activities indicates that they are interested in Women's Shaving Creams, Lotions & Gels	4000000
+Interest	Beauty & Grooming	LS - Interested in Hair Perms, Relaxers & Texturizers	People whose shopping activities indicate that they have an interest in hair styling accessories	2500000
+Interest	Beauty & Grooming	LS - Interested in Facial Microdermabrasion Products	People whose shopping activities indicates that they are interested in Facial Microdermabrasion Products	900000
+Interest	Beauty & Grooming	LS- Interested in Laser, Light & Electrolysis Hair Removal	People whose shopping activities indicates that they are interested in Laser, Light & Electrolysis Hair Removal	900000
+Interest	Books	LS - Romantic Comedy Fans	People whose shopping interests indicate a lifestyle similar to Romantic Comedy Fans	100000000
+Interest	Books	LS - Book enthusiasts	People whose shopping interests indicate a lifestyle similar to Book enthusiasts	100000000
+Interest	Books	LS - Interested in Books - Fiction Books	People who are interested in Books - Fiction Books	60000000
+Interest	Books	LS - Interested in Literature & Fiction	People who are interested in Literature & Fiction	60000000
+Interest	Books	LS - Fiction Book Fans	People whose shopping interests indicate a lifestyle similar to Fiction Book Fans	60000000
+Interest	Books	LS - Interested in Children's Books	People whose shopping activities indicate they are interested in Children's Books	50000000
+Interest	Books	LS - Interested in Genre Fiction	People who are interested in Genre Fiction	45000000
+Interest	Books	LS - Romance Fans	People who are Romance Fans	35000000
+Interest	Books	LS - Interested in Mystery, Thriller & Suspense	People who are interested in Mystery, Thriller & Suspense	30000000
+Interest	Books	LS - Interested in Mysteries & Thrillers Books	People who are interested in Mysteries & Thrillers Books	30000000
+Interest	Books	LS - Interested in all Health, Fitness & Dieting Books	People whose shopping activities indicate they are interested in all Health, Fitness & Dieting Books	30000000
+Interest	Books	LS - Interested in Books on United States	People who are interested in Books on United States	25000000
+Interest	Books	LS - Interested in Books for Teens & Young Adults	People who are interested in Books for Teens & Young Adults	25000000
+Interest	Books	LS - Interested in Biographies & Memoirs	People who are interested in Biographies & Memoirs	25000000
+Interest	Books	LS - Interested in Thrillers & Suspense Books	People whose shopping activities indicate they are interested in Thrillers & Suspense Books	25000000
+Interest	Books	LS - Interested in Science Fiction & Fantasy	People who are interested in Science Fiction & Fantasy	25000000
+Interest	Books	LS - Interested in Children's Animal Books	People who are interested in Children's Animal Books	25000000
+Interest	Books	LS - Interested in Books - Children's Literature	People who are interested in Books - Children's Literature	25000000
+Interest	Books	LS - Interested in Romance	People who are interested in Romance	25000000
+Interest	Books	LS - Interested in Literary Fiction	People who are interested in Literary Fiction	25000000
+Interest	Books	LS - Interested in Arts & Photography Books	People who are interested in Arts & Photography Books	25000000
+Interest	Books	LS - Interested in all History Books	People whose shopping activities indicate they are interested in all History Books	20000000
+Interest	Books	LS - Interested in Life - Kids & Parenting	People who are interested in Life - Kids & Parenting	20000000
+Interest	Books	LS - Interested in Fantasy	People who are interested in Fantasy	20000000
+Interest	Books	LS - Interested in Women's Fiction	People who are interested in Women's Fiction	20000000
+Interest	Books	LS - Interested in Books on Mysteries & Detective	People who are interested in Mysteries & Detectives	20000000
+Interest	Books	LS - Interested in Parenting & Relationships	People who are interested in Parenting & Relationships	20000000
+Interest	Books	LS - Interested in Children's Humor Books	People whose shopping activities indicate they are interested in Children's Humor Books	18000000
+Interest	Books	LS - Interested in Teen & Young Adult Literature & Fiction	People who are interested in Teen & Young Adult Literature & Fiction	18000000
+Interest	Books	LS - Interested in Adventure Books	People who are interested in Adventure Books	18000000
+Interest	Books	LS - Interested in Humor	People who are interested in Humor	18000000
+Interest	Books	LS - Interested in Children's Education & Nonfiction Books	People whose shopping activities indicate they are interested in Children's Education & Nonfiction Books	18000000
+Interest	Books	LS - Interested in Mystery Books	People who are interested in Mystery Books	16000000
+Interest	Books	LS - Crime and Thriller Literature	People whose shopping interests indicate a lifestyle similar to Crime and Thriller Literature Fans	16000000
+Interest	Books	LS - Interested in Contemporary Romance Books	People who are interested in Contemporary Romance Books	16000000
+Interest	Books	LS - Interested in Action & Adventure Books	People who are interested in Action & Adventure Books	16000000
+Interest	Books	LS - Interested in Children's Action & Adventure Books	People who are interested in Children's Action & Adventure Books	14000000
+Interest	Books	LS - Interested in Science Fiction	People who are interested in Science Fiction	14000000
+Interest	Books	LS - Interested in Horror Fiction Books	People who are interested in Horror Fiction Books	14000000
+Interest	Books	LS - Interested in Contemporary Fiction	People who are interested in Contemporary Fiction	14000000
+Interest	Books	LS - Interested in Memoirs	People who are interested in Memoirs	14000000
+Interest	Books	LS - Interested in Murder Mystery Books	People who are interested in murder-mystery books	12000000
+Interest	Books	LS - Interested in Retirement	People whose shopping interests indicate a lifestyle similar to Retirement	12000000
+Interest	Books	LS - Interested in Fairy Tales, Folk Tales & Myths	People who are interested in Fairy Tales, Folk Tales & Myths	12000000
+Interest	Books	LS - Interested in Historical Fiction	People who are interested in Historical Fiction	12000000
+Interest	Books	LS - Interested in Children' Classics Books	People whose shopping activities indicate they are interested in Children' Classics Books	12000000
+Interest	Books	LS - Interested in Goodreads Fiction books	Goodreads users who follow or like the Fiction genre on Goodreads.	10000000
+Interest	Books	LS - Interested in Classics	People who are interested in Classics	10000000
+Interest	Books	LS - Interested in Management & Leadership Books	People whose shopping activities indicate they are interested in Management & Leadership Books	10000000
+Interest	Books	LS - Interested in Books about Leaders & Notable People	People who are interested in Books about Leaders & Notable People	10000000
+Interest	Books	LS - Interested in Children's Arts, Music & Photography Books Books	People whose shopping activities indicate they are interested in Children's Arts, Music & Photography Books Books	10000000
+Interest	Books	LS - Interested in Humor & Satire Books	People whose shopping activities indicate they are interested in Humor & Satire Books	10000000
+Interest	Books	LS - Interested in Goodreads Romance books	Goodreads users who follow or like the Romance genre on Goodreads.	9000000
+Interest	Books	LS - Interested in Goodreads Audiobook books	Goodreads users who follow or like the Audiobook genre on Goodreads.	9000000
+Interest	Books	LS - Interested in Arts & Literature	People who are interested in Arts & Literature	9000000
+Interest	Books	LS - Interested in Crime Books	People whose shopping activities indicate they are interested in Crime Books	9000000
+Interest	Books	LS - Interested in Graphic Novels	People who are interested in Graphic Novels	9000000
+Interest	Books	LS - Interested in Arts & Literature Biographies & Memoirs Books	People who are interested in Arts & Literature Biographies & Memoirs Books	9000000
+Interest	Books	LS - Interested in Historical Books	People who are interested in Historical Books	9000000
+Interest	Books	LS - Interested in Teen & Young Adult Science Fiction & Fantasy	People who are interested in Teen & Young Adult Science Fiction & Fantasy	9000000
+Interest	Books	LS - Interested in Goodreads Fantasy books	Goodreads users who follow or like the Fantasy genre on Goodreads.	8000000
+Interest	Books	LS - Interested in Studying & Workbooks	People who are interested in Studying & Workbooks	8000000
+Interest	Books	LS - Interested in Fantasy Romance Books	People who are interested in Fantasy Romance Books	8000000
+Interest	Books	LS - Interested in Ethinic & National Biographies	People who are interested in Ethinic & National Biographies	8000000
+Interest	Books	LS - Interested in Romantic Comedy	People who are interested in Romantic Comedy	8000000
+Interest	Books	LS - Interested in Books - Engineering & Transportation Books	People who are interested in Books - Engineering & Transportation Books	8000000
+Interest	Books	LS - Interested in Anthologies & Short Stories	People who are interested in Anthologies & Short Stories	8000000
+Interest	Books	LS - Interested in Romantic Suspense Books	People whose shopping activities indicate they are interested in Romantic Suspense Books	8000000
+Interest	Books	LS - Interested in Goodreads Historical Fiction books	Goodreads users who follow or like the Historical Fiction genre on Goodreads.	7000000
+Interest	Books	LS - Interested in Goodreads Thriller books	Goodreads users who follow or like the Thriller genre on Goodreads.	7000000
+Interest	Books	LS - Interested in Goodreads Contemporary books	Goodreads users who follow or like the Contemporary genre on Goodreads.	7000000
+Interest	Books	LS - Interested in Professional & Academic Biographies	People who are interested in Professional & Academic Biographies	7000000
+Interest	Books	LS - Interested in Paranormal Romance Books	People who are interested in Paranormal Romance Books	7000000
+Interest	Books	LS - Interested in Historical Romance	People who are interested in Historical Romance	7000000
+Interest	Books	LS - Interested in New Adult & College Romance Books	People who are interested in New Adult & College Romance Books	7000000
+Interest	Books	LS - Interested in Books on Alternative Medicine	People who are interested in Books on Alternative Medicine	7000000
+Interest	Books	LS - Interested in Goodreads Mystery books	Goodreads users who follow or like the Mystery genre on Goodreads.	6000000
+Interest	Books	LS - Interested in Goodreads Young Adult books	Goodreads users who follow or like the Young Adult genre on Goodreads.	6000000
+Interest	Books	LS - Interested in Goodreads Suspense books	Goodreads users who follow or like the Suspense genre on Goodreads.	6000000
+Interest	Books	LS - Interested in Goodreads Book Club books	Goodreads users who follow or like the Book Club genre on Goodreads.	6000000
+Interest	Books	LS - Interested in Teen & Young Adult Romance	People who are interested in Teen & Young Adult Romance	6000000
+Interest	Books	LS - Interested in Mythology & Folk Tales	People who are interested in Mythology & Folk Tales	6000000
+Interest	Books	LS - Interested in Physiology and Immunology Books	People who are interested in Physiology and Immunology Books	6000000
+Interest	Books	LS - Interested in Personal Finance Books	People whose shopping activities indicate they are interested in Personal Finance Books	6000000
+Interest	Books	LS - Interested in Sword & Sorcery Fantasy Books	People who are interested in Sword & Sorcery Fantasy Books	6000000
+Interest	Books	LS - Interested in Goodreads Non Fiction books	Goodreads users who follow or like the Non Fiction genre on Goodreads.	5000000
+Interest	Books	LS - Interested in Children's Comics & Graphic Novels	People whose shopping activities indicate they are interested in Children's Comics & Graphic Novels	5000000
+Interest	Books	LS - Interested in Poetry	People who are interested in Poetry	5000000
+Interest	Books	LS - Interested in Dystopian Fantasy Books	People who are interested in Dystopian Fantasy Books	5000000
+Interest	Books	LS - Interested in Books on Diets	People who are interested in Books on Diets	5000000
+Interest	Books	LS - Interested in Goodreads Mystery Thriller books	Goodreads users who follow or like the Mystery Thriller genre on Goodreads.	4500000
+Interest	Books	LS - Interested in Goodreads Crime books	Goodreads users who follow or like the Crime genre on Goodreads.	4500000
+Interest	Books	LS - Interested in Goodreads Science Fiction books	Goodreads users who follow or like the Science Fiction genre on Goodreads.	4500000
+Interest	Books	LS - Interested in Goodreads Historical books	Goodreads users who follow or like the Historical genre on Goodreads.	4500000
+Interest	Books	LS - Interested in Teen and Young Adult Education Books	People who are interested in Teen and Young Adult Education Books	4500000
+Interest	Books	LS - Interested in Conspiracy Suspense Books	People who are interested in Conspiracy Suspense Books	4500000
+Interest	Books	LS - Interested in Military Romance Books	People who are interested in Military Romance Books	4500000
+Interest	Books	LS - Interested in Books - Law Books	People who are interested in Books - Law Books	4500000
+Interest	Books	LS - Interested in Goodreads Adult books	Goodreads users who follow or like the Adult genre on Goodreads.	4000000
+Interest	Books	LS - Interested in Goodreads Adult Fiction books	Goodreads users who follow or like the Adult Fiction genre on Goodreads.	4000000
+Interest	Books	LS - Interested in Exercise & Fitness Books	People whose shopping activities indicate they are interested in Exercise & Fitness Books	4000000
+Interest	Books	LS - Interested in Business & Investing Skills Books	People whose shopping activities indicate they are interested in Business & Investing Skills Books	4000000
+Interest	Books	LS - Interested in Action & Adventure Romance Books	People whose shopping activities indicate they are interested in Action & Adventure Romance Books	4000000
+Interest	Books	LS - Interested in World Literature	People who are interested in World Literature	4000000
+Interest	Books	LS - Interested in Economics Books	People whose shopping activities indicate they are interested in Economics Books	4000000
+Interest	Books	LS - Interested in Sports Romance Books	People whose shopping activities indicate they are interested in Sports Romance Books	4000000
+Interest	Books	LS - Interested in True Crime Memoirs	People who are interested in True Crime Memoirs	4000000
+Interest	Books	LS - Interested in Kidnap Mystery Books	People who are interested in kidnap-mystery books	4000000
+Interest	Books	LS - Interested in Goodreads Contemporary Romance books	Goodreads users who follow or like the Contemporary Romance genre on Goodreads.	3500000
+Interest	Books	LS - Interested in Goodreads Literary Fiction books	Goodreads users who follow or like the Literary Fiction genre on Goodreads.	3500000
+Interest	Books	LS - Interested in Goodreads Humor books	Goodreads users who follow or like the Humor genre on Goodreads.	3500000
+Interest	Books	LS - Interested in Goodreads Woman's Fiction books	Goodreads users who follow or like the Woman's Fiction genre on Goodreads.	3500000
+Interest	Books	LS - Interested in Goodreads Adventure books	Goodreads users who follow or like the Adventure genre on Goodreads.	3500000
+Interest	Books	LS - Interested in Goodreads Classics books	Goodreads users who follow or like the Classics genre on Goodreads.	3500000
+Interest	Books	LS - Interested in Business Processes & Infrastructure Books	People whose shopping activities indicate they are interested in Business Processes & Infrastructure Books	3500000
+Interest	Books	LS - Interested in Nutrition Books	People whose shopping activities indicate they are interested in Nutrition Books	3500000
+Interest	Books	LS - Interested in Personal Health Books	People whose shopping activities indicate they are interested in Personal Health Books	3500000
+Interest	Books	LS - Interested in Dramas & Plays Books	People whose shopping activities indicate they are interested in Dramas & Plays Books	3500000
+Interest	Books	LS - Interested in Books - Pet & Animal Care Books	People who are interested in Books - Pet & Animal Care Books	3500000
+Interest	Books	LS - Interested in Goodreads Paranormal books	Goodreads users who follow or like the Paranormal genre on Goodreads.	3000000
+Interest	Books	LS - Interested in Goodreads Horror books	Goodreads users who follow or like the Horror genre on Goodreads.	3000000
+Interest	Books	LS - Interested in Goodreads Family books	Goodreads users who follow or like the Family genre on Goodreads.	3000000
+Interest	Books	LS - Interested in Goodreads Magic books	Goodreads users who follow or like the Magic genre on Goodreads.	3000000
+Interest	Books	LS - Interested in Goodreads Dystopia books	Goodreads users who follow or like the Dystopia genre on Goodreads.	3000000
+Interest	Books	LS - Interested in Post Apocalyptic Fantasy Books	People who are interested in Post Apocalyptic Fantasy Books	3000000
+Interest	Books	LS - Interested in Books - Songbooks	People who are interested in Books - Songbooks	3000000
+Interest	Books	LS - Interested in Paranormal Suspense Books	People who are interested in Paranormal Suspense Books	3000000
+Interest	Books	LS - Interested in Small Business & Entrepreneurship Books	People whose shopping activities indicate they are interested in Small Business & Entrepreneurship Books	3000000
+Interest	Books	LS - Interested in Legal Suspense Books	People who are interested in Legal Suspense Books	3000000
+Interest	Books	LS - Interested in Traveler & Explorer Biographies	People who are interested in Traveler & Explorer Biographies	3000000
+Interest	Books	LS - Interested in Holiday Romance Books	People who are interested in Holiday Romance Books	3000000
+Interest	Books	LS - Interested in Myths & Legends	People who are interested in Myths & Legends	2500000
+Interest	Books	LS - Interested in Vigilante Justice Suspense Books	People who are interested in Vigilante Justice Suspense Books	2500000
+Interest	Books	LS - Interested in Superheroes	People who are interested in Superheroes	2500000
+Interest	Books	LS - Interested in Books on Finance	People who are interested in Books on Finance	2500000
+Interest	Books	LS - Interested in Werewolves & Shifters Romance Books	People whose shopping activities indicate they are interested in Werewolves & Shifters Romance Books	2500000
+Interest	Books	LS - Interested in Professional & Technical Books	People who are interested in Professional & Technical Books	2500000
+Interest	Books	LS - Interested in Goodreads Psychological Thriller books	Goodreads users who follow or like the Psychological Thriller genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads Self Help books	Goodreads users who follow or like the Self Help genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads Romantasy books	Goodreads users who follow or like the Romantasy genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads New Adult books	Goodreads users who follow or like the New Adult genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads Enemies To Lovers books	Goodreads users who follow or like the Enemies To Lovers genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads Relationships & Identity books	Goodreads users who follow or like the Relationships & Identity genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads Psychology books	Goodreads users who follow or like the Psychology genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Goodreads War books	Goodreads users who follow or like the War genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Books about Ancient History	People who are interested in Books about Ancient History	2000000
+Interest	Books	LS - Interested in Vampires Romance Books	People whose shopping activities indicate they are interested in Vampires Romance Books	2000000
+Interest	Books	LS - Interested in Goodreads Religion books	Goodreads users who follow or like the Religion genre on Goodreads.	2000000
+Interest	Books	LS - Interested in Multicultural Romance Books	People who are interested in Multicultural Romance Books	2000000
+Interest	Books	LS - Interested in Western Romance Books	People who are interested in Western Romance Books	2000000
+Interest	Books	LS - Playwriting and Theater Books	Customers who have purchased or browsed an ASIN in playwriting and theater book browse nodes in the past year	2000000
+Interest	Books	LS - Interested in Goodreads Dark books	Goodreads users who follow or like the Dark genre on Goodreads.	1500000
+Interest	Books	LS - Interested in Goodreads Magical Realism books	Goodreads users who follow or like the Magical Realism genre on Goodreads.	1500000
+Interest	Books	LS - Interested in Goodreads author Freida McFadden books	Goodreads users who follow or like Freida McFadden on Goodreads.	1500000
+Interest	Books	LS - Interested in Goodreads Vampires books	Goodreads users who follow or like the Vampires genre on Goodreads.	1500000
+Interest	Books	LS - Interested in Goodreads Sports books	Goodreads users who follow or like the Sports genre on Goodreads.	1500000
+Interest	Books	LS - Interested in Collections & Anthologies	People who are interested in Collections & Anthologies	1500000
+Interest	Books	LS - Interested in Science Fiction Romance Books	People whose shopping activities indicate they are interested in Science Fiction Romance Books	1500000
+Interest	Books	LS - Interested in Books - Foreign Language Books	People who are interested in Books - Foreign Language Books	1500000
+Interest	Books	LS - Interested in Heist Thriller Books	People who are interested in Heist Thriller Books	1500000
+Interest	Books	LS - Interested in Accounting Books	People whose shopping activities indicate they are interested in Accounting Books	1500000
+Interest	Books	LS - Interested in Survival Biographies	People whose shopping activities indicate they are interested in Survival Biographies	1500000
+Interest	Books	LS - Interested in Goodreads Romantic Suspense books	Goodreads users who follow or like the Romantic Suspense genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Sports Romance books	Goodreads users who follow or like the Sports Romance genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Young Adult Fantasy books	Goodreads users who follow or like the Young Adult Fantasy genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Detective books	Goodreads users who follow or like the Detective genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Dark Romance books	Goodreads users who follow or like the Dark Romance genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Action books	Goodreads users who follow or like the Action genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads author Sarah J. Maas books	Goodreads users who follow or like Sarah J. Maas on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads author Colleen Hoover books	Goodreads users who follow or like Colleen Hoover on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Second Chance Romance books	Goodreads users who follow or like the Second Chance Romance genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Forced Proximity books	Goodreads users who follow or like the Forced Proximity genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Adult Romance books	Goodreads users who follow or like the Adult Romance genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads author Kristin Hannah books	Goodreads users who follow or like Kristin Hannah on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Business books	Goodreads users who follow or like the Business genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Coming Of Age books	Goodreads users who follow or like the Coming Of Age genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Holiday books	Goodreads users who follow or like the Holiday genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Dragons books	Goodreads users who follow or like the Dragons genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads British Literature books	Goodreads users who follow or like the British Literature genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Middle Grade books	Goodreads users who follow or like the Middle Grade genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads Military Fiction books	Goodreads users who follow or like the Military Fiction genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Goodreads High Fantasy books	Goodreads users who follow or like the High Fantasy genre on Goodreads.	1000000
+Interest	Books	LS - Interested in Fantasy Gaming Books	People whose shopping activities indicate they are interested in Fantasy Gaming Books	1000000
+Interest	Books	LS - Interested in Time Travel Romance	People who are interested in Time Travel Romance	1000000
+Interest	Books	LS - Interested in Business Education & Reference Books	People whose shopping activities indicate they are interested in Business Education & Reference Books	1000000
+Interest	Books	LS - Interested in Ancient & Medieval Literature Books	People whose shopping activities indicate they are interested in Ancient & Medieval Literature Books	1000000
+Interest	Books	LS - Interested in Gothic Romance Books	People whose shopping activities indicate they are interested in Gothic Romance Books	1000000
+Interest	Books	LS - Interested in App - Books & Comics	Customers interested in books and comics apps	1000000
+Interest	Books	LS - Interested in Goodreads Books About Books books	Goodreads users who follow or like the Books About Books genre on Goodreads.	900000
+Interest	Books	LS - Interested in Goodreads Historical Romance books	Goodreads users who follow or like the Historical Romance genre on Goodreads.	900000
+Interest	Books	LS - Interested in Goodreads author J.K. Rowling books	Goodreads users who follow or like J.K. Rowling on Goodreads.	900000
+Interest	Books	LS - Interested in Goodreads Mythology books	Goodreads users who follow or like the Mythology genre on Goodreads.	900000
+Interest	Books	LS - Interested in Children's Cookbooks	People whose shopping activities indicate they are interested in Children's Cookbooks	900000
+Interest	Books	LS - Interested in Women & Business Books	People whose shopping activities indicate they are interested in Women & Business Books	900000
+Interest	Books	LS - Interested in Goodreads Gothic books	Goodreads users who follow or like the Gothic genre on Goodreads.	800000
+Interest	Books	LS - Interested in Goodreads author Rebecca Yarros books	Goodreads users who follow or like Rebecca Yarros on Goodreads.	800000
+Interest	Books	LS - Interested in Goodreads Poetry books	Goodreads users who follow or like the Poetry genre on Goodreads.	800000
+Interest	Books	LS - Interested in Goodreads Retellings books	Goodreads users who follow or like the Retellings genre on Goodreads.	800000
+Interest	Books	LS - Interested in Goodreads Travel books	Goodreads users who follow or like the Travel genre on Goodreads.	800000
+Interest	Books	LS - Interested in Goodreads author Suzanne Collins books	Goodreads users who follow or like Suzanne Collins on Goodreads.	800000
+Interest	Books	LS - Interested in Health, Mind & Body Reference Books	People whose shopping activities indicate they are interested in Health, Mind & Body Reference Books	800000
+Interest	Books	LS - Interested in Medical Romance Books	People whose shopping activities indicate they are interested in Medical Romance Books	800000
+Interest	Books	LS - Interested in Goodreads Cozy books	Goodreads users who follow or like the Cozy genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads author Taylor Jenkins Reid books	Goodreads users who follow or like Taylor Jenkins Reid on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads Slow Burn books	Goodreads users who follow or like the Slow Burn genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads Small Town Romance books	Goodreads users who follow or like the Small Town Romance genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads Epic Fantasy books	Goodreads users who follow or like the Epic Fantasy genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads Music books	Goodreads users who follow or like the Music genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads France books	Goodreads users who follow or like the France genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads Fake Dating books	Goodreads users who follow or like the Fake Dating genre on Goodreads.	700000
+Interest	Books	LS - Interested in Goodreads Friendship books	Goodreads users who follow or like the Friendship genre on Goodreads.	600000
+Interest	Books	LS - Interested in Goodreads Leadership books	Goodreads users who follow or like the Leadership genre on Goodreads.	600000
+Interest	Books	LS - Interested in Goodreads Cozy Mystery books	Goodreads users who follow or like the Cozy Mystery genre on Goodreads.	600000
+Interest	Books	LS - Interested in Goodreads True Crime books	Goodreads users who follow or like the True Crime genre on Goodreads.	600000
+Interest	Books	LS - Interested in Goodreads author Alex Michaelides books	Goodreads users who follow or like Alex Michaelides on Goodreads.	600000
+Interest	Books	LS - Interested in Beauty & Fashion Books	People who are interested in Beauty & Fashion Books	600000
+Interest	Books	LS - Interested in Goodreads author Emily Henry books	Goodreads users who follow or like Emily Henry on Goodreads.	500000
+Interest	Books	LS - Interested in Goodreads author Gillian Flynn books	Goodreads users who follow or like Gillian Flynn on Goodreads.	500000
+Interest	Books	LS - Interested in Goodreads author Alice Feeney books	Goodreads users who follow or like Alice Feeney on Goodreads.	500000
+Interest	Books	LS - Interested in Goodreads Cookbooks books	Goodreads users who follow or like the Cookbooks genre on Goodreads.	500000
+Interest	Books	LS - Interested in Goodreads author Jodi Picoult books	Goodreads users who follow or like Jodi Picoult on Goodreads.	500000
+Interest	Books	LS - Lord of the Rings and Hobbit Fans	People whose shopping interests indicate a lifestyle similar to Lord of the Rings and Hobbit Fans	500000
+Interest	Books	LS - Interested in Goodreads author Lisa Jewell books	Goodreads users who follow or like Lisa Jewell on Goodreads.	450000
+Interest	Books	LS - Interested in Goodreads author Christina Lauren books	Goodreads users who follow or like Christina Lauren on Goodreads.	450000
+Interest	Books	LS - Interested in Goodreads author Nicholas Sparks books	Goodreads users who follow or like Nicholas Sparks on Goodreads.	450000
+Interest	Books	LS - Interested in Goodreads author Abby Jimenez books	Goodreads users who follow or like Abby Jimenez on Goodreads.	450000
+Interest	Books	LS - Interested in Goodreads author Liane Moriarty books	Goodreads users who follow or like Liane Moriarty on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads Speculative Fiction books	Goodreads users who follow or like the Speculative Fiction genre on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads Dark Academia books	Goodreads users who follow or like the Dark Academia genre on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads Workplace Romance books	Goodreads users who follow or like the Workplace Romance genre on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads author Andy Weir books	Goodreads users who follow or like Andy Weir on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads author Jane Austen books	Goodreads users who follow or like Jane Austen on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads author Jeneva Rose books	Goodreads users who follow or like Jeneva Rose on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads author Karin Slaughter books	Goodreads users who follow or like Karin Slaughter on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads author Lucy Score books	Goodreads users who follow or like Lucy Score on Goodreads.	400000
+Interest	Books	LS - Interested in Goodreads author Paula Hawkins books	Goodreads users who follow or like Paula Hawkins on Goodreads.	350000
+Interest	Books	LS - Interested in Goodreads author Margaret Atwood books	Goodreads users who follow or like Margaret Atwood on Goodreads.	350000
+Interest	Books	LS - Interested in Goodreads author C.S. Lewis books	Goodreads users who follow or like C.S. Lewis on Goodreads.	350000
+Interest	Books	LS - Interested in Goodreads author John Grisham books	Goodreads users who follow or like John Grisham on Goodreads.	350000
+Interest	Books	LS - Interested in Taxation Books	People whose shopping activities indicate they are interested in Taxation Books	350000
+Interest	Books	LS - Interested in Goodreads author Brandon Sanderson books	Goodreads users who follow or like Brandon Sanderson on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Nora Roberts books	Goodreads users who follow or like Nora Roberts on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author V.E. Schwab books	Goodreads users who follow or like V.E. Schwab on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads Family Drama books	Goodreads users who follow or like the Family Drama genre on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads Technology books	Goodreads users who follow or like the Technology genre on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads Personal Growth books	Goodreads users who follow or like the Personal Growth genre on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads Horror Thriller books	Goodreads users who follow or like the Horror Thriller genre on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads Italy books	Goodreads users who follow or like the Italy genre on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Bonnie Garmus books	Goodreads users who follow or like Bonnie Garmus on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Fredrik Backman books	Goodreads users who follow or like Fredrik Backman on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Matt Haig books	Goodreads users who follow or like Matt Haig on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Kate Quinn books	Goodreads users who follow or like Kate Quinn on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Lucy Foley books	Goodreads users who follow or like Lucy Foley on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Carley Fortune books	Goodreads users who follow or like Carley Fortune on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Ali Hazelwood books	Goodreads users who follow or like Ali Hazelwood on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Neil Gaiman books	Goodreads users who follow or like Neil Gaiman on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Jojo Moyes books	Goodreads users who follow or like Jojo Moyes on Goodreads.	300000
+Interest	Books	LS - Interested in Goodreads author Ana Huang books	Goodreads users who follow or like Ana Huang on Goodreads.	300000
+Interest	Books	LS - Interested in Safety & First Aid Books	People whose shopping activities indicate they are interested in Safety & First Aid Books	300000
+Interest	Books	LS - Interested in Regency Romance Books	People whose shopping activities indicate they are interested in Regency Romance Books	300000
+Interest	Books	LS - Interested in Goodreads Regency books	Goodreads users who follow or like the Regency genre on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads Military Romance books	Goodreads users who follow or like the Military Romance genre on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Riley Sager books	Goodreads users who follow or like Riley Sager on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Leigh Bardugo books	Goodreads users who follow or like Leigh Bardugo on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Laura Dave books	Goodreads users who follow or like Laura Dave on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Callie Hart books	Goodreads users who follow or like Callie Hart on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Celeste Ng books	Goodreads users who follow or like Celeste Ng on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Mary Kubica books	Goodreads users who follow or like Mary Kubica on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads author Ruth Ware books	Goodreads users who follow or like Ruth Ware on Goodreads.	250000
+Interest	Books	LS - Interested in Goodreads Clean Romance books	Goodreads users who follow or like the Clean Romance genre on Goodreads.	250000
+Interest	Books	LS - Interested in Sports Health & Safety Books	People whose shopping activities indicate they are interested in Sports Health & Safety Books	250000
+Interest	Books	LS - Interested in Books - Children's Popular Culture Literature	People who are interested in Books - Children's Popular Culture Literature	250000
+Interest	Books	LS - Interested in Goodreads author R.F. Kuang books	Goodreads users who follow or like R.F. Kuang on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Shari Lapena books	Goodreads users who follow or like Shari Lapena on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads Young Adult Romance books	Goodreads users who follow or like the Young Adult Romance genre on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Meghan Quinn books	Goodreads users who follow or like Meghan Quinn on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Penelope Douglas books	Goodreads users who follow or like Penelope Douglas on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Holly Black books	Goodreads users who follow or like Holly Black on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads Cultural books	Goodreads users who follow or like the Cultural genre on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Lisa Wingate books	Goodreads users who follow or like Lisa Wingate on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Navessa Allen books	Goodreads users who follow or like Navessa Allen on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Mia Sheridan books	Goodreads users who follow or like Mia Sheridan on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Lucinda Berry books	Goodreads users who follow or like Lucinda Berry on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Elsie Silver books	Goodreads users who follow or like Elsie Silver on Goodreads.	200000
+Interest	Books	LS - Interested in Goodreads author Malcolm Gladwell books	Goodreads users who follow or like Malcolm Gladwell on Goodreads.	200000
+Interest	Books	LS - Interested in Books about Ancient Egypt	People who are interested in Books about Ancient Egypt	200000
+Interest	Books	LS - Interested in Teen Health Books	People whose shopping activities indicate they are interested in Teen Health Books	200000
+Interest	Books	LS - Interested in Goodreads author Cassandra Clare books	Goodreads users who follow or like Cassandra Clare on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Brynne Weaver books	Goodreads users who follow or like Brynne Weaver on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Tessa Bailey books	Goodreads users who follow or like Tessa Bailey on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Harlan Coben books	Goodreads users who follow or like Harlan Coben on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads Emotional books	Goodreads users who follow or like the Emotional genre on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Emily Giffin books	Goodreads users who follow or like Emily Giffin on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Blake Crouch books	Goodreads users who follow or like Blake Crouch on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Sally Hepworth books	Goodreads users who follow or like Sally Hepworth on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Gillian McAllister books	Goodreads users who follow or like Gillian McAllister on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Robert Dugoni books	Goodreads users who follow or like Robert Dugoni on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Jennifer Lynn Barnes books	Goodreads users who follow or like Jennifer Lynn Barnes on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Kristin Harmel books	Goodreads users who follow or like Kristin Harmel on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Stephanie Garber books	Goodreads users who follow or like Stephanie Garber on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Tana French books	Goodreads users who follow or like Tana French on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author B.A. Paris books	Goodreads users who follow or like B.A. Paris on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Devney Perry books	Goodreads users who follow or like Devney Perry on Goodreads.	150000
+Interest	Books	LS - Interested in Goodreads author Lynn Painter books	Goodreads users who follow or like Lynn Painter on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Rina Kent books	Goodreads users who follow or like Rina Kent on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Mary Kay Andrews books	Goodreads users who follow or like Mary Kay Andrews on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads Artificial Intelligence books	Goodreads users who follow or like the Artificial Intelligence genre on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads Noir books	Goodreads users who follow or like the Noir genre on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Stuart Turton books	Goodreads users who follow or like Stuart Turton on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Grady Hendrix books	Goodreads users who follow or like Grady Hendrix on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Richard Osman books	Goodreads users who follow or like Richard Osman on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Kristen Ciccarelli books	Goodreads users who follow or like Kristen Ciccarelli on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Megan Miranda books	Goodreads users who follow or like Megan Miranda on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author J.T. Geissinger books	Goodreads users who follow or like J.T. Geissinger on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Sarah Penner books	Goodreads users who follow or like Sarah Penner on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Lisa Gardner books	Goodreads users who follow or like Lisa Gardner on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author B.K. Borison books	Goodreads users who follow or like B.K. Borison on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Marissa Meyer books	Goodreads users who follow or like Marissa Meyer on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author T. Kingfisher books	Goodreads users who follow or like T. Kingfisher on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Alix E. Harrow books	Goodreads users who follow or like Alix E. Harrow on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author Sadie Kincaid books	Goodreads users who follow or like Sadie Kincaid on Goodreads.	100000
+Interest	Books	LS - Interested in Goodreads author L.J. Shen books	Goodreads users who follow or like L.J. Shen on Goodreads.	100000
+Interest	Books	LS - Nicholas Sparks Fans	People whose shopping interests indicate a lifestyle similar to Nicholas Sparks Fans	90000
+Interest	Books	LS - Interested in Goodreads author Tarryn Fisher books	Goodreads users who follow or like Tarryn Fisher on Goodreads.	80000
+Interest	Books	LS - Interested in Goodreads author Sarah Beth Durst books	Goodreads users who follow or like Sarah Beth Durst on Goodreads.	70000
+Interest	Books	LS - Interested in Goodreads author Lisa Unger books	Goodreads users who follow or like Lisa Unger on Goodreads.	70000
+Interest	Books	LS - Interested in Goodreads author Catherine Steadman books	Goodreads users who follow or like Catherine Steadman on Goodreads.	70000
+Interest	Books	LS - Interested in Goodreads author Lyla Sage books	Goodreads users who follow or like Lyla Sage on Goodreads.	70000
+Interest	Books	LS - Interested in Billionaires Romance Books	People whose shopping activities indicate they are interested in Billionaires Romance Books	70000
+Interest	Books	LS - Interested in Goodreads author Patti Callahan Henry books	Goodreads users who follow or like Patti Callahan Henry on Goodreads.	60000
+Interest	Books	LS - Interested in Goodreads author Sarina Bowen books	Goodreads users who follow or like Sarina Bowen on Goodreads.	50000
+Interest	Books	LS - Interested in Goodreads author Catriona Ward books	Goodreads users who follow or like Catriona Ward on Goodreads.	50000
+Interest	Books	LS - Interested in Goodreads author Jenny Colgan books	Goodreads users who follow or like Jenny Colgan on Goodreads.	50000
+Interest	Books	LS - Interested in Goodreads author Kasie West books	Goodreads users who follow or like Kasie West on Goodreads.	40000
+Interest	Books	LS - Interested in Creative Writing Apps	People who are interested in Creative Writing Apps	30000
+Interest	Business & Careers	LS - Predicted Crypto Pro	Experienced crypto customers who likely already own trading accounts and are looking to upgrade equipment, services, and deepen their knowledge.	25000000
+Interest	Business & Careers	LS - Predicted Crypto Enthusiast	Customers curious about crypto, but not current market participants, who may benefit from beginner-friendly products and be interested in starting crypto trading accounts.	25000000
+Interest	Business & Careers	LS - Interested in Management & Leadership	People who are interested in Management & Leadership	10000000
+Interest	Business & Careers	LS - Interested in Business Life	People who are interested in Business Life	7000000
+Interest	Business & Careers	LS - Interested in Personal Finance	People who are interested in Personal Finance	6000000
+Interest	Business & Careers	LS - Interested in Economics	People who are interested in Economics	4000000
+Interest	Business & Careers	LS - Interested in Business & Money Skills	People who are interested in Business & Money Skills	4000000
+Interest	Business & Careers	LS - Interested in Business - Economics	People who are interested in Business - Economics	3500000
+Interest	Business & Careers	LS - Interested in Industries	People who are interested in Industries	3500000
+Interest	Business & Careers	LS - Interested in Investing	People who are interested in Investing	2500000
+Interest	Business & Careers	LS - Interested in Business - Marketing & Sales	People who are interested in Business - Marketing & Sales	2000000
+Interest	Business & Careers	LS - Interested in Job Hunting & Careers	People who are interested in Job Hunting & Careers	1500000
+Interest	Business & Careers	LS - Interested in Interior Design	People who are interested in Interior Design	900000
+Interest	Business & Careers	LS - Interested in Business - Investing	People who are interested in Business - Investing	700000
+Interest	Business & Careers	LS - Interested in Real Estate	People who are interested in Real Estate	500000
+Interest	Business & Careers	LS - Interested in Business - Macroeconomics	People who are interested in Business - Macroeconomics	450000
+Interest	Business & Careers	LS - Interested in Business - Microeconomics	People who are interested in Business - Microeconomics	250000
+Interest	Business & Careers	LS - Interested in Business - Labor & Industrial Economic Relations	People who are interested in Business - Labor & Industrial Economic Relations	200000
+Interest	Education & Learning	LS - Interested in Early Learning	People who are interested in Early Learning	16000000
+Interest	Education & Learning	LS - Interested in Test Preparation	People who are interested in Test Preparation	4000000
+Interest	Education & Learning	LS - Interested in Education Objective - Foreign Language Teaching	People who are interested in Education Objective - Foreign Language Teaching	2500000
+Interest	Education & Learning	LS - Interested in Higher & Continuing Education	People who are interested in Higher & Continuing Education	1500000
+Interest	Education & Learning	LS - Interested in Education & Learning - Pedagogy	People who are interested in Education & Learning - Pedagogy	250000
+Interest	Education & Learning	LS - Interested in High School Education	People who are interested in High School Education	40000
+Interest	Entertainment	LS - Favorite Streaming Genre - Musical	People whose streaming habits indicate that their favorite film genre is Musical	100000000
+Interest	Entertainment	LS - Music, Movies, TV Fans	People whose shopping interests indicate a lifestyle similar to Music, Movies, TV Fans	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Family or Children	People whose streaming habits indicate that their favorite film genre is Family or Children	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Lifestyle	People whose streaming habits indicate that their favorite film genre is Lifestyle	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Horror	People whose streaming habits indicate that their favorite film genre is Horror	100000000
+Interest	Entertainment	LS - Home Entertainers	People whose shopping interests indicate a lifestyle similar to Home Entertainers	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Science Fiction	People whose streaming habits indicate that their favorite film genre is Science Fiction	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Documentary	People whose streaming habits indicate that their favorite film genre is Documentary	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Military and War	People whose streaming habits indicate that their favorite film genre is Military and War	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Drama	People whose streaming habits indicate that their favorite film genre is Drama	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Adventure	People whose streaming habits indicate that their favorite film genre is Adventure	100000000
+Interest	Entertainment	LS - Crime Movie Fans	People whose shopping interests indicate a lifestyle similar to Crime Movie Fans	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - International	People whose streaming habits indicate that their favorite film genre is International	100000000
+Interest	Entertainment	LS - TV on AIV Shoppers	People whose shopping interests indicate a lifestyle similar to AIV TV Show Shoppers	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Fantasy	People whose streaming habits indicate that their favorite film genre is Fantasy	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Sports	People whose streaming habits indicate that their favorite film genre is Sports	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Comedy	People whose streaming habits indicate that their favorite film genre is Comedy	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Action	People whose streaming habits indicate that their favorite film genre is Action	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - History	People whose streaming habits indicate that their favorite film genre is History	100000000
+Interest	Entertainment	LS - Music enthusiasts	People whose shopping interests indicate a lifestyle similar to Music enthusiasts	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Animation Adult Interest	People whose streaming habits indicate that their favorite film genre is Animation Adult Interest	100000000
+Interest	Entertainment	LS - IMDb Entertainment Enthusiasts	People whose browsing on IMDb indicate they are Entertainment Enthusiasts	100000000
+Interest	Entertainment	LS - Denzel Washington Fans	People whose shopping interests indicate a lifestyle similar to Denzel Washington Fans	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Young Adult	People whose streaming habits indicate that their favorite film genre is Young Adult	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Arts, Entertainment and Culture	People whose streaming habits indicate that their favorite film genre is Arts, Entertainment and Culture	100000000
+Interest	Entertainment	LS - Entertainment Enthusiasts High Frequency	High Frequency shoppers of products in movies, home entertainment, virtual reality, Streaming Media Players & Devices, video game consoles. This audience is aligned with the Amazon Canvas Program	100000000
+Interest	Entertainment	LS - Harry Potter Fans	People whose shopping interests indicate a lifestyle similar to Harry Potter Fans	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Suspense	People whose streaming habits indicate that their favorite film genre is Suspense	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Western	People whose streaming habits indicate that their favorite film genre is Western	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Unscripted	People whose streaming habits indicate that their favorite film genre is Unscripted	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Special Interest	People whose streaming habits indicate that their favorite film genre is Special Interest	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Romance	People whose streaming habits indicate that their favorite film genre is Romance	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Factual	People whose streaming habits indicate that their favorite film genre is Factual	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - True Crime	People whose streaming habits indicate that their favorite film genre is True Crime	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Reality TV	People whose streaming habits indicate that their favorite film genre is Reality TV	100000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Mystery	People whose streaming habits indicate that their favorite film genre is Mystery	100000000
+Interest	Entertainment	LS -Frequent Streamers of Special Interest & Documentary	Streamers who watch Special Interest & Documentary at a frequency higher than the median streaming frequency on Amazon. This audience is part of the Amazon Canvas Program.	90000000
+Interest	Entertainment	LS - Entertainment Enthusiasts	People whose shopping interests indicate a lifestyle similar to Entertainment Enthusiasts	90000000
+Interest	Entertainment	LS - Ghosts and Supernatural Fans	People whose shopping interests indicate a lifestyle related to Ghosts and Supernatural Fans	80000000
+Interest	Entertainment	LS - Interested in IMDb Drama Movies & TV Shows	People whose browsing on IMDb indicate an interest in Drama movies and TV shows	80000000
+Interest	Entertainment	LS - Movie Streamers	People whose shopping interests indicate a lifestyle similar to Amazon Video Movie Streamers	80000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Music Videos and Concerts	People whose streaming habits indicate that their favorite film genre is Music Videos and Concerts	70000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Biography	People whose streaming habits indicate that their favorite film genre is Biographies	60000000
+Interest	Entertainment	LS - Interested in Entertainment - Action Movies & Tv Shows	People who are interested in Entertainment - Action Movies & Tv Shows	60000000
+Interest	Entertainment	LS -Frequent Streamers of Science Fiction, Fantasy, Action & Anime	Streamers who watch Science Fiction, Fantasy, Action & Anime at a frequency higher than the median streaming frequency on Amazon. This audience is part of the Amazon Canvas Program.	60000000
+Interest	Entertainment	LS -Frequent Streamers of Drama, Romance, Comedy & Musicals	Streamers who watch Drama, Romance, Comedy & Musicals at a frequency higher than the median streaming frequency on Amazon. This audience is part of the Amazon Canvas Program.	60000000
+Interest	Entertainment	LS - Literary Adaptation Fans	People whose shopping interests indicate a lifestyle similar to Literary Adaptation Fans	60000000
+Interest	Entertainment	LS - Interested in Entertainment - Drama Movies & Tv Shows	People who are interested in Entertainment - Drama Movies & Tv Shows	60000000
+Interest	Entertainment	LS - Interested in IMDb Comedy Movies & TV Shows	People whose browsing on IMDb indicate an interest in Comedy movies and TV shows	60000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Arthouse	People whose streaming habits indicate that their favorite film genre is Arthouse	60000000
+Interest	Entertainment	LS - Action and Adventure Movie Fans	People whose shopping interests indicate a lifestyle similar to Action and Adventure Movie Fans	50000000
+Interest	Entertainment	LS - Interested in IMDb Action Movies & TV Shows	People whose browsing on IMDb indicate an interest in Action movies and TV shows	50000000
+Interest	Entertainment	LS - Frequent Streamers of Family Content	Streamers who watch Family Content at a frequency higher than the median streaming frequency on Amazon. This audience is part of the Amazon Canvas Program.	50000000
+Interest	Entertainment	LS - Interested in IMDb Thriller Movies & TV Shows	People whose browsing on IMDb indicate an interest in Thriller movies and TV shows	50000000
+Interest	Entertainment	LS - Favorite Streaming Genre - EPG	People whose streaming habits indicate that their favorite film genre is EPG	50000000
+Interest	Entertainment	LS - Interested in Entertainment - Comedy Movies & Tv Shows	People who are interested in Entertainment - Comedy Movies & Tv Shows	50000000
+Interest	Entertainment	LS -Frequent Streamers of Reality TV	Streamers who watch Reality TV at a frequency higher than the median streaming frequency on Amazon. This audience is part of the Amazon Canvas Program.	50000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Holiday	People whose streaming habits indicate that their favorite film genre is Holiday	50000000
+Interest	Entertainment	LS - Sci Fi and Fantasy Fans	People whose shopping interests indicate a lifestyle similar to Sci-Fi and Fantasy Fans	45000000
+Interest	Entertainment	LS - Interested in IMDb Crime Movies & TV Shows	People whose browsing on IMDb indicate an interest in Crime movies and TV shows	45000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Anime	People whose streaming habits indicate that their favorite film genre is Anime	45000000
+Interest	Entertainment	LS - Interested in R Rated Movies & TV Shows (MPAA Maturity Rating)	People whose browsing on IMDb indicate an interest in R Rated Movies & TV Shows	40000000
+Interest	Entertainment	LS - Interested in IMDb Adventure Movies & TV Shows	People whose browsing on IMDb indicate an interest in Adventure movies and TV shows	40000000
+Interest	Entertainment	LS - TV and Movies Enthusiasts	People whose shopping interests indicate a lifestyle similar to TV and Movies Enthusiasts	40000000
+Interest	Entertainment	LS - Superhero Movies and TV shoppers	People whose shopping interests indicate a lifestyle similar to Superhero Movies and TV shoppers	40000000
+Interest	Entertainment	LS - Fans of One Direction and similar artists	People whose shopping interests indicate a lifestyle similar to Fans of One Direction and similar artists	40000000
+Interest	Entertainment	LS - Cirque Du Soleil and similar shows	People whose shopping interests indicate a lifestyle related to Cirque Du Soleil and similar shows	40000000
+Interest	Entertainment	LS - Opera Fans	Customers who have purchased or browsed an ASIN in the past year in browse nodes for opera books or ebooks, opera cds/vinyl or digital music, opera movies & TV	35000000
+Interest	Entertainment	LS - Interested in IMDb Fantasy Movies & TV Shows	People whose browsing on IMDb indicate an interest in Fantasy movies and TV shows	35000000
+Interest	Entertainment	LS - Books & Music Enthusiasts	People whose shopping interests indicate a lifestyle similar to Books & Music Shopping Enthusiasts	35000000
+Interest	Entertainment	LS - Interested in IMDb Sci-Fi Movies & TV Shows	People whose browsing on IMDb indicate an interest in Sci-Fi movies and TV shows	35000000
+Interest	Entertainment	LS - Interested in IMDb Romance Movies & TV Shows	People whose browsing on IMDb indicate an interest in Romance movies and TV shows	35000000
+Interest	Entertainment	LS - Interested in IMDb Mystery Movies & TV Shows	People whose browsing on IMDb indicate an interest in Mystery movies and TV shows	35000000
+Interest	Entertainment	LS - Romantic Drama Fans	People whose shopping interests indicate a lifestyle similar to Romantic Drama Fans	35000000
+Interest	Entertainment	LS - Interested in Humor & Entertainment	People who are interested in Humor & Entertainment	30000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Talk Show and Variety	People whose streaming habits indicate that their favorite film genre is Talk Show and Variety	30000000
+Interest	Entertainment	LS - Interested in PG-13 Rated Movies & TV Shows (MPAA Maturity Rating)	People whose browsing on IMDb indicate an interest in PG-13 Rated Movies & TV Shows	30000000
+Interest	Entertainment	LS - Mystery and Thriller Fans	People whose shopping interests indicate a lifestyle similar to Mystery and Thriller Fans	30000000
+Interest	Entertainment	LS - Interested in IMDb Horror Movies & TV Shows	People whose browsing on IMDb indicate an interest in Horror movies and TV shows	25000000
+Interest	Entertainment	LS - Interested in IMDb Family Movies & TV Shows	People whose browsing on IMDb indicate an interest in Family movies and TV shows	25000000
+Interest	Entertainment	LS - Interested in Entertainment - Horror Movies & Tv Shows	People who are interested in Entertainment - Horror Movies & Tv Shows	25000000
+Interest	Entertainment	LS - Professional Film Makers	People whose shopping interests indicate a lifestyle similar to Professional Film Makers	25000000
+Interest	Entertainment	LS - Interested in App - Entertainment	Customers who are interested in entertainment apps	25000000
+Interest	Entertainment	LS - Interested in Entertainment - Tv	People who are interested in Entertainment - Tv	20000000
+Interest	Entertainment	LS - Interested in IMDb Animation Movies & TV Shows	People whose browsing on IMDb indicate an interest in Animation movies and TV shows	20000000
+Interest	Entertainment	LS - Interested in PG Rated Movies & TV Shows (MPAA Maturity Rating)	People whose browsing on IMDb indicate an interest in PG Rated Movies & TV Shows	20000000
+Interest	Entertainment	LS - Favorite Streaming Genre - News	People whose streaming habits indicate that their favorite film genre is News	18000000
+Interest	Entertainment	LS - Interested in Most Popular and Trending Movies in IMDb	People who are interested in the current most popular and trending movies in IMDb	18000000
+Interest	Entertainment	LS - Interested in Most Popular and Trending TV Shows in IMDb	People who are interested in the current most popular and trending TV shows in IMDb	18000000
+Interest	Entertainment	LS - Hobbit/Lord of the Ring Fans	People whose shopping interests indicate a lifestyle similar to Hobbit/Lord of the Ring Fans	16000000
+Interest	Entertainment	LS - Music Producers	People whose shopping interests indicate a lifestyle similar to Music Producers	14000000
+Interest	Entertainment	LS - Interested in IMDb Biography Movies & TV Shows	People whose browsing on IMDb indicate an interest in Biography movies and TV shows	14000000
+Interest	Entertainment	LS - Sports Movies and TV Enthusiasts	People whose shopping interests indicate a lifestyle similar to Sports Movies & TV Enthusiasts	14000000
+Interest	Entertainment	LS - Interested in Entertainment - Musical Instrument Accessories	People who are interested in Entertainment - Musical Instrument Accessories	14000000
+Interest	Entertainment	LS - Interested in Subscription Video on Demand (SVOD) Streaming in IMDb	People whose browsing indicate they are Subscription Video on Demand (SVOD) streaming in IMDb	14000000
+Interest	Entertainment	LS - Interested in IMDb History Movies & TV Shows	People whose browsing on IMDb indicate an interest in History movies and TV shows	12000000
+Interest	Entertainment	LS - Interested in Entertainment - War Movies & Tv Shows	People who are interested in Entertainment - War Movies & Tv Shows	12000000
+Interest	Entertainment	LS - Interested in IMDb Documentary Movies & TV Shows	People whose browsing on IMDb indicate an interest in Documentary movies and TV shows	12000000
+Interest	Entertainment	LS - Interested in Entertainment - Movie & Tv Genres	People who are interested in Entertainment - Movie & Tv Genres	10000000
+Interest	Entertainment	LS - Interested in IMDb Sport Movies & TV Shows	People whose browsing on IMDb indicate an interest in Sport movies and TV shows	10000000
+Interest	Entertainment	LS - Interested in IMDb Western Movies & TV Shows	People whose browsing on IMDb indicate an interest in Western movies and TV shows	10000000
+Interest	Entertainment	LS - Interested in IMDb Music Movies & TV Shows	People whose browsing on IMDb indicate an interest in Music movies and TV shows	10000000
+Interest	Entertainment	LS - Interested in IMDb War Movies & TV Shows	People whose browsing on IMDb indicate an interest in War movies and TV shows	9000000
+Interest	Entertainment	LS - Barry Gibb Fans	People whose shopping interests indicate a lifestyle similar to Barry Gibb Fans	9000000
+Interest	Entertainment	LS - Interested in IMDb Short Movies & TV Shows	People whose browsing on IMDb indicate an interest in Short movies and TV shows	9000000
+Interest	Entertainment	LS - Interested in IMDb Musical Movies & TV Shows	People whose browsing on IMDb indicate an interest in Musical movies and TV shows	9000000
+Interest	Entertainment	LS - Interested in Popular and Trending Movie and TV Celebrities in IMDb	People who are interested in the current most popular and trending movie and TV celebrities in IMDb	9000000
+Interest	Entertainment	LS - Interested in IMDb Indie Movies & TV Shows	People whose browsing on IMDb indicate an interest in Indie movies and TV shows	8000000
+Interest	Entertainment	LS - Interested in Golden Globe Awards in IMDb	People who are interested in current year Golden Globe Awards, winners, and nominees in IMDb	8000000
+Interest	Entertainment	LS - Fans of Lady Gaga and similar artists	People whose shopping interests indicate a lifestyle similar to Fans of Lady Gaga and similar artists	8000000
+Interest	Entertainment	LS - Rock Music Enthusiasts	People whose music streaming and shopping activities indicate they are interested in to Rock Music	8000000
+Interest	Entertainment	LS - Interested in IMDb Lionsgate Movies & TV Shows	People whose browsing on IMDb indicate an interest in Lionsgate movies and TV shows	7000000
+Interest	Entertainment	LS - Interested in Entertainment - Musical Instruments	People who are interested in Entertainment - Musical Instruments	7000000
+Interest	Entertainment	LS - Interested in Entertainment - Music Recording Equipment	People who are interested in Entertainment - Music Recording Equipment	6000000
+Interest	Entertainment	LS - Superhero and Comic Book Movie Fans	People whose shopping interests indicate a lifestyle similar to Superhero and Comic Book Movie Fans	6000000
+Interest	Entertainment	LS - Interested in IMDb A24 Movies & TV Shows	People whose browsing on IMDb indicate an interest in A24 movies and TV shows	6000000
+Interest	Entertainment	LS - Interested in Entertainment - Radio	People who are interested in Entertainment - Radio	6000000
+Interest	Entertainment	LS - Interested in IMDb Reality-TV Movies & TV Shows	People whose browsing on IMDb indicate an interest in Reality-TV movies and TV shows	6000000
+Interest	Entertainment	LS - Interested in Entertainment - Pop Music	People who are interested in Entertainment - Pop Music	5000000
+Interest	Entertainment	LS - Paul Simon (and similar artists) Fans	People whose shopping interests indicate a lifestyle similar to Paul Simon (and similar artists) Fans	5000000
+Interest	Entertainment	LS - Interested in Entertainment - Drums & Percussion	People who are interested in Entertainment - Drums & Percussion	5000000
+Interest	Entertainment	LS - Interested in G Rated Movies & TV Shows (MPAA Maturity Rating)	People whose browsing on IMDb indicate an interest in G Rated Movies & TV Shows	5000000
+Interest	Entertainment	LS - Broadway Musical Media	Customers who have purchased or browsed Broadway Musical-relevant books, music, or movies in the past year	5000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Video Game	People whose streaming habits indicate that their favorite film genre is Video Game	5000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Soap Opera	People whose streaming habits indicate that their favorite film genre is Soap Opera	5000000
+Interest	Entertainment	LS - Pop Music Enthusiasts	People whose music streaming activities indicate they are interested in Pop Music	5000000
+Interest	Entertainment	LS - Automotive Connected Music Streamers	This audience contains users in the US who were connected to a vehicle while streaming Amazon Music in the last 3 years.	5000000
+Interest	Entertainment	LS - Interested in Emmy Awards in IMDb	People who are interested in current year Primetime Emmy Awards, winners, and nominees in IMdb	4500000
+Interest	Entertainment	LS - Gangster Movie Fans	People whose shopping interests indicate a lifestyle similar to Gangster Movie Fans	4500000
+Interest	Entertainment	LS - Crime TV Fans	People whose shopping interests indicate a lifestyle similar to Crime TV Fans	4500000
+Interest	Entertainment	LS - Country Music Enthusiasts	People whose music streaming behavior indicates they are interested in Country Music	4500000
+Interest	Entertainment	LS - Live Action Musical Fans	People whose shopping interests indicate a lifestyle similar to Live Action Musical Fans	4000000
+Interest	Entertainment	LS - Interested in IMDb Marvel Movies & TV Shows	People whose browsing on IMDb indicate an interest in Marvel movies and TV shows	4000000
+Interest	Entertainment	LS - Drama Fans	People whose shopping interests indicate a lifestyle similar to Drama Fans	3500000
+Interest	Entertainment	LS - Interested in 2000s Nostalgia Movies	People whose browsing on IMDb indicate an interest in nostalgic 2000s movies	3500000
+Interest	Entertainment	LS - Interested in Drama & Plays	People who are interested in Drama & Plays	3500000
+Interest	Entertainment	LS - Interested in Entertainment - Animation & Anime	People who are interested in Entertainment - Animation & Anime	3500000
+Interest	Entertainment	LS - Stephen King Fans	People who are Stephen King Fans	3000000
+Interest	Entertainment	LS - Interested in British Academy Film Awards (BAFTA) in IMDb	People who are interested in current year British Academy Film Awards (BAFTA), winners, and nominees in IMDb	3000000
+Interest	Entertainment	LS - Indie Film Director/Actor Fans	People whose shopping interests indicate a lifestyle similar to Indie Film Director/Actor Fans	3000000
+Interest	Entertainment	LS - Alternative Rock	People whose shopping activities indicate they are likely to listen to Alternative Rock	3000000
+Interest	Entertainment	LS - Interested in Entertainment - Pianos & Keyboards	People who are interested in Entertainment - Pianos & Keyboards	3000000
+Interest	Entertainment	LS - Interested in App - Music	Customers interested in music apps	3000000
+Interest	Entertainment	LS - Broadway Musical Merchandise	Customers who have purchased or browsed an ASIN in search refinement for "Broadway Musical" under clothing, shoes, jewelry, home & kitchen, and collectibles & fine art	3000000
+Interest	Entertainment	LS - Musical Show Fans	People whose shopping interests indicate a lifestyle similar to Musical Show lovers	2500000
+Interest	Entertainment	LS - Interested in IMDb Military / Veteran Movies & TV Shows	People whose browsing on IMDb indicate an interest in Military / Veteran movies and TV shows	2500000
+Interest	Entertainment	LS - Interested in 1990s Nostalgia Movies	People whose browsing on IMDb indicate an interest in nostalgic 90s movies	2500000
+Interest	Entertainment	LS - Interested in 1980s Nostalgia Movies	People whose browsing on IMDb indicate an interest in nostalgic 80s movies	2500000
+Interest	Entertainment	LS - Audio Streaming - Christmas & Holiday Music Enthusiasts	People whose music streaming behavior indicates they are interested in Christmas & Holiday Music	2500000
+Interest	Entertainment	LS - Interested in Entertainment - Family Movies & Tv Shows	People who are interested in Entertainment - Family Movies & Tv Shows	2000000
+Interest	Entertainment	LS - Michael Jackson Fans	People whose shopping interests indicate a lifestyle similar to Michael Jackson Fans	2000000
+Interest	Entertainment	LS - Interested in IMDb Focus Features Movies & TV Shows	People whose browsing on IMDb indicate an interest in Focus Features movies and TV shows	2000000
+Interest	Entertainment	LS - Interested in IMDb Game-Show Movies & TV Shows	People whose browsing on IMDb indicate an interest in Game-Show movies and TV shows	2000000
+Interest	Entertainment	LS - Tom Cruise Fans	People whose shopping interests indicate a lifestyle similar to Tom Cruise Fans	2000000
+Interest	Entertainment	LS - Interested in IMDb Talk-Show Movies & TV Shows	People whose browsing on IMDb indicate an interest in Talk-Show movies and TV shows	2000000
+Interest	Entertainment	LS - Marilyn Monroe Fans	People whose shopping interests indicate a lifestyle similar to Marilyn Monroe Fans	2000000
+Interest	Entertainment	LS - Audio Streaming - Inferred Students	People whose music and podcast streaming behavior indicates they are interested in Education and Studying	2000000
+Interest	Entertainment	LS - Interested in SXSW (South by Southwest) Film Festival in IMDb	People who are interested in current year SXSW Film Fetival, winners, and nominees in IMDb	2000000
+Interest	Entertainment	LS - Latin Music Enthusiasts	People whose music streaming and shopping activities indicate they are interested in Latin Music	2000000
+Interest	Entertainment	LS - Audio Streaming - Ariana Grande Fans	People whose music streaming behavior indicates they are fans of Ariana Grande	1500000
+Interest	Entertainment	LS - Audio Streaming - Elton John	People whose music streaming behavior indicates they are fans of Elton John	1500000
+Interest	Entertainment	LS - Audio Streaming - Kelly Clarkson	People whose music streaming behavior indicates they are fans of Kelly Clarkson	1500000
+Interest	Entertainment	LS - Audio Streaming - Morgan Wallen Fans	People whose music streaming behavior indicates they are fans of Morgan Wallen	1500000
+Interest	Entertainment	LS - Audio Streaming - Nat King Cole	People whose music streaming behavior indicates they are fans of Nat King Cole	1500000
+Interest	Entertainment	LS - Audio Streaming - Taylor Swift Fans	People whose music streaming behavior indicates they are fans of Taylor Swift	1500000
+Interest	Entertainment	LS - Audio Streaming - Michael Jackson	People whose music streaming behavior indicates they are fans of Michael Jackson	1500000
+Interest	Entertainment	LS - Audio Streaming - Michael Buble	People whose music streaming behavior indicates they are fans of Michael Buble	1500000
+Interest	Entertainment	LS - Interested in TV, Movie & Video Game Adaptations	People who are interested in TV, Movie & Video Game Adaptations	1500000
+Interest	Entertainment	LS - Interested in Oscars ( Academy Awards ) in IMDb	People who are interested in current year Academy Awards (Oscars ), winners, and nominees in IMDb	1500000
+Interest	Entertainment	LS - Audio Streaming - At Home Listeners	People who listen to music and podcast at home	1500000
+Interest	Entertainment	LS - 80's TV Comedy Enthusiasts	People whose shopping interests indicate a lifestyle similar to 80's TV Comedy Enthusiasts	1500000
+Interest	Entertainment	LS - Interested in Entertainment - Romance Movies & Tv Shows	People who are interested in Entertainment - Romance Movies & Tv Shows	1500000
+Interest	Entertainment	LS - Interested in IMDb Lucasfilm Movies & TV Shows	People whose browsing on IMDb indicate an interest in Lucasfilm movies and TV shows	1500000
+Interest	Entertainment	LS - Hip Hop and Rap Enthusiasts	People whose music streaming activities indicate they are likely to listen to Hip-Hop & Rap Music	1500000
+Interest	Entertainment	LS - Interested in Entertainment - Kids' Movies & Tv Shows	People who are interested in Entertainment - Kids' Movies & Tv Shows	1000000
+Interest	Entertainment	LS - Audio Streaming - Eagles Fans	People whose music streaming behavior indicates they are fans of Eagles	1000000
+Interest	Entertainment	LS - Audio Streaming - Drake Fans	People whose music streaming behavior indicates they are fans of Drake	1000000
+Interest	Entertainment	LS - Audio Streaming - Fleetwood Mac	People whose music streaming behavior indicates they are fans of Fleetwood Mac	1000000
+Interest	Entertainment	LS - Audio Streaming - Elvis Presley	People whose music streaming behavior indicates they are fans of Elvis Presley	1000000
+Interest	Entertainment	LS - Audio Streaming - Carrie Underwood	People whose music streaming behavior indicates they are fans of Carrie Underwood	1000000
+Interest	Entertainment	LS - Audio Streaming - Bruno Mars Fans	People whose music streaming behavior indicates they are fans of Bruno Mars	1000000
+Interest	Entertainment	LS - Audio Streaming - Bing Crosby	People whose music streaming behavior indicates they are fans of Bing Crosby	1000000
+Interest	Entertainment	LS - Audio Streaming - Lady Gaga	People whose music streaming behavior indicates they are fans of Lady Gaga	1000000
+Interest	Entertainment	LS - Audio Streaming - Kendrick Lamar	People whose music streaming behavior indicates they are fans of Kendrick Lamar	1000000
+Interest	Entertainment	LS - Audio Streaming - Katy Perry	People whose music streaming behavior indicates they are fans of Katy Perry	1000000
+Interest	Entertainment	LS - Audio Streaming - Post Malone Fans	People whose music streaming behavior indicates they are fans of Post Malone	1000000
+Interest	Entertainment	LS - Audio Streaming - Whitney Houston	People whose music streaming behavior indicates they are fans of Whitney Houston	1000000
+Interest	Entertainment	LS - Audio Streaming - Garth Brooks Fans	People whose music streaming behavior indicates they are fans of Garth Brooks	1000000
+Interest	Entertainment	LS - Audio Streaming - Jackson 5	People whose music streaming behavior indicates they are fans of Jackson 5	1000000
+Interest	Entertainment	LS - Audio Streaming - John Legend	People whose music streaming behavior indicates they are fans of John Legend	1000000
+Interest	Entertainment	LS - Audio Streaming - Jonas Brothers	People whose music streaming behavior indicates they are fans of Jonas Brothers	1000000
+Interest	Entertainment	LS - Audio Streaming - Frank Sinatra	People whose music streaming behavior indicates they are fans of Frank Sinatra	1000000
+Interest	Entertainment	LS - Audio Streaming - The Beatles Fans	People whose music streaming behavior indicates they are fans of The Beatles	1000000
+Interest	Entertainment	LS - Audio Streaming - Stevie Wonder	People whose music streaming behavior indicates they are fans of Stevie Wonder	1000000
+Interest	Entertainment	LS - Audio Streaming - Rihanna	People whose music streaming behavior indicates they are fans of Rihanna	1000000
+Interest	Entertainment	LS - Audio Streaming - Mariah Carey Fans	People whose music streaming behavior indicates they are fans of Mariah Carey	1000000
+Interest	Entertainment	LS - Audio Streaming - Luke Combs Fans	People whose music streaming behavior indicates they are fans of Luke Combs	1000000
+Interest	Entertainment	LS - Audio Streaming - Olivia Rodrigo Fans	People whose music streaming behavior indicates they are fans of Olivia Rodrigo	1000000
+Interest	Entertainment	LS - Independent Film Fans	People whose shopping interests indicate a lifestyle similar to Independent Film Fans	1000000
+Interest	Entertainment	LS - Interested in IMDb Pixar Movies & TV Shows	People whose browsing on IMDb indicate an interest in Pixar movies and TV shows	1000000
+Interest	Entertainment	LS - Favorite Streaming Genre - Fitness	People whose streaming habits indicate that their favorite film genre is Fitness	1000000
+Interest	Entertainment	LS - Interested in Entertainment - Digital Music	People who are interested in Entertainment - Digital Music	1000000
+Interest	Entertainment	LS - Interested in Music Videos	People whose browsing on IMDb indicate an interest in music videos	1000000
+Interest	Entertainment	LS - Hannibal Lecter Fans	People whose shopping interests indicate a lifestyle similar to Hannibal Lecter Fans	1000000
+Interest	Entertainment	LS - Interested in Entertainment - Science Fiction Movies & Tv Shows	People who are interested in Entertainment - Science Fiction Movies & Tv Shows	1000000
+Interest	Entertainment	LS - Interested in Performing Arts - Drama & Theater	People who are interested in Performing Arts - Drama & Theater	1000000
+Interest	Entertainment	LS - Interested in IMDb Searchlight Pictures Movies & TV Shows	People whose browsing on IMDb indicate an interest in Searchlight Pictures movies and TV shows	1000000
+Interest	Entertainment	LS - Interested in IMDb Female Superheroes / Superheroines Movies & TV Shows	People whose browsing on IMDb indicate an interest in Female Superheroes / Superheroines movies and TV shows	1000000
+Interest	Entertainment	LS - Interested in IMDb News Movies & TV Shows	People whose browsing on IMDb indicate an interest in News movies and TV shows	1000000
+Interest	Entertainment	LS - Audio Streaming - Party Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Partying	1000000
+Interest	Entertainment	LS - R&B Music Enthusiasts	People whose music streaming indicate they are interested in R&B Music	1000000
+Interest	Entertainment	LS - Audio Streaming - Eminem	People whose music streaming behavior indicates they are fans of Eminem	900000
+Interest	Entertainment	LS - Audio Streaming - Chris Stapleton Fans	People whose music streaming behavior indicates they are fans of Chris Stapleton	900000
+Interest	Entertainment	LS - Audio Streaming - Beyonce	People whose music streaming behavior indicates they are fans of Beyonce	900000
+Interest	Entertainment	LS - Audio Streaming - Billie Eilish Fans	People whose music streaming behavior indicates they are fans of Billie Eilish	900000
+Interest	Entertainment	LS - Audio Streaming - Queen Fans	People whose music streaming behavior indicates they are fans of Queen	900000
+Interest	Entertainment	LS - Audio Streaming - Shakira	People whose music streaming behavior indicates they are fans of Shakira	900000
+Interest	Entertainment	LS - Slapstick Movie Fans	People whose shopping interests indicate a lifestyle similar to Slapstick Movie Fans	900000
+Interest	Entertainment	LS - Interested in IMDb DC Comic Movie & TV Shows	People who are interested in DC Comic movies & TV shows in IMDb	900000
+Interest	Entertainment	LS - Audio Streaming - Cooking Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Cooking	900000
+Interest	Entertainment	LS - Star Trek Fans	People whose shopping interests indicate a lifestyle similar to Star Trek Fans	900000
+Interest	Entertainment	LS - Interested in Entertainment - Jazz Music	People who are interested in Entertainment - Jazz Music	800000
+Interest	Entertainment	LS - Audio Streaming - Bad Bunny Fans	People whose music streaming behavior indicates they are fans of Bad Bunny	800000
+Interest	Entertainment	LS - Audio Streaming - Creedence Clearwater Revival	People whose music streaming behavior indicates they are fans of Creedence Clearwater Revival	800000
+Interest	Entertainment	LS - Audio Streaming - Dan + Shay	People whose music streaming behavior indicates they are fans of Dan + Shay	800000
+Interest	Entertainment	LS - Audio Streaming - Coldplay	People whose music streaming behavior indicates they are fans of Coldplay	800000
+Interest	Entertainment	LS - Audio Streaming - Journey	People whose music streaming behavior indicates they are fans of Journey	800000
+Interest	Entertainment	LS - Audio Streaming - Kane Brown	People whose music streaming behavior indicates they are fans of Kane Brown	800000
+Interest	Entertainment	LS - Fans of Miley Cyrus and similar artists	People whose shopping interests indicate a lifestyle similar to Fans of Miley Cyrus and similar artists	800000
+Interest	Entertainment	LS - Audio Streaming - Miley Cyrus	People whose music streaming behavior indicates they are fans of Miley Cyrus	800000
+Interest	Entertainment	LS - Audio Streaming - Miranda Lambert	People whose music streaming behavior indicates they are fans of Miranda Lambert	800000
+Interest	Entertainment	LS - Interested in Entertainment - World Music	People who are interested in Entertainment - World Music	800000
+Interest	Entertainment	LS - Interested in Cannes Film Festival in IMDb	People who are interested in current year Cannes Film Festival, winners, and nominees in IMDb	800000
+Interest	Entertainment	LS - Fans of Steve Miller Band and similar artists	People whose shopping interests indicate a lifestyle similar to Fans of Steve Miller Band and similar artists	700000
+Interest	Entertainment	LS - Audio Streaming - Dua Lipa Fans	People whose music streaming behavior indicates they are fans of Dua Lipa	700000
+Interest	Entertainment	LS - Audio Streaming - Adele Fans	People whose music streaming behavior indicates they are fans of Adele	700000
+Interest	Entertainment	LS - Audio Streaming - AC/DC	People whose music streaming behavior indicates they are fans of AC/DC	700000
+Interest	Entertainment	LS - Audio Streaming - Jason Aldean	People whose music streaming behavior indicates they are fans of Jason Aldean	700000
+Interest	Entertainment	LS - Audio Streaming - The Weeknd Fans	People whose music streaming behavior indicates they are fans of The Weeknd	700000
+Interest	Entertainment	LS - Audio Streaming - Harry Styles Fans	People whose music streaming behavior indicates they are fans of Harry Styles	700000
+Interest	Entertainment	LS - Audio Streaming - J Balvin Fans	People whose music streaming behavior indicates they are fans of J Balvin	700000
+Interest	Entertainment	LS - Audio Streaming - John Lennon	People whose music streaming behavior indicates they are fans of John Lennon	700000
+Interest	Entertainment	LS - Audio Streaming - Shawn Mendes	People whose music streaming behavior indicates they are fans of Shawn Mendes	700000
+Interest	Entertainment	LS - Audio Streaming - Selena Gomez Fans	People whose music streaming behavior indicates they are fans of Selena Gomez	700000
+Interest	Entertainment	LS - Broadway and Vocalist Fans	People whose shopping interests indicate a lifestyle similar to Broadway & Vocalist Fans	700000
+Interest	Entertainment	LS - Audio Streaming - Aerosmith	People whose music streaming behavior indicates they are fans of Aerosmith	600000
+Interest	Entertainment	LS - Audio Streaming - Florida Georgia Line	People whose music streaming behavior indicates they are fans of Florida Georgia Line	600000
+Interest	Entertainment	LS - Audio Streaming - Cardi B	People whose music streaming behavior indicates they are fans of Cardi B	600000
+Interest	Entertainment	LS - Audio Streaming - Camila Cabello	People whose music streaming behavior indicates they are fans of Camila Cabello	600000
+Interest	Entertainment	LS - Audio Streaming - Foreigner	People whose music streaming behavior indicates they are fans of Foreigner	600000
+Interest	Entertainment	LS - Audio Streaming - Justin Timberlake	People whose music streaming behavior indicates they are fans of Justin Timberlake	600000
+Interest	Entertainment	LS - Audio Streaming - Lil Baby	People whose music streaming behavior indicates they are fans of Lil Baby	600000
+Interest	Entertainment	LS - Audio Streaming - The Rolling Stones	People whose music streaming behavior indicates they are fans of The Rolling Stones	600000
+Interest	Entertainment	LS - Audio Streaming - Idina Menzel	People whose music streaming behavior indicates they are fans of Idina Menzel	600000
+Interest	Entertainment	LS - Audio Streaming - Maren Morris	People whose music streaming behavior indicates they are fans of Maren Morris	600000
+Interest	Entertainment	LS - Audio Streaming - Luke Bryan Fans	People whose music streaming behavior indicates they are fans of Luke Bryan	600000
+Interest	Entertainment	LS - Audio Streaming - OneRepublic	People whose music streaming behavior indicates they are fans of OneRepublic	600000
+Interest	Entertainment	LS - Animation Fans	People whose shopping interests indicate a lifestyle similar to Animation Fans	600000
+Interest	Entertainment	LS - Young Adult Horror Fans	People whose shopping interests indicate a lifestyle similar to Young Adult Horror Fans	600000
+Interest	Entertainment	LS - Audio Streaming - Technology Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Technology	600000
+Interest	Entertainment	LS - Audio Streaming - World Music Enthusiasts	People whose music streaming behavior indicates they are interested in World Music	600000
+Interest	Entertainment	LS - Audio Streaming - Inferred Parents	People whose music and podcast streaming behavior indicates they are interested in Parenting	600000
+Interest	Entertainment	LS - Indie & Alternative Music Enthusiasts	People whose music streaming indicate they are interested in Indie and Alternative Music	600000
+Interest	Entertainment	LS - Audio Streaming - Alicia Keys	People whose music streaming behavior indicates they are fans of Alicia Keys	500000
+Interest	Entertainment	LS - Audio Streaming - ASAP Rocky Fans	People whose music streaming behavior indicates they are fans of A$AP Rocky	500000
+Interest	Entertainment	LS - Audio Streaming - Bruce Springsteen	People whose music streaming behavior indicates they are fans of Bruce Springsteen	500000
+Interest	Entertainment	LS - Audio Streaming - Jordan Davis	People whose music streaming behavior indicates they are fans of Jordan Davis	500000
+Interest	Entertainment	LS - Audio Streaming - Nirvana	People whose music streaming behavior indicates they are fans of Nirvana	500000
+Interest	Entertainment	LS - Audio Streaming - Nelly	People whose music streaming behavior indicates they are fans of Nelly	500000
+Interest	Entertainment	LS - Audio Streaming - Guns N' Roses	People whose music streaming behavior indicates they are fans of Guns N' Roses	500000
+Interest	Entertainment	LS - Audio Streaming - Future	People whose music streaming behavior indicates they are fans of Future	500000
+Interest	Entertainment	LS - Audio Streaming - Metallica	People whose music streaming behavior indicates they are fans of Metallica	500000
+Interest	Entertainment	LS - Audio Streaming - Red Hot Chili Peppers	People whose music streaming behavior indicates they are fans of Red Hot Chili Peppers	500000
+Interest	Entertainment	LS - Interested in Entertainment - Educational Movies & Tv Shows	People who are interested in Entertainment - Educational Movies & Tv Shows	500000
+Interest	Entertainment	LS - Elementary TV Show Fans	People whose shopping interests indicate a lifestyle similar to Elementary Fans	500000
+Interest	Entertainment	LS - Audio Streaming - Christian & Gospel Music Enthusiasts	People whose music streaming behavior indicates they are interested in Christian & Gospel Music	500000
+Interest	Entertainment	LS - Audio Streaming - Doja Cat Fans	People whose music streaming behavior indicates they are fans of Doja Cat	450000
+Interest	Entertainment	LS - Audio Streaming - Bon Jovi	People whose music streaming behavior indicates they are fans of Bon Jovi	450000
+Interest	Entertainment	LS - Audio Streaming - Pearl Jam	People whose music streaming behavior indicates they are fans of Pearl Jam	450000
+Interest	Entertainment	LS - Audio Streaming - The Kid LAROI	People whose music streaming behavior indicates they are fans of The Kid LAROI	450000
+Interest	Entertainment	LS - Interested in IMDb Film-Noir Movies & TV Shows	People whose browsing on IMDb indicate an interest in Film-Noir movies and TV shows	450000
+Interest	Entertainment	LS - Interested in Sundance Film Festival in IMDb	People who are interested in current year Sundance Film Festival, winners, and nominees in IMDb	450000
+Interest	Entertainment	LS - Audio Streaming - Sports Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Sports and Recreation	450000
+Interest	Entertainment	LS - Audio Streaming - Flo Rida	People whose music streaming behavior indicates they are fans of Flo Rida	400000
+Interest	Entertainment	LS - Audio Streaming - Latto	People whose music streaming behavior indicates they are fans of Latto	400000
+Interest	Entertainment	LS - Audio Streaming - Weezer	People whose music streaming behavior indicates they are fans of Weezer	400000
+Interest	Entertainment	LS - Audio Streaming - Van Halen	People whose music streaming behavior indicates they are fans of Van Halen	400000
+Interest	Entertainment	LS - Audio Streaming - Shania Twain	People whose music streaming behavior indicates they are fans of Shania Twain	400000
+Interest	Entertainment	LS - Audio Streaming - Sam Smith	People whose music streaming behavior indicates they are fans of Sam Smith	400000
+Interest	Entertainment	LS - Audio Streaming - Health and Wellness Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Health and Wellness	400000
+Interest	Entertainment	LS - Audio Streaming - The Who	People whose music streaming behavior indicates they are fans of The Who	350000
+Interest	Entertainment	LS- Audio Streaming- Peso Pluma	People whose music streaming behavior indicates they are fans of Peso Pluma	350000
+Interest	Entertainment	LS - Audio Streaming - Gaming Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Gaming	350000
+Interest	Entertainment	LS - Audio Streaming - Dance & Electronic Music Enthusiasts	People whose music streaming behavior indicates they are interested in Dance & Electronic Music	350000
+Interest	Entertainment	LS - Audio Streaming - Fitness Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Fitness	350000
+Interest	Entertainment	LS - Audio Streaming - Foo Fighters	People whose music streaming behavior indicates they are fans of Foo Fighters	300000
+Interest	Entertainment	LS - Audio Streaming - ZZ Top	People whose music streaming behavior indicates they are fans of ZZ Top	300000
+Interest	Entertainment	LS - Audio Streaming - Walker Hayes Fans	People whose music streaming behavior indicates they are fans of Walker Hayes	300000
+Interest	Entertainment	LS - Audio Streaming - Jack Harlow	People whose music streaming behavior indicates they are fans of Jack Harlow	300000
+Interest	Entertainment	LS - Audio Streaming - Gabby Barrett	People whose music streaming behavior indicates they are fans of Gabby Barrett	300000
+Interest	Entertainment	LS - Audio Streaming - Radiohead	People whose music streaming behavior indicates they are fans of Radiohead	300000
+Interest	Entertainment	LS - Beatles Fans	People whose shopping interests indicate a lifestyle similar to Beatles Fans	300000
+Interest	Entertainment	LS - NCIS Fans	People whose shopping interests indicate a lifestyle similar to NCIS Fans	300000
+Interest	Entertainment	LS - Meryl Streep Fans	People whose shopping interests indicate a lifestyle similar to Meryl Streep fans	300000
+Interest	Entertainment	LS - Audio Streaming - Classical Music Enthusiasts	People whose music streaming behavior indicates they are interested in Classical Music	300000
+Interest	Entertainment	LS - Audio Streaming - Comedy Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Comedy	300000
+Interest	Entertainment	LS - Interested in Entertainment - Rap & Hip-Hop	People who are interested in Entertainment - Rap & Hip-Hop	250000
+Interest	Entertainment	LS - Interested in Entertainment - Fantasy Movies & Tv Shows	People who are interested in Entertainment - Fantasy Movies & Tv Shows	250000
+Interest	Entertainment	LS - Interested in Screen Actors Guild Awards in IMDb	People who are interested in current year Screen Actors Guild Awards, winners, and nominees in IMDb	250000
+Interest	Entertainment	LS - Audio Streaming - Scorpions	People whose music streaming behavior indicates they are fans of Scorpions	250000
+Interest	Entertainment	LS - David Duchovny Fans	People whose shopping interests indicate a lifestyle similar to David Duchovny Films	250000
+Interest	Entertainment	LS - Audio Streaming - Jazz Music Enthusiasts	People whose music streaming behavior indicates they are interested in Jazz Music	250000
+Interest	Entertainment	LS - Audio Streaming - New Age & Meditation Music Enthusiasts	People whose music streaming behavior indicates they are interested in New Age & Meditation Music	250000
+Interest	Entertainment	LS - Interested in Entertainment - New Age Music	People who are interested in Entertainment - New Age Music	200000
+Interest	Entertainment	LS - Audio Streaming - Amy Winehouse	People whose music streaming behavior indicates they are fans of Amy Winehouse	200000
+Interest	Entertainment	LS - Audio Streaming - Lizzo Fans	People whose music streaming behavior indicates they are fans of Lizzo	200000
+Interest	Entertainment	LS - Audio Streaming - Arts and Culture Enthusiasts	People whose music and podcast streaming behavior indicates they are interested in Arts and culture	200000
+Interest	Entertainment	LS - Schitt's Creek Fans	People whose shopping interests indicate a lifestyle related to Schitt's Creek Fans	150000
+Interest	Entertainment	LS - Audio Streaming - Lil Nas X Fans	People whose music streaming behavior indicates they are fans of Lil Nas X	100000
+Interest	Entertainment	LS - Interested in Musical Instruments - Bass Guitars	People who are interested in Musical Instruments - Bass Guitars	100000
+Interest	Entertainment	LS - John Grisham Fans	People whose shopping interests indicate a lifestyle similar to John Grisham Fans	80000
+Interest	Entertainment	LS - Interested in Entertainment - String Instruments	People who are interested in Entertainment - String Instruments	50000
+Interest	Entertainment	LS - Interested in Entertainment - Sheet Music	People who are interested in Entertainment - Sheet Music	40000
+Interest	Entertainment	LS - Interested in Entertainment - Stand-Up Comedy	People who are interested in Entertainment - Stand-Up Comedy	40000
+Interest	Entertainment	LS - James Patterson Fans	People whose shopping interests indicate a lifestyle similar to James Patterson Fans	30000
+Interest	Entertainment	LS - Favorite Streaming Genre - Idols	People whose streaming habits indicate that their favorite film genre is Idols	30000
+Interest	Entertainment	LS - Interested in Entertainment - Bollywood	People who are interested in Entertainment - Bollywood	20000
+Interest	Events	LS - Holiday Hosts	People whose shopping interests indicate a lifestyle similar to Holiday Hosts	100000000
+Interest	Events	LS - Mother's Day	People whose shopping interests indicate a lifestyle similar to Mother's Day shoppers (seasonal)	100000000
+Interest	Events	LS - Father's Day Gifts	People whose shopping activities indicate they are likely to purchase Father's Day Gifts	100000000
+Interest	Events	IM-Easter toy shoppers	Historic Easter toy shoppers in 2024 for retargeting	10000000
+Interest	Events	LS - Active wedding registry	Customers with an active Amazon Wedding Registry	500000
+Interest	Food & Drinks	LS - Foodies	People whose shopping interests indicate a lifestyle similar to Foodies	100000000
+Interest	Food & Drinks	LS - Interested in Food & Drink Activities - Cooking	People who are interested in Food & Drink Activities - Cooking	70000000
+Interest	Food & Drinks	LS - Interested in Food & Drink Activities - Baking	People who are interested in Food & Drink Activities - Baking	70000000
+Interest	Food & Drinks	LS - Gluten Free Shoppers	People whose shopping interests indicate a lifestyle similar to Gluten Free Shoppers	60000000
+Interest	Food & Drinks	LS - Interested in Popular Dishes & Prepared Foods	People who are interested in Popular Dishes & Prepared Foods	60000000
+Interest	Food & Drinks	LS - Sugar Free Shoppers	People whose shopping interests indicate a lifestyle similar to Sugar Free Shoppers	50000000
+Interest	Food & Drinks	LS - Premium Candy & Chocolate Shoppers	People whose shopping interests indicate a lifestyle similar to Premium Candy & Chocolate Shoppers	45000000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Coffee	People who are interested in Food & Drink - Coffee	40000000
+Interest	Food & Drinks	LS - Coffee Lovers	People whose shopping interests indicate a lifestyle similar to Coffee Lovers	40000000
+Interest	Food & Drinks	LS - Healthy Cooking for Kids	People whose shopping interests indicate a lifestyle related to Healthy Cooking for Kids	25000000
+Interest	Food & Drinks	LS - Interested in Cookbooks, Food & Wine	People who are interested in Cookbooks, Food & Wine	18000000
+Interest	Food & Drinks	LS - Interested in Food - Condiments, Dressings & Sauces	People who are interested in Food - Condiments, Dressings & Sauces	16000000
+Interest	Food & Drinks	LS - Home Cooks	People whose shopping activities indicate that they are home cooks.	14000000
+Interest	Food & Drinks	LS - Interested in Food - Pasta & Noodles	People who are interested in Food - Pasta & Noodles	12000000
+Interest	Food & Drinks	LS - High Protein Bar Shoppers	People whose shopping interests indicate a lifestyle similar to High Protein Bar Shoppers	9000000
+Interest	Food & Drinks	LS - Vegan Grocery Shoppers	People whose shopping interests indicate a lifestyle similar to Vegan Grocery Shoppers	7000000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Diet	People who are interested in Food & Drink - Diet	6000000
+Interest	Food & Drinks	LS - Single Serve Coffee Brewer Shoppers	People whose shopping interests indicate a lifestyle similar to Single Serve Coffee Brewer Shoppers	5000000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Quick & Easy Meals	People who are interested in Food & Drink - Quick & Easy Meals	5000000
+Interest	Food & Drinks	LS - Interested in Fish & Seafood	People who are interested in Fish & Seafood	5000000
+Interest	Food & Drinks	LS - Interested in Waffles	People whose shopping activities indicate they are interested in Waffles	5000000
+Interest	Food & Drinks	LS - Interested in Pizza	People whose shopping activities indicate they are interested in Pizza	4500000
+Interest	Food & Drinks	LS - Interested in Almonds	People whose shopping interests indicate a they are interested in Almonds	3500000
+Interest	Food & Drinks	LS - Interested in Pancakes	People whose shopping activities indicate they are interested in Pancakes	3500000
+Interest	Food & Drinks	LS - Interested in Food - Desserts	People who are interested in Food - Desserts	3000000
+Interest	Food & Drinks	LS - Interested in Tacos	People whose shopping activities indicate they are interested in Tacos	2000000
+Interest	Food & Drinks	LS - Interested in Burgers	People whose shopping activities indicate they are interested in Burgers	1500000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Low Carb Diet	People who are interested in Food & Drink - Low Carb Diet	1000000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Fizzy Drinks	People who are interested in Food & Drink - Fizzy Drinks	800000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Low Fat Diet	People who are interested in Food & Drink - Low Fat Diet	700000
+Interest	Food & Drinks	LS - Cereal Shoppers	People whose shopping interests indicate a lifestyle similar to Cereal Shoppers	700000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Sugar Free Diet	People who are interested in Food & Drink - Sugar Free Diet	500000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Middle Eastern Food	People who are interested in Food & Drink - Middle Eastern Food	300000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Garnishes	People who are interested in Food & Drink - Garnishes	200000
+Interest	Food & Drinks	LS - Interested in Food & Drink - Recipes	People who are interested in Food & Drink - Recipes	50000
+Interest	Fun & Hobbies	LS - Coin Collectors	People whose shopping interests indicate a lifestyle similar to Coin Collectors	100000000
+Interest	Fun & Hobbies	LS - Photography Enthusiasts	People whose shopping interests indicate a lifestyle similar to Photography Enthusiasts	100000000
+Interest	Fun & Hobbies	LS - Interested in App - Photography	Customers interested in photography apps	1500000
+Interest	Fun & Hobbies	LS - Interested in Fun & Hobby Activities - Trading Cards	People who are interested in Fun & Hobby Activities - Trading Cards	1000000
+Interest	Fun & Hobbies	LS - Interested in Fun & Hobby Activities - Model Building	People who are interested in Fun & Hobby Activities - Model Building	10000
+Interest	Health & Wellness	LS - Interested in Oral Care Products	People whose shopping activities indicates that they are interested in Oral Care Products	80000000
+Interest	Health & Wellness	LS - Heart Health	People whose shopping interests indicate a lifestyle related to Heart Health	60000000
+Interest	Health & Wellness	LS - Interested in Health & Wellness - Alternative Medicine	People who are interested in Health & Wellness - Alternative Medicine	40000000
+Interest	Health & Wellness	LS - Interested in Toothpaste	People whose shopping activities indicates that they are interested in Toothpaste	35000000
+Interest	Health & Wellness	LS - Interested in Eye Treatment Products	People whose shopping activities indicates that they are interested in Eye Treatment Products	30000000
+Interest	Health & Wellness	LS - Interested in Health & Wellness	People who are interested in Health & Wellness	30000000
+Interest	Health & Wellness	LS - Interested in Health, Fitness & Dieting	People who are interested in Health, Fitness & Dieting	30000000
+Interest	Health & Wellness	LS - Interested in Health & Wellness - Aromatherapy	People who are interested in Health & Wellness - Aromatherapy	25000000
+Interest	Health & Wellness	LS - Interested in Mouthwashes	People whose shopping activities indicates that they are interested in Mouthwashes	16000000
+Interest	Health & Wellness	LS - Interested in Sanitary Napkins	People whose shopping activities indicate that they are interested in Sanitary Napkins	10000000
+Interest	Health & Wellness	LS - Interested in Power Dental Flossers	People whose shopping activities indicates that they are interested in Power Dental Flossers	10000000
+Interest	Health & Wellness	LS - Interested in Women's Health	People who are interested in Women's Health	10000000
+Interest	Health & Wellness	LS - Interested in Eye Treatment Creams	People whose shopping activities indicates that they are interested in Eye Treatment Creams	9000000
+Interest	Health & Wellness	LS - Interested in Dental Picks	People whose shopping activities indicates that they are interested in Dental Picks	8000000
+Interest	Health & Wellness	LS - Interested in Panty Liners	People whose shopping activities indicate that they are interested in Panty Liners	7000000
+Interest	Health & Wellness	LS - Interested in Children's Health	People who are interested in Children's Health	7000000
+Interest	Health & Wellness	LS - Interested in Tampons	People whose shopping activities indicate that they are interested in Tampons	5000000
+Interest	Health & Wellness	LS - Interested in Tongue Brushes, Scrapers & Cleaners	People whose shopping activities indicates that they are interested in Tongue Brushes, Scrapers & Cleaners	4500000
+Interest	Health & Wellness	LS - Interested in Eye treatment gels	People whose shopping activities indicates that they are interested in Eye treatment gels	2000000
+Interest	Health & Wellness	LS - Interested in Ultrasonic Toothbrushes	People whose shopping activities indicates that they are interested in Ultrasonic Toothbrushes	1500000
+Interest	Health & Wellness	LS - Interested in Health & Wellness - Medical Sciences	People who are interested in Health & Wellness - Medical Sciences	1500000
+Interest	Health & Wellness	LS - Interested in Menstrual Cups	People whose shopping activities indicate that they are interested in Menstrual Cups	1000000
+Interest	Health & Wellness	LS - Interested in Health & Wellness - Naturopathy	People who are interested in Health & Wellness - Naturopathy	500000
+Interest	Health & Wellness	LS - Interested in Men's Health	People who are interested in Men's Health	500000
+Interest	Health & Wellness	LS - Interested in Teeth Whitening LED Accelerator Lights	People whose shopping activities indicates that they are interested in Teeth Whitening LED Accelerator Lights	450000
+Interest	Health & Wellness	LS - Interested in Health & Wellness - Acupuncture	People who are interested in Health & Wellness - Acupuncture	100000
+Interest	Health & Wellness	LS - Interested in Health & Wellness - Nutrition	People who are interested in Health & Wellness - Nutrition	40000
+Interest	History	LS - Interested in History	People who are interested in History	20000000
+Interest	History	LS - Interested in United States History	People who are interested in United States History	10000000
+Interest	History	LS - Interested in History Of The Americas	People who are interested in History Of The Americas	9000000
+Interest	History	LS - Interested in Military History	People who are interested in Military History	5000000
+Interest	History	LS - World War II History Fans	People whose shopping interests indicate a lifestyle similar to World War II History Fans	4000000
+Interest	History	LS - Interested in History - World War II	People who are interested in History - World War II	2500000
+Interest	History	LS - Interested in Native American History	People who are interested in Native American History	1000000
+Interest	History	LS - Interested in European History	People who are interested in European History	1000000
+Interest	History	LS - Interested in Western European History	People who are interested in Western European History	1000000
+Interest	History	LS - Interested in Social & Cultural History	People who are interested in Social & Cultural History	1000000
+Interest	History	LS - Interested in Israel History	People who are interested in Israel History	700000
+Interest	History	LS - Interested in United Kingdom History	People who are interested in United Kingdom History	600000
+Interest	History	LS - Interested in History - The Renaissance	People who are interested in History - The Renaissance	500000
+Interest	History	LS - Interested in Japan History	People who are interested in Japan History	450000
+Interest	History	LS - Interested in France History	People who are interested in France History	450000
+Interest	History	LS - Interested in Italy History	People who are interested in Italy History	400000
+Interest	History	LS - Interested in History - Historiography	People who are interested in History - Historiography	400000
+Interest	History	LS - Interested in Canada History	People who are interested in Canada History	350000
+Interest	History	LS - Interested in South American History	People who are interested in South American History	350000
+Interest	History	LS - Interested in Eastern European History	People who are interested in Eastern European History	300000
+Interest	History	LS - Interested in Southeast Asian History	People who are interested in Southeast Asian History	300000
+Interest	History	LS - Interested in History - World War I	People who are interested in History - World War I	250000
+Interest	History	LS - Interested in History of the Caribbean & West Indies	People who are interested in History of the Caribbean & West Indies	250000
+Interest	History	LS - Interested in Mexico History	People who are interested in Mexico History	200000
+Interest	History	LS - Interested in India History	People who are interested in India History	150000
+Interest	History	LS - Interested in Middle Eastern History - Ancient Mesopotamia	People who are interested in Middle Eastern History - Ancient Mesopotamia	150000
+Interest	History	LS - Interested in Central African History	People who are interested in Central African History	100000
+Interest	History	LS - Interested in Egypt History	People who are interested in Egypt History	90000
+Interest	History	LS - Interested in Greece History	People who are interested in Greece History	90000
+Interest	History	LS - Interested in Southern Africa History	People who are interested in Southern Africa History	70000
+Interest	History	LS - Interested in Oceania History	People who are interested in Oceania History	50000
+Interest	Home & Garden	LS - Interested in Home - Household Supplies	People who are interested in Home - Household Supplies	100000000
+Interest	Home & Garden	LS - Interested in Home Improvement	People who are interested in Home Improvement	100000000
+Interest	Home & Garden	LS - Interested in Home - Kitchen & Dining	People who are interested in Home - Kitchen & Dining	100000000
+Interest	Home & Garden	LS - Interested in Home - Kitchen	People who are interested in Home - Kitchen	100000000
+Interest	Home & Garden	LS - House Keeper	People whose shopping interests indicate a lifestyle similar to Home Makers	100000000
+Interest	Home & Garden	LS - Home Builders	People whose shopping activities indicate they have an interest in purchasing items that modify and/or add functionalities to their homes. These items include power tools, lighting equipment, DIY tools , outdoor/garden equipment and large appliances.	100000000
+Interest	Home & Garden	LS - Interested in Home - Furniture	People who are interested in Home - Furniture	90000000
+Interest	Home & Garden	LS - Interested in Home & Garden - Storage & Organization	People who are interested in Home & Garden - Storage & Organization	90000000
+Interest	Home & Garden	LS - Interested in Home Improvement - Household Hardware	People who are interested in Home Improvement - Household Hardware	70000000
+Interest	Home & Garden	LS - Interested in Gardens - Gardening & Horticulture	People who are interested in Gardens - Gardening & Horticulture	60000000
+Interest	Home & Garden	LS - Interested in Household Cleaning Tools	People whose shopping activities indicates that they are interested in Household Cleaning Tools	60000000
+Interest	Home & Garden	LS - Interested in Gardens - Outdoor Décor	People who are interested in Gardens - Outdoor Décor	60000000
+Interest	Home & Garden	LS - Interested in Home Improvement - Hand Tools	People who are interested in Home Improvement - Hand Tools	45000000
+Interest	Home & Garden	LS - Natural Cleaning Supplies	Customers who have viewed or purchased natural cleaning supplies in the last 60 days	40000000
+Interest	Home & Garden	LS - Interested in Laundry Detergent	People whose shopping activities indicates that they are interested in Laundry Detergent	30000000
+Interest	Home & Garden	LS - Interested in Bathroom Cleaners	People whose shopping activities indicates that they are interested in Bathroom Cleaners	25000000
+Interest	Home & Garden	LS - Interested in All-Purpose Household Cleaners	People whose shopping activities indicates that they are interested in All-Purpose Household Cleaners	25000000
+Interest	Home & Garden	LS - Interested in Crafts, Hobbies & Home	People who are interested in Crafts, Hobbies & Home	25000000
+Interest	Home & Garden	LS - Interested in Home - Living Room Decor	People who are interested in Home - Living Room Decor	25000000
+Interest	Home & Garden	LS - Interested in Paper Towels	People whose shopping activities indicates that they are interested in Paper Towels	20000000
+Interest	Home & Garden	LS - Interested in Home Improvement - Power Tools	People who are interested in Home Improvement - Power Tools	18000000
+Interest	Home & Garden	LS - Interested in Laundry Stain Removers	People whose shopping activities indicates that they are interested in Laundry Stain Removers	16000000
+Interest	Home & Garden	LS - Interested in Kitchen Cleaners	People whose shopping activities indicates that they are interested in Kitchen Cleaners	14000000
+Interest	Home & Garden	LS - Sanitizing and Anti-Bacterial Product Shoppers	People whose shopping interests indicate a lifestyle similar to Sanitizing and Anti-Bacterial Product Shoppers	12000000
+Interest	Home & Garden	LS - Interested in Washing Machine Cleaners	People whose shopping activities indicates that they are interested in Washing Machine Cleaners	10000000
+Interest	Home & Garden	LS - Interested in Household Disinfectant Wipes	People whose shopping activities indicates that they are interested in Household Disinfectant Wipes	10000000
+Interest	Home & Garden	LS - Interested in Fabric Deodorizer	People whose shopping activities indicates that they are interested in Fabric Deodorizer	9000000
+Interest	Home & Garden	LS - Interested in Home - Dining Room Decor	People who are interested in Home - Dining Room Decor	9000000
+Interest	Home & Garden	LS - Interested in Lint Removers	People whose shopping activities indicates that they are interested in Lint Removers	9000000
+Interest	Home & Garden	LS - Interested in Wood Polish & Care	People whose shopping activities indicates that they are interested in Wood Polish & Care	9000000
+Interest	Home & Garden	LS - Interested in Dryer Sheets	People whose shopping activities indicates that they are interested in Dryer Sheets	8000000
+Interest	Home & Garden	LS - Interested in Chemical Drain Openers	People whose shopping activities indicates that they are interested in Chemical Drain Openers	7000000
+Interest	Home & Garden	LS - Interested in Household Glass Cleaners	People whose shopping activities indicates that they are interested in Household Glass Cleaners	7000000
+Interest	Home & Garden	LS - Home Automation Enthusiasts	People whose shopping interests indicate a lifestyle similar to Home Automation Enthusiasts	5000000
+Interest	Home & Garden	LS - Interested in Liquid Fabric Softener	People whose shopping activities indicates that they are interested in Liquid Fabric Softener	4500000
+Interest	Home & Garden	LS - Interested in Disinfectant Sprays & Liquids	People whose shopping activities indicates that they are interested in Disinfectant Sprays & Liquids	4000000
+Interest	Home & Garden	LS - Interested in Home & Garden - Outdoor Storage	People who are interested in Home & Garden - Outdoor Storage	3500000
+Interest	Home & Garden	LS - Interested in Household Cleaning Metal Polishes	People whose shopping activities indicates that they are interested in Household Cleaning Metal Polishes	3500000
+Interest	Home & Garden	LS - Interested in Household Upholstery Cleaners	People whose shopping activities indicates that they are interested in Household Upholstery Cleaners	3000000
+Interest	Home & Garden	LS - Interested in Laundry Bleach	People whose shopping activities indicates that they are interested in laundry bleach	1500000
+Interest	Home & Garden	LS - Interested in Septic Tank Treatments	People whose shopping activities indicates that they are interested in Septic Tank Treatments	1500000
+Interest	Home & Garden	LS - Interested in Home Decorating	People who are interested in Home Decorating	1500000
+Interest	Home & Garden	LS - Interested in DIY Home Improvement	Customers who have shown an interest in DIY Home Improvement based on their shopping activity	800000
+Interest	Home & Garden	LS - Interested in Toilet Paper, Wipes and Sprays	People who are interested in Toilet Paper, Wipes and Sprays	500000
+Interest	Home & Garden	LS-Springtime Enthusiasts	Seasonal Spring shoppers whose shopping queries activities indicate they are likely to purchase for spring apparel, home, gardening, travel essentials for spring break.	400000
+Interest	Home & Garden	LS - Interested in Home & Garden	People who are interested in Home & Garden	80000
+Interest	News & Periodicals	LS - Interested in Society - Political News	People who are interested in Society - Political News	35000000
+Interest	News & Periodicals	LS - Interested in Sports News	People who are interested in Sports News	100000
+Interest	News & Periodicals	LS - Interested in Newspapers	People who are interested in Newspapers	40000
+Interest	Office & School	LS - Interested in Office Supplies	People who are interested in Office Supplies	100000000
+Interest	Office & School	LS - Interested in Office - Desk Accessories & Workspace Organizers	People who are interested in Office - Desk Accessories & Workspace Organizers	35000000
+Interest	Office & School	LS - Interested in Office Supplies - Pens	People who are interested in Office Supplies - Pens	35000000
+Interest	Office & School	LS - Persons predicted to be going to college	Customers whose activities across Amazon businesses (e.g. shopping and browsing) indicate they are likely to be going off to college.	18000000
+Interest	Office & School	LS - Persons predicted to be graduating college	Customers whose activities across Amazon businesses (e.g. shopping and browsing) indicate they are likely to be graduating college.	16000000
+Interest	Outdoors	LS - Interested in Outdoors - Outdoor Equipment	People who are interested in Outdoors - Outdoor Equipment	90000000
+Interest	Outdoors	LS - Interested in Outdoors - Outdoor Activities	People who are interested in Outdoors - Outdoor Activities	70000000
+Interest	Outdoors	LS - Outdoor Enthusiasts	People whose shopping interests indicate a lifestyle similar to Outdoor Enthusiasts	70000000
+Interest	Outdoors	LS - Interested in Outdoors - Camping & Hiking	People who are interested in Outdoors - Camping & Hiking	60000000
+Interest	Outdoors	LS - Outdoor Cooks	People whose shopping interests indicate a lifestyle related to Outdoor Cooking	35000000
+Interest	Outdoors	LS - Luxury Camping and Hiking Outdoor Enthusiasts	People whose shopping interests indicate a lifestyle related to Luxury Camping and Hiking Outdoor Items	25000000
+Interest	Outdoors	LS - Interested in Outdoors - Climbing	People who are interested in Outdoors - Climbing	2000000
+Interest	Outdoors	LS - Interested in Outdoors - Hunting, Fishing & Shooting	People who are interested in Outdoors - Hunting, Fishing & Shooting	1000000
+Interest	Outdoors	LS - Interested in Outdoors - Survival Skills	People who are interested in Outdoors - Survival Skills	800000
+Interest	Outdoors	LS - Interested in Outdoors - Mountaineering	People who are interested in Outdoors - Mountaineering	450000
+Interest	Outdoors	LS - Interested in Outdoors - Ice Climbing	People who are interested in Outdoors - Ice Climbing	250000
+Interest	Outdoors	LS - Interested in Outdoors - Rock Climbing	People who are interested in Outdoors - Rock Climbing	60000
+Interest	Pets & Animals	LS - Pet Lovers	People whose shopping interests indicate a lifestyle similar to Pet Lovers	100000000
+Interest	Pets & Animals	LS - Cat Lovers	People whose shopping interests indicate a lifestyle similar to Cat Lovers	50000000
+Interest	Pets & Animals	LS - Interested in Pets & Animals - Pet Food	People who are interested in Pets & Animals - Pet Food	35000000
+Interest	Pets & Animals	LS - Interested in Pets & Animals - Pet Grooming	People who are interested in Pets & Animals - Pet Grooming	30000000
+Interest	Pets & Animals	LS - Cat Litter & Housebreaking	People whose shopping interests indicate a lifestyle related to Cat Litter & Housebreaking	20000000
+Interest	Pets & Animals	LS - Natural Dog Food Shopper	People whose shopping interests indicate a lifestyle related to Natural Dog Food products	20000000
+Interest	Pets & Animals	LS - Puppy Food & Treats Shoppers	People whose shopping interests indicate a lifestyle similar to Puppy Food & Treats Shoppers	20000000
+Interest	Pets & Animals	LS - Natural Dog Treats Shopper	People whose shopping interests indicate a lifestyle related to Natural Dog Treats	14000000
+Interest	Pets & Animals	LS - Grain Free Dog Food and Treat Shoppers	Customers who have a lifestyle of grain free dog product shoppers	12000000
+Interest	Pets & Animals	LS - Grain Free Dog Food Shoppers	Active shoppers and past shoppers of grain free dog food.	10000000
+Interest	Pets & Animals	LS - NEW CAT PRODUCT EXPLORERS (POME)	Point-of-market entry for new cat products. Shoppers who did not buy any cat-related product in the last 13 months AND explored (search/browse/details page views) less than 3 times in the last 2 months	10000000
+Interest	Pets & Animals	LS - Interested in Pets & Animals - Pet Training	People who are interested in Pets & Animals - Pet Training	9000000
+Interest	Pets & Animals	LS - Interested in Pets & Animals - Dog Training	People who are interested in Pets & Animals - Dog Training	9000000
+Interest	Pets & Animals	LS - Interested in Small Pets	People who are interested in Small Pets	8000000
+Interest	Pets & Animals	LS - Interested in Pets - Pet Birds	People who are interested in Pets - Pet Birds	6000000
+Interest	Pets & Animals	LS - NEW CAT PRODUCT SHOPPERS (POME)	Point-of-market entry for new cat products. Shoppers who did not buy any cat-related product in the last 13 months AND explored (search/browse/details page views) more than 3 times in the last 2 months	2000000
+Interest	Pets & Animals	LS - Interested in Books on Animals - Horses	People who are interested in Books on Animals - Horses	400000
+Interest	Pets & Animals	LS - Interested in Pets	People who are interested in Pets	100000
+Interest	Region & Country	LS - Interested in British Culture	People whose shopping interests indicate a lifestyle related to British Culture	45000000
+Interest	Religion & Spirituality	LS - Interested in Religion & Spirituality	People who are interested in Religion & Spirituality	45000000
+Interest	Science	LS - Interested in Science & Math	People who are interested in Science & Math	20000000
+Interest	Science	LS - Interested in Science Education	People who are interested in Science Education	10000000
+Interest	Science	LS - Interested in Science - Solar Power	People who are interested in Science - Solar Power	5000000
+Interest	Science	LS - Interested in Science - Mathematics	People who are interested in Science - Mathematics	3500000
+Interest	Science	LS - Interested in Science - Biology	People who are interested in Science - Biology	2500000
+Interest	Science	LS - Interested in Science - Physics	People who are interested in Science - Physics	2000000
+Interest	Science	LS - Interested in Science - Zoology	People who are interested in Science - Zoology	1000000
+Interest	Science	LS - Interested in Computer Science - AI & Machine Learning	People who are interested in Computer Science - AI & Machine Learning	1000000
+Interest	Science	LS - Interested in Science - Civil Engineering	People who are interested in Science - Civil Engineering	700000
+Interest	Science	LS - Interested in Science - Ecology	People who are interested in Science - Ecology	700000
+Interest	Science	LS - Interested in Science - Astronomy	People who are interested in Science - Astronomy	600000
+Interest	Science	LS - Interested in Science - Neuroscience	People who are interested in Science - Neuroscience	600000
+Interest	Science	LS - Interested in Science - Astrophysics	People who are interested in Science - Astrophysics	500000
+Interest	Science	LS - Interested in Science - Botany	People who are interested in Science - Botany	500000
+Interest	Science	LS - Interested in Science - Geometry	People who are interested in Science - Geometry	400000
+Interest	Science	LS - Interested in Science - Energy	People who are interested in Science - Energy	400000
+Interest	Science	LS - Interested in Science - Chemistry	People who are interested in Science - Chemistry	400000
+Interest	Science	LS - Interested in Earth Sciences - Geology	People who are interested in Earth Sciences - Geology	350000
+Interest	Science	LS - Interested in Science - Ornithology	People who are interested in Science - Ornithology	350000
+Interest	Science	LS - Interested in Science - Cosmology	People who are interested in Science - Cosmology	350000
+Interest	Science	LS - Interested in Earth Sciences	People who are interested in Earth Sciences	300000
+Interest	Science	LS - Interested in Science - Sustainable Farming	People who are interested in Science - Sustainable Farming	250000
+Interest	Science	LS - Interested in Science - Quantum Physics	People who are interested in Science - Quantum Physics	200000
+Interest	Science	LS - Interested in Science - Anatomy	People who are interested in Science - Anatomy	150000
+Interest	Science	LS - Interested in Science - Microbiology	People who are interested in Science - Microbiology	150000
+Interest	Science	LS - Interested in Science - Cell Biology	People who are interested in Science - Cell Biology	150000
+Interest	Science	LS - Interested in Earth Sciences - Paleontology	People who are interested in Earth Sciences - Paleontology	150000
+Interest	Science	LS - Interested in Science - Classical Mechanics	People who are interested in Science - Classical Mechanics	100000
+Interest	Science	LS - Interested in Science - Mathematical Analysis	People who are interested in Science - Mathematical Analysis	80000
+Interest	Science	LS - Interested in Science - Space Telescopes	People who are interested in Science - Space Telescopes	70000
+Interest	Science	LS - Interested in Science - Genetics	People who are interested in Science - Genetics	70000
+Interest	Science	LS - Interested in Earth Sciences - Geophysics	People who are interested in Earth Sciences - Geophysics	60000
+Interest	Science	LS - Interested in Earth Sciences - Seismology	People who are interested in Earth Sciences - Seismology	60000
+Interest	Science	LS - Interested in Science - Optics	People who are interested in Science - Optics	50000
+Interest	Science	LS - Interested in Science - Molecular Physics	People who are interested in Science - Molecular Physics	50000
+Interest	Science	LS - Interested in Science - Biochemistry	People who are interested in Science - Biochemistry	30000
+Interest	Social Science	LS - Interested in Politics & Social Sciences	People who are interested in Politics & Social Sciences	30000000
+Interest	Social Science	LS - Interested in Social Science	People who are interested in Social Science	14000000
+Interest	Social Science	LS - Interested in Behavioral Sciences	People who are interested in Behavioral Sciences	4000000
+Interest	Social Science	LS - Interested in Goodreads Politics books	Goodreads users who follow or like the Politics genre on Goodreads.	1500000
+Interest	Social Science	LS - Interested in Social Science - Psychotherapy	People who are interested in Social Science - Psychotherapy	1500000
+Interest	Social Science	LS - Interested in Social Science - Anthropology	People who are interested in Social Science - Anthropology	1500000
+Interest	Social Science	LS - Interested in App - Communication	Customers interested in communication apps	1500000
+Interest	Social Science	LS - Interested in Social Science - Cultural Anthropology	People who are interested in Social Science - Cultural Anthropology	1000000
+Interest	Social Science	LS - Interested in Social Science - Psychology	People who are interested in Social Science - Psychology	500000
+Interest	Social Science	LS - Interested in Social Science - Urban Planning	People who are interested in Social Science - Urban Planning	200000
+Interest	Social Science	LS - Interested in Social Science - Physical Anthropology	People who are interested in Social Science - Physical Anthropology	80000
+Interest	Social Science	LS - Interested in Social Science - Women's Studies	People who are interested in Social Science - Women's Studies	80000
+Interest	Sports & Fitness	LS - Athleisure High Frequency	High Frequency Shoppers of products that align with casual sports, fitness and active lifestyle. This audience is aligned with the Amazon Canvas Program	100000000
+Interest	Sports & Fitness	LS - Sports Fans	People whose shopping interests indicate a lifestyle similar to Sports Fans	100000000
+Interest	Sports & Fitness	LS - Interested in Sports & Outdoors	People who are interested in Sports & Outdoors	100000000
+Interest	Sports & Fitness	LS - Sports and Outdoors Enthusiasts	People whose shopping interests indicate a lifestyle similar to Sports and Outdoors Enthusiasts	100000000
+Interest	Sports & Fitness	LS - Athleisure	People whose shopping interests indicate that they're interested in casual sports, fitness products and active lifestyle. This audience is aligned with the Amazon Canvas Program	100000000
+Interest	Sports & Fitness	LS - Exercise & Fitness Amazon Video Channel Streamers	People whose shopping interests indicate a lifestyle similar to Exercise & Fitness Amazon Video Channel Streamers	100000000
+Interest	Sports & Fitness	LS - Exercise and Fitness Enthusiasts	People whose shopping interests indicate a lifestyle similar to Exercise and Fitness Enthusiasts	60000000
+Interest	Sports & Fitness	LS - Interested in Exercise & Fitness	People who are interested in Exercise & Fitness	60000000
+Interest	Sports & Fitness	LS - Luxury Sports	People whose shopping interests indicate a lifestyle related to Luxury Sports	30000000
+Interest	Sports & Fitness	LS - Interested in Sports - Cycling	People who are interested in Sports - Cycling	20000000
+Interest	Sports & Fitness	LS - Interested in Sports - Golf	People who are interested in Sports - Golf	16000000
+Interest	Sports & Fitness	LS - Racquet Sports Enthusiasts	People whose shopping interests indicate a lifestyle related to Racquet Sports	10000000
+Interest	Sports & Fitness	LS - Yoga Enthusiasts	People whose shopping interests indicate a lifestyle similar to Yoga Enthusiasts	10000000
+Interest	Sports & Fitness	LS - Interested in Sports - Baseball	People who are interested in Sports - Baseball	9000000
+Interest	Sports & Fitness	LS - Basketball Fans	People whose shopping interests indicate a lifestyle similar to Basketball Fans	8000000
+Interest	Sports & Fitness	LS - Baseball Fans	People whose shopping interests indicate a lifestyle similar to Baseball Fans	8000000
+Interest	Sports & Fitness	LS - Soccer Fans	People whose shopping interests indicate a lifestyle similar to Soccer Fans	6000000
+Interest	Sports & Fitness	LS - NFL Fans	People whose shopping interests indicate a lifestyle similar to NFL Fans	6000000
+Interest	Sports & Fitness	LS - Interested in Sports - Basketball	People who are interested in Sports - Basketball	5000000
+Interest	Sports & Fitness	LS - American Football Fans	People whose shopping interests indicate a lifestyle similar to American Football Fans	4500000
+Interest	Sports & Fitness	LS - Hockey Fans	People whose shopping interests indicate a lifestyle similar to Hockey Fans	1500000
+Interest	Sports & Fitness	LS - Interested in Sports - Hockey	People who are interested in Sports - Hockey	900000
+Interest	Sports & Fitness	LS - Interested in Sports - Soccer	People who are interested in Sports - Soccer	500000
+Interest	Sports & Fitness	LS - Interested in App - Health & Fitness	Customers who are interested in Health and Fitness apps	300000
+Interest	Sports & Fitness	LS - Interested in Sports - Extreme Sports	People who are interested in Sports - Extreme Sports	250000
+Interest	Sports & Fitness	LS - Interested in Sports - Motor Sports	People who are interested in Sports - Motor Sports	250000
+Interest	Sports & Fitness	LS - Interested in Sports - Track & Field	People who are interested in Sports - Track & Field	150000
+Interest	Style & Fashion	LS - Interested in Men's Clothing	People who are interested in Men's Clothing	100000000
+Interest	Style & Fashion	LS - Fashionistas	People whose shopping interests indicate a lifestyle similar to Fashionistas	100000000
+Interest	Style & Fashion	LS - Interested in Fashion Style - Novelty Clothing	People who are interested in Fashion Style - Novelty Clothing	90000000
+Interest	Style & Fashion	LS - Interested in Women's Shoes	People who are interested in Women's Shoes	90000000
+Interest	Style & Fashion	LS - Interested in Women's Accessories	People who are interested in Women's Accessories	80000000
+Interest	Style & Fashion	LS - Interested in Fashion Accessories - Jewelry	People who are interested in Fashion Accessories - Jewelry	80000000
+Interest	Style & Fashion	LS - Interested in Fashion Accessories - Bags	People who are interested in Fashion Accessories - Bags	70000000
+Interest	Style & Fashion	LS - Women's Premium Running Shoes	People whose shopping interests indicate a lifestyle similar to Women's Premium Running Shoes	70000000
+Interest	Style & Fashion	LS - Interested in Men's Accessories	People who are interested in Men's Accessories	70000000
+Interest	Style & Fashion	LS - Interested in Fashion Department - Baby Clothing & Shoes	People who are interested in Fashion Department - Baby Clothing & Shoes	45000000
+Interest	Style & Fashion	LS - Interested in Fashion Accessories - Sunglasses	People who are interested in Fashion Accessories - Sunglasses	35000000
+Interest	Style & Fashion	LS - Interested in Style & Fashion - Sneakers	People who are interested in Style & Fashion - Sneakers	30000000
+Interest	Style & Fashion	LS - Men's Premium Running Shoes	People whose shopping interests indicate a lifestyle similar to Men's Premium Running Shoes	25000000
+Interest	Style & Fashion	LS - Interested in Women's Fashion - Handbags	People who are interested in Women's Fashion - Handbags	20000000
+Interest	Style & Fashion	LS - Interested in Fashion Accessories - Wallets	People who are interested in Fashion Accessories - Wallets	18000000
+Interest	Style & Fashion	LS - Interested in Fashion Accessories - Backpacks	People who are interested in Fashion Accessories - Backpacks	16000000
+Interest	Style & Fashion	LS - Premium Women's Clothing Shoppers	People whose shopping interests indicate a lifestyle similar to Premium Women's Clothing Shoppers	10000000
+Interest	Style & Fashion	LS - Winter Lifestyle	People whose shopping interests indicate a lifestyle related to a Winter Lifestyle	10000000
+Interest	Style & Fashion	LS - Premium Men's Clothing Shopper	People whose shopping interests indicate a lifestyle similar to Premium Men's Clothing Shopper	6000000
+Interest	Style & Fashion	LS - Interested in Fashion Style - Women's Wear To Work	People who are interested in Fashion Style - Women's Wear To Work	6000000
+Interest	Style & Fashion	LS - Interested in Fashion Style - Traditional Wear	People who are interested in Fashion Style - Traditional Wear	800000
+Interest	Style & Fashion	LS - Interested in Military Clothing	People whose shopping interests indicate a lifestyle similar to Military Clothing Fans	50000
+Interest	Style & Fashion	LS - Interested in Fashion Style	People who are interested in Fashion Style	20000
+Interest	Technology	LS - Consumer Electronics Mavens	People whose shopping interests indicate a lifestyle similar to Consumer Electronics Mavens	100000000
+Interest	Technology	LS - Computer Mavens	People whose shopping interests indicate a lifestyle similar to Computer Mavens	100000000
+Interest	Technology	LS - Digerati	People whose shopping interests indicate a lifestyle similar to people well versed in computer usage and technology	100000000
+Interest	Technology	LS - Technology Enthusiasts	People whose shopping interests indicate a lifestyle similar to Technology Enthusiasts	100000000
+Interest	Technology	LS - Consumer Electronics enthusiasts	People whose shopping interests indicate a lifestyle similar to Consumer Electronics enthusiasts	100000000
+Interest	Technology	LS - Interested in Technology - Home Cinema & Tv	People who are interested in Technology - Home Cinema & Tv	60000000
+Interest	Technology	LS - Gadget Enthusiasts	People whose shopping interests indicate a lifestyle similar to Gadget Enthusiasts.	35000000
+Interest	Technology	LS - Interested in Technology - Hi-Fi & Home Audio	People who are interested in Technology - Hi-Fi & Home Audio	30000000
+Interest	Technology	LS - Interested in Technology - Car & Vehicle Electronics	People who are interested in Technology - Car & Vehicle Electronics	20000000
+Interest	Technology	LS - Interested in Technology - Digital Cameras & Camcorders	People who are interested in Technology - Digital Cameras & Camcorders	6000000
+Interest	Technology	LS - Interested in Technology - Calculators	People who are interested in Technology - Calculators	6000000
+Interest	Technology	LS - Interested in Technology - Radios	People who are interested in Technology - Radios	5000000
+Interest	Technology	LS - Interested in Computers & Technology	People who are interested in Computers & Technology	5000000
+Interest	Technology	LS - Interested in Technology - Software	People who are interested in Technology - Software	3000000
+Interest	Technology	LS - Interested in Television	People who are interested in Television	2500000
+Interest	Technology	LS - Interested in Technology - Programming	People who are interested in Technology - Programming	1000000
+Interest	Technology	LS - Interested in Technology - Cloud Computing	People who are interested in Technology - Cloud Computing	800000
+Interest	Technology	LS - Interested in Technology - Projectors	People who are interested in Technology - Projectors	250000
+Interest	Technology	LS - Interested in Technology - Tablets	People who are interested in Technology - Tablets	50000
+Interest	Toys & Games	LS - Interested in Toys & Games	People who are interested in Toys & Games	100000000
+Interest	Toys & Games	LS - Video Games Platform - Xbox	People whose shopping activities indicate they are likely interested in Video Games on Xbox Platform	50000000
+Interest	Toys & Games	LS - Video Games Enthusiasts	People whose shopping interests indicate a lifestyle similar to Video Games Enthusiasts	50000000
+Interest	Toys & Games	LS - Video Games - Action	Customer who is likely to purchase action game	45000000
+Interest	Toys & Games	LS - Interested in Video Games	People who are interested in Video Games	45000000
+Interest	Toys & Games	LS - Video Games Platform - Nintendo	People whose shopping activities indicate they are likely interested in Video Games on Nintendo Platform	45000000
+Interest	Toys & Games	LS - Interested in Plush Toys	People who are interested in Plush Toys	40000000
+Interest	Toys & Games	LS - Video Games - Open World	Customer who is likely to purchase open world game	40000000
+Interest	Toys & Games	LS - Video Games Platform - PlayStation	People whose shopping activities indicate they are likely interested in Video Games on PlayStation Platform	40000000
+Interest	Toys & Games	LS - Mobile App Category - Card	Customers who, based on their game downloads / purchases are likely to be interested in card mobile apps	35000000
+Interest	Toys & Games	LS - Amazon Researcher and Reviewer Lookalikes	People who are Amazon Researcher and Reviewer Lookalikes	30000000
+Interest	Toys & Games	LS - Video Games - Platformer Jump n Run	People whose shopping activities indicate they are likely interested in Platform Video Games	30000000
+Interest	Toys & Games	LS - Mobile App Category - Puzzle	Customers who, based on their game downloads / purchases are likely to be interested in puzzle mobile apps	30000000
+Interest	Toys & Games	LS - Mobile App Category - Arcade	Customers who, based on their game downloads / purchases are likely to be interested in arcade mobile apps	30000000
+Interest	Toys & Games	LS - Mobile App Category - Board	Customers who, based on their game downloads / purchases are likely to be interested in board mobile apps	30000000
+Interest	Toys & Games	LS - Mobile App Category - Casual	Customers who, based on their game downloads / purchases are likely to be interested in casual mobile apps	30000000
+Interest	Toys & Games	LS - Video Games - Strategy	People whose shopping activities indicate they are likely interested in Strategy Video Games	25000000
+Interest	Toys & Games	LS - Interested in Card Games	People who are interested in Card Games	25000000
+Interest	Toys & Games	LS - PlayStation 5 Fans	People whose shopping interests indicate that they have a strong interest in Playstation 5	25000000
+Interest	Toys & Games	LS - Interested in Learning & Education Toys	People who are interested in Learning & Education Toys	25000000
+Interest	Toys & Games	LS - Interested in Board Games	People who are interested in Board Games	20000000
+Interest	Toys & Games	LS - Interested in Toys & Games - Puzzles	People who are interested in Toys & Games - Puzzles	20000000
+Interest	Toys & Games	LS - Video Games - Indie	People whose shopping activities indicate they are likely interested in Indie Video Games	20000000
+Interest	Toys & Games	LS - Video Games Platform - PC	People whose shopping activities indicate they are likely interested in Video Games on PC	18000000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Pc Gaming	People who are interested in Video Game Platforms - Pc Gaming	16000000
+Interest	Toys & Games	LS - Interested in Toys - Action Figures	People who are interested in Toys - Action Figures	14000000
+Interest	Toys & Games	LS - Interested in App - Games	Customers who are interested in game apps	14000000
+Interest	Toys & Games	LS - Interested in Puzzles & Games	People who are interested in Puzzles & Games	14000000
+Interest	Toys & Games	LS - Interested in Toys & Games - Jigsaw Puzzles	People who are interested in Toys & Games - Jigsaw Puzzles	14000000
+Interest	Toys & Games	LS - Xbox Series X & S Fans	People whose shopping interests indicate that they have a strong interest in Xbox Series X & S	12000000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Nintendo Switch	People who are interested in Video Game Platforms - Nintendo Switch	10000000
+Interest	Toys & Games	LS - Interested in Toys - Toy Vehicles	People who are interested in Toys - Toy Vehicles	8000000
+Interest	Toys & Games	LS - Interested in Games - Party Games	People who are interested in Games - Party Games	6000000
+Interest	Toys & Games	LS - Interested in App - Games: Arcade	Customers who are interested in arcade game apps	6000000
+Interest	Toys & Games	LS - Interested in Video Games - Game Consoles	People who are interested in Video Games - Game Consoles	5000000
+Interest	Toys & Games	LS - Interested in App - Games: Adventure	Customers interested in adventure game apps	5000000
+Interest	Toys & Games	LS - Interested in Brain & Puzzle Mobile Games	People who are interested in Games - Brain & Puzzle Games	5000000
+Interest	Toys & Games	LS - Interested in Arcade Mobile App Games	People who are interested in Arcade Mobile App Games	4500000
+Interest	Toys & Games	LS - Interested in App - Games: Action	Customers who are interested in action game apps	4500000
+Interest	Toys & Games	LS - Interested in Games - Simulation Games	People who are interested in Games - Simulation Games	4000000
+Interest	Toys & Games	LS - Interested in App - Games: Cards	Customers interested in card game apps	4000000
+Interest	Toys & Games	LS - Interested in Games - Role-Playing Games	People who are interested in Games - Role-Playing Games	3500000
+Interest	Toys & Games	LS - Interested in Music Video Games	People who are interested in Music Video Games	3500000
+Interest	Toys & Games	LS - Interested in App - Games: Racing	Customers who are interested in racing game apps	3500000
+Interest	Toys & Games	LS - Interested in App - Games: Board	Customers interested in board game apps	3500000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Mac Gaming	People who are interested in Video Game Platforms - Mac Gaming	3500000
+Interest	Toys & Games	LS - Interested in Adventure Mobile Games	People who are interested in Adventure Mobile App Games	3000000
+Interest	Toys & Games	LS - Interested in App - Games: Role Playing	Customers interested in role playing game apps	3000000
+Interest	Toys & Games	LS-Customers purchased toys from birthday registry	Customers purchased toys from birthday registry lists or wish lists	2500000
+Interest	Toys & Games	LS - Interested in Racing Video Games	People who are interested in Racing Video Games	2500000
+Interest	Toys & Games	LS - Role Playing Gamers	People whose shopping interests indicate a lifestyle similar to Role Playing Gamers	2500000
+Interest	Toys & Games	LS - Interested in App - Games: Strategy	Customers who are interested in strategy game apps	2000000
+Interest	Toys & Games	LS - Interested in Toys & Games - Sudoku	People who are interested in Toys & Games - Sudoku	1500000
+Interest	Toys & Games	LS - Interested in Trivia Games	People who are interested in Trivia Games	1500000
+Interest	Toys & Games	LS - Interested in Dice Games	People who are interested in Dice Games	1500000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Nintendo Ds	People who are interested in Video Game Platforms - Nintendo Ds	1500000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Wii U	People who are interested in Video Game Platforms - Wii U	1500000
+Interest	Toys & Games	LS - Interested in App - Games: Casino	Customers interested in casino game apps	1500000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Xbox 360	People who are interested in Video Game Platforms - Xbox 360	1000000
+Interest	Toys & Games	LS - Interested in Strategy Board Games	People who are interested in Strategy Board Games	1000000
+Interest	Toys & Games	LS - Interested in App - Games: Sports	Customers interested in sports games apps	1000000
+Interest	Toys & Games	LS - Interested in Casino Mobile Games	People who are interested in Casino Mobile Games	900000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Playstation 3	People who are interested in Video Game Platforms - Playstation 3	900000
+Interest	Toys & Games	LS - Interested in Video Game Platforms - Psp	People who are interested in Video Game Platforms - Psp	450000
+Interest	Toys & Games	LS - Boy focused Children's Toys	People whose shopping activities indicate they are likely to purchase Boy focused Children's Toys	40000
+Interest	Travel & Tourism	LS - Interested in Travel	People who are interested in Travel	16000000

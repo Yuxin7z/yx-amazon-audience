@@ -260,6 +260,8 @@ GROUP BY 1
 
 写法固定：每一层先各自 `SELECT DISTINCT user_id`，再用 `JOIN ... ON a.user_id = b.user_id` 叠起来。要几层就 JOIN 几次。
 
+下面说的「看过没买」，和 B2 是同一群人：看过详情页、没加购、也没下单。加购了没买的人用 B1，不要混在一起。
+
 **D1. 两个现成人群叠加**（例：刚搬家 ＋ 养狗）
 
 ```sql
@@ -277,7 +279,7 @@ JOIN (SELECT DISTINCT user_id
 **D2. 现成人群 ＋ 自家行为**（例：新手父母 ＋ 看过主推款没买）
 
 ```sql
-/* yx-amazon-audience D2：现成人群里，看过指定产品没买的人 */
+/* yx-amazon-audience D2：现成人群里，看过指定产品、没加购、没买的人 */
 SELECT a.user_id
 FROM (SELECT user_id
       FROM conversions_for_audiences
@@ -285,7 +287,7 @@ FROM (SELECT user_id
         AND COALESCE(tracked_asin, tracked_item) IN ('B0XXXXXXXX')
       GROUP BY user_id
       HAVING SUM(CASE WHEN event_subtype = 'detailPageView' THEN 1 ELSE 0 END) > 0
-         AND SUM(CASE WHEN event_subtype = 'order' THEN 1 ELSE 0 END) = 0) a
+         AND SUM(CASE WHEN event_subtype IN ('order', 'shoppingCart') THEN 1 ELSE 0 END) = 0) a
 JOIN (SELECT DISTINCT user_id
       FROM audience_segments_amer_lifestyle_for_audiences
       WHERE user_id IS NOT NULL AND segment_name = 'LS - New Parent') b
@@ -304,7 +306,7 @@ FROM (SELECT user_id
       WHERE user_id IS NOT NULL
       GROUP BY user_id
       HAVING SUM(CASE WHEN event_subtype = 'detailPageView' THEN 1 ELSE 0 END) > 0
-         AND SUM(CASE WHEN event_subtype = 'order' THEN 1 ELSE 0 END) = 0) a
+         AND SUM(CASE WHEN event_subtype IN ('order', 'shoppingCart') THEN 1 ELSE 0 END) = 0) a
 JOIN (SELECT DISTINCT user_id
       FROM audience_segments_amer_lifestyle_for_audiences
       WHERE user_id IS NOT NULL AND segment_name = 'LS - Recent Movers (3 Months)') b
@@ -339,7 +341,7 @@ v AS (
   WHERE user_id IS NOT NULL
   GROUP BY 1
   HAVING SUM(CASE WHEN event_subtype = 'detailPageView' THEN 1 ELSE 0 END) > 0
-     AND SUM(CASE WHEN event_subtype = 'order' THEN 1 ELSE 0 END) = 0
+     AND SUM(CASE WHEN event_subtype IN ('order', 'shoppingCart') THEN 1 ELSE 0 END) = 0
 )
 SELECT '1_看过没买' AS layer, COUNT(DISTINCT v.user_id) AS users FROM v
 UNION ALL
